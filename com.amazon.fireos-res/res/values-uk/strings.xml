@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="amazonshutdownmessage_power_off_message">Ваш Fire TV Stick 4K Max вимикається</string>
+    <string name="def_cod_notif_description">Ваш пристрій Fire TV підключено до непідтримуваного HDMI-концентратора. Це може вплинути на продуктивність.</string>
+    <string name="def_cod_notif_title">Непідтримуваний HDMI-концентратор</string>
+    <string name="def_datamonitoring_limit_header">Перевищено ліміт даних 90%</string>
+    <string name="def_datamonitoring_warning_reached">Ви використали %1$s ГБ із вашого ліміту даних %2$s ГБ</string>
+    <string name="i18n_pn_full">Amazon Fire TV Stick 4K Max</string>
+    <string name="i18n_pn_generational">Fire TV Stick 4K Max [1-ше покоління]</string>
+    <string name="i18n_pn_generic">Пристрій</string>
+    <string name="i18n_pn_long">Fire TV Stick 4K Max</string>
+    <string name="i18n_pn_medium">Fire TV Stick 4K Max</string>
+    <string name="i18n_pn_short">Fire TV</string>
+    <string name="input_lock_notif_body">Цей телевізор заблоковано головним пристроєм.</string>
+    <string name="input_lock_notif_title">Блокування екрана увімкнено</string>
+    <string name="input_unlock_notif_title">Батьківське блокування вимкнено</string>
+    <string name="log_upload_text">Журнали пристрою з тегом %1$s надсилаються до Amazon.</string>
+    <string name="log_upload_title">Журналювання пристрою</string>
+    <string name="ok">ОК</string>
+    <string name="osd_name">Fire TV Stick</string>
+    <string name="psvue_fist_click_body">Ознайомтеся з іншими сервісами. При наступному натисканні цієї кнопки вас буде перенаправлено на екран «Прямий ефір».</string>
+    <string name="psvue_fist_click_title">Sony припинила підтримку PS Vue</string>
+    <string name="psvue_subsequent_clicks_body">При натисканні кнопки PS Vue ви перейдете на цей екран «Прямий ефір».</string>
+    <string name="psvue_subsequent_clicks_title">Sony припинила підтримку PS Vue</string>
+    <string name="temperatureobserver_thermalWarningText">Ваш пристрій Fire TV перегрівся. Дайте йому охолонути, перш ніж брати його до рук. Якщо у вас є запитання, зверніться до служби підтримки Amazon.</string>
+    <string name="thermal_warning_cool_down">Негайно припиніть використання та дайте пристрою охолонути.</string>
+    <string name="thermal_warning_device_hot">Пристрій занадто гарячий. Не торкайтеся!</string>
+    <string name="troubleshoot_line_1">Спробуйте піднести пульт ближче до телевізора, потім натисніть і утримуйте кнопку «Домівка» на пульті протягом 10 секунд.</string>
+    <string name="troubleshoot_line_2">Якщо проблема не зникла, спробуйте замінити батарейки. Для отримання додаткових порад щодо усунення неполадок відскануйте QR-код на цьому екрані за допомогою мобільного пристрою.</string>
+    <string name="troubleshoot_new_title">Не вдається виявити пульт</string>
+</resources>

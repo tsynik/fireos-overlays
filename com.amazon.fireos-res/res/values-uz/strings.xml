@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="amazonshutdownmessage_power_off_message">Fire TV Stick 4K Max qurilmangiz o‘chirilmoqda</string>
+    <string name="def_cod_notif_description">Fire TV qurilmangiz qo‘llab-quvvatlanmaydigan HDMI-koncentratoriga ulangan. Bu ishlash unumdorligiga ta’sir qilishi mumkin.</string>
+    <string name="def_cod_notif_title">Qo‘llab-quvvatlanmaydigan HDMI-koncentrator</string>
+    <string name="def_datamonitoring_limit_header">Ma’lumotlar limiti 90% dan oshdi</string>
+    <string name="def_datamonitoring_warning_reached">Siz %2$s GB ma’lumotlar limitingizdan %1$s GB ishlatdingiz</string>
+    <string name="i18n_pn_full">Amazon Fire TV Stick 4K Max</string>
+    <string name="i18n_pn_generational">Fire TV Stick 4K Max [1-avlod]</string>
+    <string name="i18n_pn_generic">Qurilma</string>
+    <string name="i18n_pn_long">Fire TV Stick 4K Max</string>
+    <string name="i18n_pn_medium">Fire TV Stick 4K Max</string>
+    <string name="i18n_pn_short">Fire TV</string>
+    <string name="input_lock_notif_body">Bu televizor asosiy qurilma tomonidan bloklangan.</string>
+    <string name="input_lock_notif_title">Ekran blokirovkasi yoqilgan</string>
+    <string name="input_unlock_notif_title">Ota-ona blokirovkasi o‘chirilgan</string>
+    <string name="log_upload_text">%1$s tegi bilan qurilma jurnallari Amazon’ga yuborilmoqda.</string>
+    <string name="log_upload_title">Qurilma jurnallash</string>
+    <string name="ok">OK</string>
+    <string name="osd_name">Fire TV Stick</string>
+    <string name="psvue_fist_click_body">Boshqa xizmatlar bilan tanishing. Bu tugmani keyingi bosganingizda «Jonli efir» ekraniga yo‘naltirilasiz.</string>
+    <string name="psvue_fist_click_title">Sony PS Vue qo‘llab-quvvatlashni to‘xtatdi</string>
+    <string name="psvue_subsequent_clicks_body">PS Vue tugmasini bosganingizda ushbu «Jonli efir» ekraniga o‘tasiz.</string>
+    <string name="psvue_subsequent_clicks_title">Sony PS Vue qo‘llab-quvvatlashni to‘xtatdi</string>
+    <string name="temperatureobserver_thermalWarningText">Fire TV qurilmangiz qizib ketdi. Uni qo‘lga olishdan oldin sovushiga ruxsat bering. Savollaringiz bo‘lsa, Amazon qo‘llab-quvvatlash xizmatiga murojaat qiling.</string>
+    <string name="thermal_warning_cool_down">Foydalanishni darhol to‘xtating va qurilmaning sovushiga ruxsat bering.</string>
+    <string name="thermal_warning_device_hot">Qurilma juda issiq. Tegmang!</string>
+    <string name="troubleshoot_line_1">Pultni televizorga yaqinroq olib kelib ko‘ring, so‘ng pultdagi «Uy» tugmasini 10 soniya bosib turing.</string>
+    <string name="troubleshoot_line_2">Muammo hal bo‘lmasa, batareyalarni almashtirib ko‘ring. Qo‘shimcha maslahatlar uchun ushbu ekrandagi QR-kodni mobil qurilma bilan skanerlang.</string>
+    <string name="troubleshoot_new_title">Pult topilmadi</string>
+</resources>

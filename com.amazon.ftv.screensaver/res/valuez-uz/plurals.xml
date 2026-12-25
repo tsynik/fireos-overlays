@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="adrive_gallery_oobe_collection_selection_description_prefix">
+        <item quantity="other">%d ta rasm</item>
+        <item quantity="one">%d ta rasm</item>
+        <item quantity="few">%d ta rasm</item>
+        <item quantity="many">%d ta rasm</item>
+    </plurals>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="adrive_gallery_oobe_collection_selection_description_prefix">
+        <item quantity="other">%d зображення</item>
+        <item quantity="one">%d зображення</item>
+        <item quantity="few">%d зображення</item>
+        <item quantity="many">%d зображень</item>
+    </plurals>
+</resources>

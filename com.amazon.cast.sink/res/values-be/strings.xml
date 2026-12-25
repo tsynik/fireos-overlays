@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alexa_functionality">"Заўвага: падчас дублявання экрана функцыі Alexa часова адключаны.
+ Каб выйсці з дублявання і ўключыць Alexa, націсніце любую кнопку на пульце."</string>
+    <string name="app_name" />
+    <string name="continue_button">Не</string>
+    <string name="default_device_name_text">Fire TV</string>
+    <string name="display_mirroring_exiting">Завяршэнне дублявання экрана, калі ласка, пачакайце…</string>
+    <string name="display_mirroring_sink_service_label">Служба дублявання экрана</string>
+    <string name="exit_button">Так</string>
+    <string name="exit_mirroring_message">Вы ўпэўнены, што хочаце завяршыць дубляванне экрана?</string>
+    <string name="guest_mirroring_desc1">Пакіньце гэты экран адкрытым, каб прылады маглі</string>
+    <string name="guest_mirroring_desc2">дубляваць свой экран на</string>
+    <string name="guest_mirroring_footer">·\u0009каб даведацца больш пра дубляванне экрана, наведайце www.%1s</string>
+    <string name="guest_mirroring_footer_desc">\u00A0\u00A0Падрабязней пра дубляванне экрана: www.%1$s</string>
+    <string name="guest_mirroring_footer_url">amazon.com/firetv/mirroring</string>
+    <string name="guest_mirroring_title">Miracast™</string>
+    <string name="preparing_to_mirror">Падрыхтоўка да адлюстравання экрана з вашай прылады на %1$s</string>
+    <string name="press_any_button">Націсніце любую кнопку на пульце дыстанцыйнага кіравання Amazon Fire TV, каб выйсці з рэжыму дублявання экрана.</string>
+    <string name="title_activity_main">Дубляванне экрана</string>
+</resources>

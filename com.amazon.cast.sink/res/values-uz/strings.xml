@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alexa_functionality">"Eslatma: ekran dublikatsiyasi vaqtida Alexa funksiyalari vaqtincha o‘chirilgan.
+ Dublikatsiyadan chiqish va Alexani yoqish uchun masofadan boshqarish pultidagi istalgan tugmani bosing."</string>
+    <string name="app_name" />
+    <string name="continue_button">Yo‘q</string>
+    <string name="default_device_name_text">Fire TV</string>
+    <string name="display_mirroring_exiting">Ekran dublikatsiyasi tugatilmoqda, iltimos kuting…</string>
+    <string name="display_mirroring_sink_service_label">Ekran dublikatsiyasi xizmati</string>
+    <string name="exit_button">Ha</string>
+    <string name="exit_mirroring_message">Ekran dublikatsiyasini tugatishni xohlayotganingizga ishonchingiz komilmi?</string>
+    <string name="guest_mirroring_desc1">Qurilmalar ekranini dublikatsiya qilishi uchun ushbu ekranni ochiq qoldiring</string>
+    <string name="guest_mirroring_desc2">ekranini quyidagi qurilmaga dublikatsiya qiling:</string>
+    <string name="guest_mirroring_footer">·\u0009ekran dublikatsiyasi haqida ko‘proq ma’lumot olish uchun www.%1s saytiga tashrif buyuring</string>
+    <string name="guest_mirroring_footer_desc">\u00A0\u00A0Ekran dublikatsiyasi haqida batafsil: www.%1$s</string>
+    <string name="guest_mirroring_footer_url">amazon.com/firetv/mirroring</string>
+    <string name="guest_mirroring_title">Miracast™</string>
+    <string name="preparing_to_mirror">Qurilmangizdan %1$s ga ekran ko‘rsatishga tayyorlanmoqda</string>
+    <string name="press_any_button">Ekran dublikatsiyasi rejimidan chiqish uchun Amazon Fire TV masofadan boshqarish pultidagi istalgan tugmani bosing.</string>
+    <string name="title_activity_main">Ekran dublikatsiyasi</string>
+</resources>

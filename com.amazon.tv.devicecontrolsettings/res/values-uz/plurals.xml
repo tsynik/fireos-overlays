@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">%d soniyaga oldinga o‘tkazish</item>
+        <item quantity="one">%d soniyaga oldinga o‘tkazish</item>
+        <item quantity="few">%d soniyaga oldinga o‘tkazish</item>
+        <item quantity="many">%d soniyaga oldinga o‘tkazish</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">%d soniyaga orqaga o‘tkazish</item>
+        <item quantity="one">%d soniyaga orqaga o‘tkazish</item>
+        <item quantity="few">%d soniyaga orqaga o‘tkazish</item>
+        <item quantity="many">%d soniyaga orqaga o‘tkazish</item>
+    </plurals>
+</resources>
