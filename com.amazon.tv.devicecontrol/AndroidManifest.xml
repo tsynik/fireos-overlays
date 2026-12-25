@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.amazon.tv.devicecontrol.overlay">
-    <overlay android:priority="1" android:targetPackage="com.amazon.tv.devicecontrol"/>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="com.amazon.tv.devicecontrol.overlay" platformBuildVersionCode="34" platformBuildVersionName="14">
+		<application android:hasCode="false">
+        <meta-data android:name="versionCode" android:value="100001" />
+        <meta-data android:name="versionName" android:value="1" />
+        <meta-data android:name="isRroOverlayApp" android:value="true" />
+    </application>
+    <overlay android:isStatic="true" android:priority="1" android:targetPackage="com.amazon.tv.devicecontrol"/>
 </manifest>
