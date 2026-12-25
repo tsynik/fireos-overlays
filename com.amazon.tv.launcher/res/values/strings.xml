@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- <string name="frozen_fr_header_body_text">Fire TV Home frozen</string>
+    <string name="frozen_fr_header_title_text">Fire TV Home</string>
     <string name="frozen_unregistered_header_button">OK</string>
-    <string name="frozen_unregistered_overlay">Fire TV Launcher is frozen</string>
+    <string name="frozen_unregistered_overlay">Fire TV Home is frozen</string>
+    <string name="section_unregistered_home_format">Fire TV Home frozen</string>
+    <string name="section_unregistered_home_instructions">Unfreeze: settings delete global frozenMode</string>
+    <string name="section_unregistered_profile_peek_format">Fire TV Home frozen</string>
+    <string name="section_unregistered_profile_peek_instructions">Unfreeze: settings delete global frozenMode</string> -->
 </resources>

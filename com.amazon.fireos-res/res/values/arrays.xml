@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="config_a11y_supported_locales">
+        <item>en-US</item>
+        <item>en-IN</item>
+        <item>en-UK</item>
+        <item>en-GB</item>
+        <item>en-CA</item>
+        <item>en-AU</item>
+        <item>fr-FR</item>
+        <item>fr-CA</item>
+        <item>es-ES</item>
+        <item>es-US</item>
+        <item>es-MX</item>
+        <item>hi-IN</item>
+        <item>de-DE</item>
+        <item>de-AT</item>
+        <item>it-IT</item>
+        <item>pt-BR</item>
+        <item>ja-JP</item>
+        <item>sv-SE</item>
+        <item>pl-PL</item>
+        <item>nl-NL</item>
+        <item>ru-RU</item>
+        <!--
+        <item>uk-UA</item>
+        <item>be-BY</item>
+        <item>uz-UZ</item>
+        -->
+    </string-array>
+</resources>

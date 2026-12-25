@@ -1,7 +1,61 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="key_language_ja_jp">uk-UA</string>
-    <string name="key_language_pt_br">ru-RU</string>
-    <string name="language_ja_jp">Українська (Україна)</string>
-    <string name="language_pt_br">Русский (Россия)</string>
+	<string name="JAPANESE_alexa_voice_heading">Alexa ovozi</string>
+	<string name="JAPANESE_country_code">UZ</string>
+	<string name="JAPANESE_language_content_description">O‘zbek</string>
+	<string name="JAPANESE_language_title">O‘zbek (O‘zbekiston)</string>
+	<string name="JAPANESE_locale_code">uz</string>
+	<string name="JAPANESE_locale_pair_separator">va</string>
+	<string name="JAPANESE_menus_and_text_heading">Menyu va matn</string>
+	<string name="JAPANESE_region_content_description">O‘zbekiston</string>
+	<string name="JAPANESE_region_name">O‘zbekiston</string>
+    <string name="SWEDISH_alexa_voice_heading">Язык Alexa</string>
+    <string name="SWEDISH_country_code">RU</string>
+    <string name="SWEDISH_language_content_description">Русский</string>
+    <string name="SWEDISH_language_title">Русский (Россия)</string>
+    <string name="SWEDISH_locale_code">ru</string>
+    <string name="SWEDISH_locale_pair_separator">и</string>
+    <string name="SWEDISH_menus_and_text_heading">Меню и текст</string>
+    <string name="SWEDISH_region_content_description">Россия</string>
+    <string name="SWEDISH_region_name">Россия</string>
+    <string name="POLISH_alexa_voice_heading">Мова Alexa</string>
+    <string name="POLISH_country_code">UA</string>
+    <string name="POLISH_language_content_description">Українська</string>
+    <string name="POLISH_language_title">Українська (Україна)</string>
+    <string name="POLISH_locale_code">uk</string>
+    <string name="POLISH_locale_pair_separator">та</string>
+    <string name="POLISH_menus_and_text_heading">Меню та текст</string>
+    <string name="POLISH_region_content_description">Україна</string>
+    <string name="POLISH_region_name">Україна</string>
+	<string name="DUTCH_alexa_voice_heading">Мова Alexa</string>
+	<string name="DUTCH_country_code">BY</string>
+	<string name="DUTCH_language_content_description">Беларуская</string>
+	<string name="DUTCH_language_title">Беларуская (Беларусь)</string>
+	<string name="DUTCH_locale_code">be</string>
+	<string name="DUTCH_locale_pair_separator">і</string>
+	<string name="DUTCH_menus_and_text_heading">Меню і тэкст</string>
+	<string name="DUTCH_region_content_description">Беларусь</string>
+	<string name="DUTCH_region_name">Беларусь</string>
+	<!-- 
+	<string name="rro_description_ru">Язык вашей системы обновляется, пожалуйста, подождите, пока мы подтвердим завершение.</string>
+	<string name="rro_dialog_dismiss_ru">ОК</string>
+	<string name="rro_error_description_ru">Не удалось обновить язык системы, пожалуйста, попробуйте позже.</string>
+	<string name="rro_error_title_ru">Не удалось обновить язык</string>
+	<string name="rro_title_ru">Обновление языка</string>
+	<string name="rro_description_uk">Мова вашої системи оновлюється, будь ласка, зачекайте, поки ми підтвердимо завершення.</string>
+	<string name="rro_dialog_dismiss_uk">OK</string>
+	<string name="rro_error_description_uk">Не вдалося оновити мову системи, будь ласка, спробуйте пізніше.</string>
+	<string name="rro_error_title_uk">Не вдалося оновити мову</string>
+	<string name="rro_title_uk">Оновлення мови</string>
+	<string name="rro_description_be">Мова вашай сістэмы абнаўляецца, калі ласка, пачакайце, пакуль мы пацвердзім завяршэнне.</string>
+	<string name="rro_dialog_dismiss_be">ОК</string>
+	<string name="rro_error_description_be">Не ўдалося абнавіць мову сістэмы, калі ласка, паспрабуйце пазней.</string>
+	<string name="rro_error_title_be">Не ўдалося абнавіць мову</string>
+	<string name="rro_title_be">Абнаўленне мовы</string>
+	<string name="rro_description_uz">Tizim tilingiz yangilanmoqda, iltimos, yangilanish tugashini tasdiqlashimizni kuting.</string>
+	<string name="rro_dialog_dismiss_uz">OK</string>
+	<string name="rro_error_description_uz">Tizim tilini yangilab bo‘lmadi, iltimos, keyinroq qayta urinib ko‘ring.</string>
+	<string name="rro_error_title_uz">Tilni yangilab bo‘lmadi</string>
+	<string name="rro_title_uz">Tilni yangilash</string>
+	-->
 </resources>

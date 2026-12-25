@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="detail_aiv_rental_expDate_quantity_string">
+        <item quantity="other">Прокат на %1$d ч заканчивается %2$s в %3$s</item>
+        <item quantity="one">Прокат на %1$d ч заканчивается %2$s в %3$s</item>
+        <item quantity="few">Прокат на %1$d ч заканчивается %2$s в %3$s</item>
+        <item quantity="many">Прокат на %1$d ч заканчивается %2$s в %3$s</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Перемотать вперёд на %d секунды</item>
+        <item quantity="one">Перемотать вперёд на %d секунду</item>
+        <item quantity="few">Перемотать вперёд на %d секунды</item>
+        <item quantity="many">Перемотать вперёд на %d секунд</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Перемотать назад на %d секунды</item>
+        <item quantity="one">Перемотать назад на %d секунду</item>
+        <item quantity="few">Перемотать назад на %d секунды</item>
+        <item quantity="many">Перемотать назад на %d секунд</item>
+    </plurals>
+    <plurals name="ff_season_breadcrumb_label">
+        <item quantity="other">%1$s — %2$d сезона</item>
+        <item quantity="one">%1$s — %2$d сезон</item>
+        <item quantity="few">%1$s — %2$d сезона</item>
+        <item quantity="many">%1$s — %2$d сезонов</item>
+    </plurals>
+    <plurals name="genre_text">
+        <item quantity="other">Жанры:</item>
+        <item quantity="one">Жанр:</item>
+        <item quantity="few">Жанры:</item>
+        <item quantity="many">Жанры:</item>
+    </plurals>
+    <plurals name="keyboard_secret_pin_a11y_pwd_input_description_hidden">
+        <item quantity="other">PIN скрыт, уже введено %d цифры.</item>
+        <item quantity="one">PIN скрыт, уже введена %d цифра.</item>
+        <item quantity="few">PIN скрыт, уже введено %d цифры.</item>
+        <item quantity="many">PIN скрыт, уже введено %d цифр.</item>
+    </plurals>
+    <plurals name="num_results">
+        <item quantity="other">На этой странице %1$d результата из %2$d. %3$s</item>
+        <item quantity="one">На этой странице %1$d результат из %2$d. %3$s</item>
+        <item quantity="few">На этой странице %1$d результата из %2$d. %3$s</item>
+        <item quantity="many">На этой странице %1$d результатов из %2$d. %3$s</item>
+    </plurals>
+    <plurals name="runtime_length">
+        <item quantity="other">%1$d мин</item>
+        <item quantity="one">%1$d мин</item>
+        <item quantity="few">%1$d мин</item>
+        <item quantity="many">%1$d мин</item>
+    </plurals>
+</resources>

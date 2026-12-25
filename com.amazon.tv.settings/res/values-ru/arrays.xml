@@ -13,11 +13,11 @@
         <item>Нет</item>
     </string-array>
     <string-array name="captions_edge_type_titles">
-        <item>None</item>
-        <item>Uniform</item>
-        <item>Drop Shadowed</item>
-        <item>Raised</item>
-        <item>Depressed</item>
+        <item>Нет</item>
+        <item>Равномерный</item>
+        <item>С тенью</item>
+        <item>Приподнятый</item>
+        <item>Утопленный</item>
     </string-array>
     <string-array name="captions_font_color_titles">
         <item>По умолчанию</item>
@@ -37,15 +37,20 @@
         <item>Большой</item>
         <item>Огромный</item>
     </string-array>
+    <string-array name="captions_font_size_titles_streamline">
+        <item>Маленький</item>
+        <item>Нормальный</item>
+        <item>Большой</item>
+    </string-array>
     <string-array name="captions_typeface_titles">
-        <item>Default</item>
-        <item>Casual</item>
-        <item>Cursive</item>
-        <item>Monospace Sans</item>
-        <item>Monospace Serif</item>
-        <item>Sans Serif</item>
-        <item>Serif</item>
-        <item>Small Capitals</item>
+        <item>По умолчанию</item>
+        <item>Неформальный</item>
+        <item>Рукописный</item>
+        <item>Моноширинный без засечек</item>
+        <item>Моноширинный с засечками</item>
+        <item>Без засечек</item>
+        <item>С засечками</item>
+        <item>Капитель</item>
     </string-array>
     <string-array name="captions_window_color_titles">
         <item>По умолчанию</item>
@@ -58,6 +63,22 @@
         <item>Фиолетовый</item>
         <item>Бирюзовый</item>
         <item>Нет</item>
+    </string-array>
+    <string-array name="countries_supporting_unregistered_non_member_mode">
+        <item>FR</item>
+        <item>RU</item>
+        <item>UZ</item>
+        <item>BE</item>
+        <item>UA</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Обычная</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
     </string-array>
     <string-array name="gamepad_instructions">
         <item>"Нажмите и удерживайте  в течение ${pairingTimeout} секунд на игровом контроллере Amazon Fire TV, который вы хотите соединить.
@@ -76,6 +97,37 @@
         <item>Поиск.</item>
         <item>Поиск..</item>
         <item>Поиск...</item>
+    </string-array>
+    <string-array name="signal_strengths">
+        <item>Вне зоны действия</item>
+        <item>Слабый</item>
+        <item>Удовлетворительный</item>
+        <item>Хороший</item>
+        <item>Очень хороший</item>
+    </string-array>
+    <string-array name="wifi_security_type">
+        <item>Без защиты</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+        <item>WPA3-Personal</item>
+    </string-array>
+    <string-array name="wifi_security_type_with_owe">
+        <item>Без защиты</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+        <item>WPA3-Personal</item>
+        <item>OWE</item>
+    </string-array>
+    <string-array name="wifi_security_type_without_wpa3">
+        <item>Без защиты</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+    </string-array>
+    <string-array name="wifi_security_type_without_wpa3_with_owe">
+        <item>Без защиты</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+        <item>OWE</item>
     </string-array>
     <string-array name="wifi_status">
         <item></item>

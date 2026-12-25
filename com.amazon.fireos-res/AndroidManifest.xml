@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="amazon.fireos.overlay">
-    <overlay android:priority="1" android:targetPackage="amazon.fireos"/>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="amazon.fireos.overlay">
+    <!-- This line is crucial for resource-only overlays -->
+    <application android:label="FireOS Resources Overlay" android:hasCode="false">
+        <meta-data android:name="versionCode" android:value="1000001" />
+        <meta-data android:name="versionName" android:value="1" />
+        <meta-data android:name="isRroOverlayApp" android:value="true" />
+    </application>
+    <overlay
+        android:priority="100" 
+        android:targetPackage="amazon.fireos" />
 </manifest>

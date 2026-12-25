@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_amazonusagestats_record_boot_metric">false</bool>
+    <bool name="config_amazonusagestats_record_usage_metrics">false</bool>
+    <bool name="config_amazonusagestats_record_network_metrics">false</bool>
+    <bool name="config_amazonusagestats_record_user_presence_metrics">false</bool>
+    <bool name="config_amazonusagestats_process_user_switch">false</bool>
+    <bool name="config_amazonusagestats_process_screen_events">false</bool>
+    <bool name="config_amazonusagestats_process_keyguard_events">false</bool>
+    <bool name="config_amazonusagestats_process_dream_events">false</bool>
+    <bool name="config_amazonusagestats_amazon_app_collection">false</bool>
+    <bool name="config_amazonusagestats_sideloaded_app_collection">false</bool>
+    <bool name="config_amazonusagestats_usage_collection_setting">false</bool>
+    <bool name="config_amazonusagestats_device_no_rtc">false</bool>
+    <bool name="config_amazonusagestats_headless_network_retry">false</bool>
+    <bool name="config_amazonusagestats_process_user_present">false</bool>
+    <bool name="config_amazonusagestats_process_device_mode">false</bool>
+    <bool name="config_amazonusagestats_process_total_usage">false</bool>
+    <bool name="config_amazonusagestats_process_user_input">false</bool>
+    <bool name="config_amazonusagestats_protometrics_globally_enabled">false</bool>
+    <bool name="config_amazonprofileservice_postotaflow_enabled">false</bool>
+    <bool name="config_amazonprofileservice_powertoinput_enabled">false</bool>
+    <bool name="def_amzpackagemanager_installer_source_adb_blocked">false</bool>
+    <bool name="config_privacy_filter_on">false</bool>
+</resources>
