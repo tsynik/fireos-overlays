@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="appliance_group_name_suggestions">
+        <item>Oshxona</item>
+        <item>Ovqatlanish xonasi</item>
+        <item>Yotoqxona</item>
+        <item>Asosiy yotoqxona</item>
+        <item>Oilaviy xona</item>
+        <item>Mehmonxona</item>
+        <item>Kabinet</item>
+        <item>Ofis</item>
+        <item>Vannaxona</item>
+        <item>Xoll</item>
+        <item>Dahliz</item>
+        <item>Yertoʻla</item>
+        <item>Garaj</item>
+        <item>Terrasa</item>
+        <item>Bogʻ</item>
+        <item>Pastki qavat</item>
+        <item>Yuqori qavat</item>
+    </string-array>
+</resources>
