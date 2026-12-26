@@ -1,13 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-		<string name="dialog_cancel_all_body">Вы уверены, что хотите удалить все загрузки? Все активные загрузки будут отменены.</string>
-		<string name="dialog_title_cancel_all_downloads">Удалить все загрузки</string>
-		<string name="download_low_storage_error">Не удалось загрузить — удалите элементы с устройства Fire TV, чтобы освободить достаточно места.</string>
-		<string name="download_now_body">Размер файла — %s. Вы уверены, что хотите загрузить его через мобильное подключение?</string>
-		<string name="f_audible_state_utterance">Доступно для прослушивания</string>
-		<string name="f_readable_state_utterance">Доступно для чтения</string>
-		<string name="recommended_connect_to_wifi_body_title">Размер %s превышает 50 МБ. Рекомендуется подключиться к сети Wi‑Fi перед загрузкой, чтобы избежать излишнего расхода трафика.</string>
-		<string name="recommended_connect_to_wifi_body">Размер загрузки превышает 50 МБ. Рекомендуется подключиться к сети Wi‑Fi перед загрузкой, чтобы избежать излишнего расхода трафика.</string>
     <string name="abc_action_bar_home_description_format">%1$s, %2$s</string>
     <string name="abc_action_bar_home_description">Перейти на главный экран</string>
     <string name="abc_action_bar_home_subtitle_description_format">%1$s, %2$s, %3$s</string>
@@ -48,6 +40,7 @@
     <string name="connect_to_wifi_body">Загрузка превышает 50 МБ, она не может быть выполнена через мобильное подключение. Подключитесь к сети Wi–Fi.</string>
     <string name="delete_download">Удалить</string>
     <string name="deselect_all">Отменить выбор всех</string>
+    <string name="dialog_cancel_all_body">Вы уверены, что хотите удалить все загрузки? Все активные загрузки будут отменены.</string>
     <string name="dialog_cannot_resume">Загрузка была прервана и не может быть продолжена.</string>
     <string name="dialog_delete_file_body">Удалить этот файл?</string>
     <string name="dialog_delete_file_title">Delete File</string>
@@ -58,13 +51,16 @@
     <string name="dialog_insufficient_space_on_external">Не удалось завершить загрузку. Недостаточно места на внешнем запоминающем устройстве.</string>
     <string name="dialog_media_not_found">Загрузка не выполнена. Внешний носитель недоступен.</string>
     <string name="dialog_queued_body">Этот файл находится в очереди на загрузку, поэтому он пока недоступен.</string>
+    <string name="dialog_title_cancel_all_downloads">Удалить все загрузки</string>
     <string name="dialog_title_not_available">Не удалось загрузить</string>
     <string name="dialog_title_queued_body">Файл в очереди</string>
     <string name="download_error">Загрузка не выполнена</string>
     <string name="download_failed_restart_text">Сбой загрузки — начните загрузку заново из этого приложения.</string>
     <string name="download_flag_waiting_for_wan">Нет мобильного подключения. Для выполнения загрузки подключитесь к мобильной сети.</string>
     <string name="download_flag_waiting_for_wifi">Нет Wi-Fi соединения. Для выполнения загрузки подключитесь к сети Wi-Fi.</string>
+    <string name="download_low_storage_error">Не удалось загрузить — удалите элементы с устройства Fire TV, чтобы освободить достаточно места.</string>
     <string name="download_no_application_title">Не удалось открыть файл</string>
+    <string name="download_now_body">Размер файла — %s. Вы уверены, что хотите загрузить его через мобильное подключение?</string>
     <string name="download_paused_at_text">Приостановлено на</string>
     <string name="download_paused_text">Приостановлено</string>
     <string name="download_queued">В очереди</string>
@@ -84,6 +80,7 @@
     <string name="f_airplane_mode_message">На устройстве включен режим «В самолете». Чтобы использовать эту функцию, режим «В самолете» нужно выключить.</string>
     <string name="f_airplane_mode_title">Режим «В самолете»</string>
     <string name="f_alert_state_utterance">Ошибка</string>
+    <string name="f_audible_state_utterance">Доступно для прослушивания</string>
     <string name="f_back_content_description">Назад</string>
     <string name="f_cancel_state_utterance">Отменить</string>
     <string name="f_cancel">Отменить</string>
@@ -155,6 +152,7 @@
     <string name="f_purchasing_disabled_message_fireos">Покупка содержимого недоступна на этом демонстрационном Fire TV</string>
     <string name="f_purchasing_disabled_message">Покупка содержимого недоступна на этом демонстрационном устройстве</string>
     <string name="f_purchasing_disabled_title">Покупка заблокирована</string>
+    <string name="f_readable_state_utterance">Доступно для чтения</string>
     <string name="f_ready_now_state_text">Готово</string>
     <string name="f_ready_to_use_state_utterance">Готовое</string>
     <string name="f_refine">Сортировать</string>
@@ -188,6 +186,8 @@
     <string name="mobile_network_data">Передача данных по мобильной сети</string>
     <string name="no_downloads">Нет загрузок</string>
     <string name="pause_button">Приостановить загрузку</string>
+    <string name="recommended_connect_to_wifi_body_title">Размер %s превышает 50 МБ. Рекомендуется подключиться к сети Wi‑Fi перед загрузкой, чтобы избежать излишнего расхода трафика.</string>
+    <string name="recommended_connect_to_wifi_body">Размер загрузки превышает 50 МБ. Рекомендуется подключиться к сети Wi‑Fi перед загрузкой, чтобы избежать излишнего расхода трафика.</string>
     <string name="remove_download">Удалить</string>
     <string name="resume_button">Продолжить загрузку</string>
     <string name="retry_download">Повторить попытку</string>
