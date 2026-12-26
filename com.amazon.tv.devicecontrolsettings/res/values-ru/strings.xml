@@ -979,7 +979,7 @@ Fire TV."</string>
     <string name="input_balanced">Balanced</string>
     <string name="input_bluetooth">Bluetooth</string>
     <string name="input_bluray">Blu-ray</string>
-    <string name="input_bluray_dvd">Bluray DVD</string>
+    <string name="input_bluray_dvd">Bluray/DVD</string>
     <string name="input_bs">BS</string>
     <string name="input_bs_4k">BS4K</string>
     <string name="input_cable">Cable</string>
@@ -1090,7 +1090,7 @@ Fire TV."</string>
     <string name="input_network">Network</string>
     <string name="input_not_connected_notification_text">Мы не можем подключиться к вашей приставке. Убедитесь, что она подключена к вашему Fire TV.</string>
     <string name="input_not_connected_notification_title">Проблема с телеприставкой</string>
-    <string name="input_optical">Optical S/PDIF</string>
+    <string name="input_optical">S/PDIF</string>
     <string name="input_pandora">Pandora</string>
     <string name="input_pc">PC</string>
     <string name="input_phono">Phono</string>
