@@ -362,7 +362,7 @@
     <string name="apps_sort_details_size_checked">"
 
 Праграмы адсартаваныя па памеры"</string>
-    <string name="apps_sort_details_size_unchecked">Сартаваць праграмы па аб'ёме займанай памяці</string>
+    <string name="apps_sort_details_size_unchecked">Сартаваць праграмы па аб\'ёме займанай памяці</string>
     <string name="apps_sort_title">Сартаванне</string>
     <string name="apps_sort_type_alphabetical">Па назве</string>
     <string name="apps_sort_type_recency">Па даўнасці выкарыстання</string>
@@ -534,7 +534,7 @@
     <string name="audio_static_navigation_sounds_on">"Гук навігацыі прайграваецца падчас перамяшчэння па экране тэлевізара і выбару элементаў.
 
 Націсніце «OK», каб выключыць гукі навігацыі."</string>
-    <string name="audio_surround_sound_title">Аб'ёмны гук</string>
+    <string name="audio_surround_sound_title">Аб\'ёмны гук</string>
     <string name="audiobooks_dialog_text">"На Fire TV можна слухаць аўдыякнігі з Audible або Kindle Unlimited.
 
 %s"</string>
