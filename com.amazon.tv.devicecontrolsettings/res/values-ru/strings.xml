@@ -754,12 +754,9 @@
     <string name="g1_5_all_done_add_soundbar_button">Добавить звуковую панель</string>
     <string name="g1_5_all_done_subtitle">"Телевизор готов.
 
-Можно сейчас добавить саундбар или AV-ресивер, чтобы управлять ими
-с Fire TV и Alexa. Либо сделайте это позже в настройках."</string>
-    <string name="g1_5_all_done_title">"Готово! Добавить саундбар или
-AV-ресивер?"</string>
-    <string name="g1_5_body">"Громкостью можно управлять с помощью Alexa и пульта
-Fire TV."</string>
+Можно сейчас добавить саундбар или AV-ресивер, чтобы управлять ими с Fire TV и Alexa. Либо сделайте это позже в настройках."</string>
+    <string name="g1_5_all_done_title">Готово! Добавить саундбар или AV-ресивер?</string>
+    <string name="g1_5_body">Громкостью можно управлять с помощью Alexa и пульта Fire TV</string>
     <string name="g1_5_title">Добавить саундбар или AV-ресивер?</string>
     <string name="g1_6_note">Подготовка к настройке. Это может занять несколько секунд.</string>
     <string name="g1_6_subtitle">"• Не в закрытом шкафу
@@ -2277,7 +2274,7 @@ Fire TV."</string>
     <string name="zts1_1_all_done_farfield_utterance_single_title">Теперь на %1$s можно переключаться через Alexa. Скажите %2$s. Чтобы вернуться на главный экран, скажите %3$s.</string>
     <string name="zts1_1_all_done_nearfield_utterance_multiple_title">Теперь на эти устройства можно переключаться через Alexa. Удерживайте  и скажите %1$s. Чтобы вернуться на главный экран, скажите %2$s.</string>
     <string name="zts1_1_all_done_nearfield_utterance_single_title">Теперь на %1$s можно переключаться через Alexa. Удерживайте  и скажите %2$s. Чтобы вернуться на главный экран, скажите %3$s.</string>
-    <string name="zts1_1_four_devices_utterance">%1$s, %2$s, %3$s, or %4$s</string>
+    <string name="zts1_1_four_devices_utterance">%1$s, %2$s, %3$s, или %4$s</string>
     <string name="zts1_1_manage_devices_title">Управлять устройствами и добавлять их можно в разделе Настройки > Управление оборудованием.</string>
     <string name="zts1_1_one_device_utterance">%1$s</string>
     <string name="zts1_1_three_devices_utterance">%1$s, %2$s, или %3$s</string>

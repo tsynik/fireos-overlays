@@ -755,10 +755,8 @@ Menyu > Sozlamalar > Qurilma sozlamalari > nomni o‘zgartirish uchun Televizor 
     <string name="g1_5_all_done_subtitle">"Televizor tayyor.
 
 Ularni Fire TV va Alexa bilan boshqarish uchun hozir soundbar yoki AV-resiver qo‘shishingiz mumkin. Yoki buni keyinroq sozlamalarda bajaring."</string>
-    <string name="g1_5_all_done_title">"Tayyor! Soundbar yoki
-AV-resiver qo‘shilsinmi?"</string>
-    <string name="g1_5_body">"Ovozni Alexa va Fire TV pulti
-yordamida boshqarish mumkin."</string>
+    <string name="g1_5_all_done_title">Tayyor! Soundbar yoki AV-resiver qo‘shilsinmi?</string>
+    <string name="g1_5_body">Ovozni Alexa va Fire TV pulti yordamida boshqarish mumkin</string>
     <string name="g1_5_title">Soundbar yoki AV-resiver qo‘shilsinmi?</string>
     <string name="g1_6_note">Sozlashga tayyorlanmoqda. Bu bir necha soniya davom etishi mumkin.</string>
     <string name="g1_6_subtitle">"• Yopiq shkafda emas
@@ -2135,5 +2133,159 @@ Joriy TV-provayder:
     <string name="stb_channel_confirmation_title">Kanalni tasdiqlash</string>
     <string name="stb_channel_number_padding_title">Kanal raqamini to‘ldirish</string>
     <string name="stb_command_channel_confirmation_description">Kanal raqami kiritilgandan so‘ng %1$s qurilmasiga yuboriladigan tasdiqlash buyrug‘ini o‘zgartiring.</string>
-    <string name="stb_device_type">TV-pristavka</string>
+    <string name="stb_device_type">TV pristavka</string>
+    <string name="stb_dialog_change_profile_description">%1$s qurilmasining IQ-profilini oʻzgartirish sozlamalaringizni bekor qilmaydi.</string>
+    <string name="stb_infrared_options">IQ parametrlari</string>
+    <string name="stb_input_location">%1$s - %2$s</string>
+    <string name="stb_loading_lineups_indicator">Provayderlar yuklanmoqda</string>
+    <string name="stb_menu_header_description">"Fire TV %1$s qurilmasini qanday boshqarishini va TV-provayder sozlamalarini boshqarish.
+
+Joylashuv:
+%2$s"</string>
+    <string name="stb_menu_header_description_graspa">"Fire TV %1$s qurilmasini qanday boshqarishini va TV-provayder sozlamalarini boshqarish.
+
+Joylashuv:
+%2$s
+Ushbu jihozni Fire TV Blaster boshqaradi"</string>
+    <string name="stb_number_padding_description">Kanallarni almashtirishni tezlashtirish uchun yoki %1$s qurilmasiga kanal raqami oldidan boshlangʻich nollar kerak boʻlsa tanlang.</string>
+    <string name="stb_number_padding_label">Toʻldirish:</string>
+    <string name="stb_onboarding_continue_button">Boshlash</string>
+    <string name="stb_onboarding_do_later_button">Keyinroq bajarish</string>
+    <string name="stb_onboarding_notification_subtitle">Ilovani yuklab olish va oʻrnatish uchun oching</string>
+    <string name="stb_onboarding_notification_title">%1$s ilovasini oʻrnating</string>
+    <string name="stb_onboarding_screen_description">"Koʻproq maʼlumot olish va %1$s ilovasini oʻrnatish uchun «Boshlash» tugmasini tanlang.
+Uni keyinroq ham oʻrnatish mumkin."</string>
+    <string name="stb_onboarding_screen_title">Fire TV da %1$s ga ruxsat ochilsinmi?</string>
+    <string name="stb_setup_will_take_up_to_10_minutes">Sozlash 5–10 daqiqa vaqt oladi</string>
+    <string name="ste1_0_channel_switching_after_execution_sub_title">Kanallarni almashtirish amalga oshdimi?</string>
+    <string name="ste1_0_channel_switching_sub_title">Fire TV %s da kanallarni almashtira olishini tekshirish uchun «Keyingi» tugmasini bosing</string>
+    <string name="ste1_0_channel_switching_title">Kanallarni almashtirish</string>
+    <string name="ste1_0_power_toggle_after_execution_sub_title">%s ni yoqish va oʻchirish amalga oshdimi?</string>
+    <string name="ste1_0_power_toggle_sub_title">Fire TV %s ni yoqa olishi va oʻchira olishini tekshirish uchun «Keyingi» tugmasini bosing</string>
+    <string name="ste1_0_power_toggle_title">Quvvatni almashtirish</string>
+    <string name="ste1_6_title">Endi %1$s qurilmasini Alexa orqali boshqarish mumkin. %2$s yoki %3$s deb ayting.</string>
+    <string name="ste1_6_title_without_alexa">Endi %1$s qurilmasini Fire TV pulti bilan boshqarish mumkin.</string>
+    <string name="ste_1_4_description_param">Shekilli, %1$s qurilmasi bilan bogʻlanib boʻlmayapti. Toʻgʻri %1$s provayderi tanlanganini tekshiring. Shuningdek, sozlashni davom ettirib, buni keyinroq bajarishingiz mumkin.</string>
+    <string name="ste_1_4_title_param">Bogʻlanib boʻlmayapti</string>
+    <string name="subtitle_learned_input">Oʻrganilgan tugma</string>
+    <string name="switch_off">OʻCHIQ</string>
+    <string name="switch_on">YONIQ</string>
+    <string name="t1_2_title">Televizoringiz qaysi markali?</string>
+    <string name="t1_4_fire_tv_cube_will_attempt_to_test_your_device_menu_on">Keyingi bosqichda televizor menyusini ochamiz. Ekranni kuzatib boring.</string>
+    <string name="t1_4_fire_tv_cube_will_attempt_to_test_your_device_menu_on_attempts">"Keyingi bosqichda televizor menyusini ochamiz. Ekranni kuzatib boring.
+(Urinish: %1$d / %2$d)"</string>
+    <string name="t1_5_do_you_see_menu_on">Televizor ekranida menyuni koʻryapsizmi?</string>
+    <string name="t6_0_title">Endi Fire TV jihozlaringizga qanday ulanganini aniqlaymiz.</string>
+    <string name="t6_16_description">"• Boshqa kirish bilan qayta urinib koʻring.
+• Fire TV ni qayerga qoʻyish yaxshiroq ekanini joylashtirish boʻyicha qoʻllanmadan koʻring va qayta urinib koʻring.
+• Sozlashni davom ettiring va buni keyinroq bajaring."</string>
+    <string name="t6_16_title">Afsuski, Fire TV ga qaytib boʻlmadi. Quyidagilarni sinab koʻring:</string>
+    <string name="t6_1_title">Hozir televizorda qaysi kirish tanlangan?</string>
+    <string name="t6_38_title">Hali ham Fire TV kirishi tanlanganga oʻxshaydi. Davom etish uchun  tugmasini bosing.</string>
+    <string name="t6_3_title">Televizor pulti bilan boshqa kirishga, masalan antenna yoki kabel TV ga oʻting. Bir necha soniyadan soʻng qaytamiz.</string>
+    <string name="t6_41_title_avr">Keyingi bosqichda Fire TV AV-resiverga qanday ulanganini aniqlaymiz.</string>
+    <string name="t6_41_title_soundbar">Keyingi bosqichda Fire TV saundbarga qanday ulanganini aniqlaymiz.</string>
+    <string name="temp_make_sure_device_has_line_of_sight_receiver">Tanlangan qurilma va AV-resiver oʻrtasida toʻgʻridan-toʻgʻri koʻrinish borligiga ishonch hosil qiling.</string>
+    <string name="temp_make_sure_device_has_line_of_sight_soundbar">Tanlangan qurilma va saundbar oʻrtasida toʻgʻridan-toʻgʻri koʻrinish borligiga ishonch hosil qiling.</string>
+    <string name="temp_make_sure_device_has_line_of_sight_with_ir_extender_receiver">"Tanlangan qurilma va AV-resiver oʻrtasida toʻgʻridan-toʻgʻri koʻrinish borligiga ishonch hosil qiling.
+AV-resiverni ovoz bilan boshqarish uchun IQ-uzaytirgichdan foydalaning."</string>
+    <string name="temp_make_sure_device_has_line_of_sight_with_ir_extender_soundbar">"Tanlangan qurilma va saundbar oʻrtasida toʻgʻridan-toʻgʻri koʻrinish borligiga ishonch hosil qiling.
+Saundbarni ovoz bilan boshqarish uchun IQ-uzaytirgichdan foydalaning."</string>
+    <string name="temp_make_sure_device_is_in_the_same_room_avr">Tanlangan qurilma AV-resiver bilan bir xonada joylashganiga ishonch hosil qiling.</string>
+    <string name="temp_make_sure_device_is_in_the_same_room_soundbar">Tanlangan qurilma saundbar bilan bir xonada joylashganiga ishonch hosil qiling.</string>
+    <string name="temp_which_device_you_use_to_control_device_avr">AV-resiverni qaysi qurilma bilan boshqarmoqchisiz?</string>
+    <string name="temp_which_device_you_use_to_control_device_soundbar">Saundbarni qaysi qurilma bilan boshqarmoqchisiz?</string>
+    <string name="test_input">Kirishni tekshirish</string>
+    <string name="test_volume_again_did_it_work_receiver">Yana bir bor urinib ko‘rish kerak. Fire TV pultini resiverga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing. Musiqa ovozi o‘zgardimi va ovoz kerakli audio qurilmadan chiqdimi? (%1$d/%2$d urinish)</string>
+    <string name="test_volume_again_did_it_work_soundbar">Yana bir bor urinib ko‘rish kerak. Fire TV pultini soundbarga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing. Musiqa ovozi o‘zgardimi va ovoz kerakli audio qurilmadan chiqdimi? (%1$d/%2$d urinish)</string>
+    <string name="test_volume_again_did_it_work_tv">Yana bir bor urinib ko‘rish kerak. Fire TV pultini televizorga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing. Musiqa ovozi o‘zgardimi va ovoz kerakli audio qurilmadan chiqdimi? (%1$d/%2$d urinish)</string>
+    <string name="test_volume_again_title_receiver">"Yana bir bor urinib ko‘rish kerak. Fire TV pultini resiverga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing.
+(%1$d/%2$d urinish)"</string>
+    <string name="test_volume_again_title_soundbar">"Yana bir bor urinib ko‘rish kerak. Fire TV pultini soundbarga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing.
+(%1$d/%2$d urinish)"</string>
+    <string name="test_volume_again_title_tv">"Yana bir bor urinib ko‘rish kerak. Fire TV pultini televizorga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing.
+(%1$d/%2$d urinish)"</string>
+    <string name="three_times">Uch marta</string>
+    <string name="timers_card">Taymerlar</string>
+    <string name="tivo">TiVo</string>
+    <string name="toggle">Quvvatni almashtirish</string>
+    <string name="toggle_button_off">O‘CHIQ</string>
+    <string name="toggle_button_on">YONIQ</string>
+    <string name="top_level_av_receiver_soundbar_description">Fire TV Cube %1$s qurilmasini qanday boshqarishini nozik sozlash.</string>
+    <string name="top_level_avr_description">Fire TV resiverni qanday boshqarishini nozik sozlash.</string>
+    <string name="top_level_avr_description_graspa">"Fire TV resiverni qanday boshqarishini nozik sozlash.
+
+Bu uskunani Fire TV Blaster boshqaradi."</string>
+    <string name="top_level_soundbar_description">Fire TV soundbarni qanday boshqarishini nozik sozlash.</string>
+    <string name="top_level_soundbar_description_graspa">"Fire TV soundbarni qanday boshqarishini nozik sozlash.
+
+Bu uskunani Fire TV Blaster boshqaradi."</string>
+    <string name="top_level_tv_description">Fire TV televizorni qanday boshqarishini nozik sozlash.</string>
+    <string name="top_level_tv_description_graspa">"Fire TV televizorni qanday boshqarishini nozik sozlash.
+
+Bu uskunani Fire TV Blaster boshqaradi."</string>
+    <string name="top_level_tv_title">TV</string>
+    <string name="tts1_0_description">Afsuski, serverga ulanib bo‘lmayapti. Wi-Fi ulanishini tekshirib, qayta urinib ko‘ring. Muammo takrorlansa, Amazon qo‘llab-quvvatlash xizmatiga murojaat qiling.</string>
+    <string name="turn_off">O‘chirish</string>
+    <string name="turn_on">Yoqish</string>
+    <string name="tv_input_title">TV kirishi</string>
+    <string name="twice">Ikki marta</string>
+    <string name="unchecked">Belgilanmagan</string>
+    <string name="unknown">Noma’lum</string>
+    <string name="video_rating_description">Video reytingi</string>
+    <string name="volume_control_description">Agar ovoz kechikish bilan o‘zgarsa yoki o‘chsa, bu yerda «Fire TV pulti» ni tanlang. Ovozni boshqarish IR-signalini Fire TV pulti yuboradi.</string>
+    <string name="volume_control_device_item_avr_message">Fire TV ni ko‘rayotganda ovoz resiverga chiqariladi.</string>
+    <string name="volume_control_device_item_soundbar_message">Fire TV ni ko‘rayotganda ovoz soundbarga chiqariladi.</string>
+    <string name="volume_control_device_item_tv_message">Fire TV ni ko‘rayotganda ovoz televizorga chiqariladi.</string>
+    <string name="volume_control_device_message">Fire TV ni ko‘rayotganda Fire TV ovoz buyruqlarini qaysi qurilmaga yuborishini tanlash.</string>
+    <string name="volume_control_device_title">Ovozni boshqarish qurilmasi</string>
+    <string name="volume_control_lucky_l_description">Ovozni o‘chirish, ovoz va quvvat tugmalarini bosganda IR-signalni Fire TV pulti yuboradi. Buning uchun pult va uskuna o‘rtasida to‘g‘ridan-to‘g‘ri ko‘rinish bo‘lishi kerak. Agar biror uskuna yashirin bo‘lsa, Fire TV Cube ni tanlang.</string>
+    <string name="volume_control_lucky_l_title">Fire TV pulti</string>
+    <string name="volume_control_stark_description">Ovozni o‘chirish, ovoz va quvvat tugmalarini bosganda IR-signalni Fire TV Cube yuboradi. Agar biror uskuna shkafda bo‘lsa, bu variantni tanlang. Agar bu tugmalar kechikish bilan ishlasa, «Fire TV pulti» ni tanlang.</string>
+    <string name="volume_control_stark_title">Fire TV Cube</string>
+    <string name="volume_control_title">Ovoz va quvvat tugmalari</string>
+    <string name="volume_down">Ovoz −</string>
+    <string name="volume_increments_accessibility_ff">Ovoz qadamini oshirish uchun yo‘nalish tugmalarining aylana tugmasida «O‘ngga» ni bosing.</string>
+    <string name="volume_increments_accessibility_rwd">Ovoz qadamini kamaytirish uchun yo‘nalish tugmalarining aylana tugmasida «Chapga» ni bosing.</string>
+    <string name="volume_increments_description">Alexa’dan ovozni o‘zgartirishni so‘raganingizda %1$s qurilmasi ovozining necha darajaga o‘zgarishini tanlang.</string>
+    <string name="volume_increments_description_avr">Alexa’dan ovozni o‘zgartirishni so‘raganingizda resiver ovozining necha darajaga o‘zgarishini tanlang.</string>
+    <string name="volume_increments_description_soundbar">Alexa’dan ovozni o‘zgartirishni so‘raganingizda soundbar ovozining necha darajaga o‘zgarishini tanlang.</string>
+    <string name="volume_increments_description_tv">Alexa’dan ovozni o‘zgartirishni so‘raganingizda televizor ovozining necha darajaga o‘zgarishini tanlang.</string>
+    <string name="volume_increments_header_value">Bir martada qadamlar:</string>
+    <string name="volume_increments_title">Ovoz qadamlari</string>
+    <string name="volume_up">Ovoz +</string>
+    <string name="wii">Nintendo Wii</string>
+    <string name="wii_u">Nintendo Wii U</string>
+    <string name="xbox">Xbox</string>
+    <string name="xbox_360">Xbox 360</string>
+    <string name="xbox_one">Xbox One</string>
+    <string name="xbox_skill_added_description">Xbox ni bitta ibora bilan boshqarish uchun unga televizor kirishini tayinlang.</string>
+    <string name="xbox_skill_added_title">Qurilma topildi</string>
+    <string name="yes">Ha</string>
+    <string name="zts1_0_add_device">Qurilma qo‘shish</string>
+    <string name="zts1_0_add_device_multiple">Qurilmalar qo‘shish: %1$d</string>
+    <string name="zts1_0_not_now">Hozir emas</string>
+    <string name="zts1_0_subtitle2">Qurilmani olib tashlash uchun belgilashni bekor qiling.</string>
+    <string name="zts1_0_subtitle_multiple">Bu qurilmalar topildi. Ularni Fire TV pulti va Alexa orqali boshqarish uchun qo‘shing.</string>
+    <string name="zts1_0_subtitle_single">%1$s qurilmasi %2$s %3$s da topildi. Uni Fire TV pulti va Alexa orqali boshqarish uchun qo‘shing.</string>
+    <string name="zts1_0_title_multiple">Fire TV ga qurilmalar qo‘shing</string>
+    <string name="zts1_0_title_single">Fire TV ga %1$s qo‘shing</string>
+    <string name="zts1_1_all_done_farfield_utterance_multiple_title">Endi bu qurilmalarga Alexa orqali o‘tish mumkin. %1$s deb ayting. Asosiy ekranga qaytish uchun %2$s deb ayting.</string>
+    <string name="zts1_1_all_done_farfield_utterance_single_title">Endi %1$s ga Alexa orqali o‘tish mumkin. %2$s deb ayting. Asosiy ekranga qaytish uchun %3$s deb ayting.</string>
+    <string name="zts1_1_all_done_nearfield_utterance_multiple_title">Endi bu qurilmalarga Alexa orqali o‘tish mumkin.  ni bosib turing va %1$s deb ayting. Asosiy ekranga qaytish uchun %2$s deb ayting.</string>
+    <string name="zts1_1_all_done_nearfield_utterance_single_title">Endi %1$s ga Alexa orqali o‘tish mumkin.  ni bosib turing va %2$s deb ayting. Asosiy ekranga qaytish uchun %3$s deb ayting.</string>
+    <string name="zts1_1_four_devices_utterance">%1$s, %2$s, %3$s yoki %4$s</string>
+    <string name="zts1_1_manage_devices_title">Qurilmalarni boshqarish va qo‘shish Sozlamalar > Uskunalarni boshqarish bo‘limida amalga oshiriladi.</string>
+    <string name="zts1_1_one_device_utterance">%1$s</string>
+    <string name="zts1_1_three_devices_utterance">%1$s, %2$s yoki %3$s</string>
+    <string name="zts1_1_two_devices_utterance">%1$s yoki %2$s</string>
+    <string name="zts_activity_input_changed_body">Qurilmani Alexa orqali boshqaring</string>
+    <string name="zts_activity_input_changed_header">%1$s qurilmasida yangi kirish: %2$s</string>
+    <string name="zts_activity_input_changed_menu_button_text">Boshqarish: %1$s</string>
+    <string name="zts_device_added_successfully_body">Qurilmani Alexa orqali boshqaring</string>
+    <string name="zts_device_added_successfully_header">%1$s sozlash yakunlandi</string>
+    <string name="zts_device_added_successfully_menu_button_text">Boshqarish: %1$s</string>
+    <string name="zts_devices_added_successfully_body">Qurilmalarni Alexa orqali boshqaring</string>
+    <string name="zts_devices_added_successfully_header">Sozlash yakunlandi</string>
+    <string name="zts_devices_added_successfully_menu_button_text">Qurilmalarni boshqarish</string>
 </resources>

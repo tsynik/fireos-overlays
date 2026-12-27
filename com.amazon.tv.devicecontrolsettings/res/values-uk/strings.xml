@@ -754,12 +754,9 @@
     <string name="g1_5_all_done_add_soundbar_button">Додати звукову панель</string>
     <string name="g1_5_all_done_subtitle">"Телевізор готовий.
 
-Можна зараз додати саундбар або AV-ресивер, щоб керувати ними
-з Fire TV і Alexa. Або зробіть це пізніше в налаштуваннях."</string>
-    <string name="g1_5_all_done_title">"Готово! Додати саундбар або
-AV-ресивер?"</string>
-    <string name="g1_5_body">"Гучністю можна керувати за допомогою Alexa і пульта
-Fire TV."</string>
+Можна зараз додати саундбар або AV-ресивер, щоб керувати ними з Fire TV і Alexa. Або зробіть це пізніше в налаштуваннях."</string>
+    <string name="g1_5_all_done_title">Готово! Додати саундбар або AV-ресивер?</string>
+    <string name="g1_5_body">Гучністю можна керувати за допомогою Alexa і пульта Fire TV</string>
     <string name="g1_5_title">Додати саундбар або AV-ресивер?</string>
     <string name="g1_6_note">Підготовка до налаштування. Це може зайняти кілька секунд.</string>
     <string name="g1_6_subtitle">"• Не в закритій шафі
@@ -1047,8 +1044,6 @@ Fire TV."</string>
 2. Переходите до наступного входу, натиснувши «Вверх» на навігаційній панелі.
 
 3. Натискаєте «OK» для підтвердження."</string>
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
     <string name="input_change_option_unknown">Невідомо</string>
     <string name="input_change_options_description">Виберіть метод, який використовується для зміни входів вашого телевізора за допомогою оригінального пульта дистанційного керування. Fire TV слідуватиме тому ж методу, коли ви скажете %1$s.</string>
     <string name="input_change_options_title">Параметри зміни входу</string>
@@ -1585,20 +1580,712 @@ Fire TV."</string>
 • не ближче 30 см від колонок"</string>
     <string name="ls1_1_title">Переконайтеся, що Fire TV Cube:</string>
     <string name="ls1_1_title_lucky_l">Зачекайте, триває підготовка Fire TV.</string>
-    <string name="ls2_1_is_this_the_same_stb">Це той самий %1$s, що ви використовуєте з ТВ-навичкою Alexa %2$s?</string>
+    <string name="ls2_1_is_this_the_same_stb">Це той самий %1$s, що ви використовуєте з ТБ-навичкою Alexa %2$s?</string>
     <string name="ls2_2_all_we_need_to_do_is_make_sure">Зрозуміло! Тепер потрібно переконатися, що на %1$s перемикаються правильні входи.</string>
     <string name="ls2_4_would_you_like_to_reconfigure">Зрозуміло! Налаштувати заново входи для %1$s?</string>
     <string name="ls3_2_something_went_wrong">Не вдалося підключитися</string>
     <string name="ls3_2_we_are_having_trouble_connecting">На жаль, виникла проблема з підключенням. Повторіть спробу.</string>
     <string name="ls3_3_confirming_your_zip_code">Далі налаштуємо керування пристроєм %1$s. Ваш поштовий індекс — %2$s?</string>
     <string name="ls3_7_no_zip_code_associated_with">Далі налаштуємо керування пристроєм %1$s. Почнемо з поштового індексу.</string>
-    <string name="ls4_1_please_wait_while_we_start">Зачекайте, триває пошук ТВ-провайдерів у вашому регіоні.</string>
+    <string name="ls4_1_please_wait_while_we_start">Зачекайте, триває пошук ТБ-провайдерів у вашому регіоні.</string>
     <string name="ls4_3_no_lineups_for_zip_available">"Схоже, поштовий індекс неправильний або не підтримується.
 Щоб продовжити, потрібен дійсний %1$s або підтримуваний індекс."</string>
     <string name="ls4_4_provider_not_listed">Провайдера немає в списку</string>
-    <string name="ls4_4_select_your_tv_provider">Хто ваш ТВ-провайдер?</string>
+    <string name="ls4_4_select_your_tv_provider">Хто ваш ТБ-провайдер?</string>
     <string name="ls4_5_lineup_not_listed">Пакета каналів немає в списку</string>
     <string name="ls4_5_select_your_tv_lineup">Який у вас пакет каналів %1$s?</string>
-    <string name="ls5_1_lineup_not_listed">Схоже, ваш пакет каналів не підтримується. Але давайте з’ясуємо, як %1$s підключена до обладнання.</string>
-    <string name="ls5_1_provider_not_listed">Схоже, ваш провайдер не підтримується. Але давайте з’ясуємо, як %1$s підключена до обладнання.</string>
-    <string name="ls5_3_it_looks_like_lineup_not_available">Схоже, ваш пакет каналів не підvvvv 
+    <string name="ls5_1_lineup_not_listed">Схоже, ваш пакет каналів не підтримується. Але з’ясуймо, як %1$s підключено до обладнання.</string>
+    <string name="ls5_1_provider_not_listed">Схоже, ваш провайдер не підтримується. Але з’ясуймо, як %1$s підключено до обладнання.</string>
+    <string name="ls5_3_it_looks_like_lineup_not_available">Схоже, ваш пакет каналів не підтримується. Налаштувати заново підключення %1$s до обладнання?</string>
+    <string name="ls5_3_it_looks_like_provider_not_available">Схоже, ваш провайдер не підтримується. Налаштувати заново підключення %1$s до обладнання?</string>
+    <string name="lse1_0_ir_extender_description">"Для керування пристроєм %1$s через Alexa потрібен ІЧ-подовжувач. Якщо він у вас є, підключіть його зараз.
+• Підключіть кабель ІЧ-подовжувача до %2$s.
+• Розмістіть випромінювач ІЧ-подовжувача перед пристроєм %1$s."</string>
+    <string name="lse1_0_its_connected">Підключено</string>
+    <string name="lse1_0_skip">Пропустити</string>
+    <string name="lse1_0_title">Підключіть ІЧ-подовжувач</string>
+    <string name="lse1_10_no_ir_device_to_control_description">Для керування пристроєм %1$s потрібна новіша версія пульта Fire TV.</string>
+    <string name="lse1_10_no_ir_device_to_control_title">Пульт не підтримується</string>
+    <string name="lse1_4_disclaimer">*Можливість переглядати контент вашого DTH-провайдера не означає жодного зв’язку між Amazon Fire TV та цим провайдером</string>
+    <string name="lse1_4_provider_not_listed">Провайдера немає в списку</string>
+    <string name="lse1_4_select_your_provider">Хто ваш провайдер %s?</string>
+    <string name="lse1_7_ir_extender_education_description">Для керування пристроєм %1$s потрібно придбати ІЧ-подовжувач.</string>
+    <string name="lse1_7_ir_extender_education_title">Потрібен ІЧ-подовжувач</string>
+    <string name="lse1_9_ir_remote_control_used_description">Пристроєм %1$s можна керувати з пульта Fire TV.</string>
+    <string name="ltv1_0_title">Ви користуєтеся зовнішньою ТБ-приставкою чи перемикаєте канали на телевізорі?</string>
+    <string name="ltv2_0_title">Як називати цей пристрій: супутникове чи кабельне ТБ?</string>
+    <string name="manage_equipment_description">Тонке налаштування того, як Fire TV керує телевізором, аудіо та іншим обладнанням.</string>
+    <string name="manage_equipment_settings_search_description">Додавання та налаштування обладнання, яким можуть керувати Fire TV та Alexa, наприклад саундбара або AV-ресивера.</string>
+    <string name="manage_equipment_title">Керування пристроями</string>
+    <string name="manual">Уручну</string>
+    <string name="matter_prompt_description_authorization_no_parameters">Дозволити трансляцію на ваш Fire TV?</string>
+    <string name="matter_prompt_description_authorization_with_app_name">Дозволити трансляцію в %1$s на цьому Fire TV з вашого телефона?</string>
+    <string name="matter_prompt_description_authorization_with_commissionee_name">Дозволити пристрою %1$s трансляцію на ваш Fire TV?</string>
+    <string name="matter_prompt_description_authorization_with_commissionee_name_and_app_name">Дозволити пристрою %1$s трансляцію в %2$s на цьому Fire TV?</string>
+    <string name="matter_prompt_description_reverse_pin_no_parameters">Введіть PIN-код нижче в додатку на мобільному пристрої. Для цього додатка це потрібно зробити лише один раз.</string>
+    <string name="matter_prompt_description_reverse_pin_with_app_name">Введіть PIN-код нижче в додатку %1$s на мобільному пристрої. Для цього додатка це потрібно зробити лише один раз.</string>
+    <string name="matter_prompt_description_reverse_pin_with_commissionee_name">Щоб транслювати з %1$s, введіть PIN-код нижче в додатку на мобільному пристрої. Для цього додатка це потрібно зробити лише один раз.</string>
+    <string name="matter_prompt_description_reverse_pin_with_commissionee_name_and_app_name">Щоб транслювати з %1$s, введіть PIN-код нижче в додатку %2$s на мобільному пристрої. Для цього додатка це потрібно зробити лише один раз.</string>
+    <string name="matter_prompt_for_commission_pin_code_enter_error">Неправильний PIN-код</string>
+    <string name="matter_prompt_for_commission_pin_code_enter_title">Введіть PIN-код, показаний на %1$s</string>
+    <string name="matter_prompt_for_commission_pin_code_enter_title_no_parameters">Введіть PIN-код, показаний на телефоні</string>
+    <string name="matter_prompt_title_allow_casting_request">Запит на трансляцію</string>
+    <string name="max_value_label">" (макс.)"</string>
+    <string name="media_player">Media Player</string>
+    <string name="menu_main">Головне меню</string>
+    <string name="milliseconds">" мс"</string>
+    <string name="mini_detail_known_for">Відомий як %s</string>
+    <string name="mini_details_year_range">%1$s - %2$s</string>
+    <string name="more_description">Ще</string>
+    <string name="more_info">Докладніше</string>
+    <string name="more_ways_to_watch">"Варіанти
+перегляду"</string>
+    <string name="music_videos_views">Перегляди</string>
+    <string name="music_videos_watch_on_vevo">Дивитися на Vevo</string>
+    <string name="mute_toggle">Перемкнення звуку</string>
+    <string name="my_account_card">Мій обліковий запис</string>
+    <string name="network_card">Мережа</string>
+    <string name="nintendo_switch">Nintendo Switch</string>
+    <string name="not_switch_inputs_title">Не вибрано</string>
+    <string name="notification_center_card">Сповіщення</string>
+    <string name="notification_channel_name">Канал сповіщень керування пристроями</string>
+    <string name="notification_menu_button_action">Зробити зараз!</string>
+    <string name="num_enter">Введення</string>
+    <string name="number_padding_label">Доповнення:</string>
+    <string name="off">ВИМК</string>
+    <string name="ok">ОК</string>
+    <string name="once">Один раз</string>
+    <string name="open_paren">(</string>
+    <string name="optical">Оптичний</string>
+    <string name="orb_search_action">Пошук</string>
+    <string name="ota1_10_title">Схоже, поштовий індекс неправильний або не підтримується. Щоб продовжити, потрібен дійсний або підтримуваний індекс.</string>
+    <string name="ota1_11_title">Далі налаштуємо керування ТВ-антеною. Ваш поштовий індекс — %1$s?</string>
+    <string name="ota1_1_note">Підготовка до налаштування. Це може тривати кілька секунд.</string>
+    <string name="ota1_3_title">Далі налаштуємо керування антеною. Почнемо з поштового індексу.</string>
+    <string name="ota1_7_loading_title">Зачекайте, завантажуються відомості про пакети каналів у вашому регіоні.</string>
+    <string name="ota1_7_title">Який у вас пакет ефірних каналів?</string>
+    <string name="ota2_10_title">"Схоже, не вдалося переключитися на %1$s.
+Натисніть  для продовження."</string>
+    <string name="ota2_11_title">З поверненням. Натисніть «Далі» для продовження.</string>
+    <string name="ota2_4_subtitle_avr">Натисніть , якщо ви не перемикаєте входи на ресивері</string>
+    <string name="ota2_4_subtitle_soundbar">Натисніть , якщо ви не перемикаєте входи на саундбарі</string>
+    <string name="ota2_4_title_avr_antenna">Виберіть вхід ресивера, який використовується з антеною.</string>
+    <string name="ota2_4_title_avr_cable">Виберіть вхід ресивера, який використовується з кабельним ТБ.</string>
+    <string name="ota2_4_title_avr_satellite">Виберіть вхід ресивера, який використовується із супутниковим ТБ.</string>
+    <string name="ota2_4_title_soundbar_antenna">Виберіть вхід саундбара, який використовується з антеною.</string>
+    <string name="ota2_4_title_soundbar_cable">Виберіть вхід саундбара, який використовується з кабельним ТБ.</string>
+    <string name="ota2_4_title_soundbar_satellite">Виберіть вхід саундбара, який використовується із супутниковим ТБ.</string>
+    <string name="ota2_5_title_BS">Зараз переключимося на супутникове мовлення BS. Натисніть «Далі», коли будете готові.</string>
+    <string name="ota2_5_title_CS">Зараз переключимося на супутникове мовлення CS. Натисніть «Далі», коли будете готові.</string>
+    <string name="ota2_5_title_antenna">Зараз переключимося на антену. Натисніть «Далі», коли будете готові.</string>
+    <string name="ota2_5_title_cable">Зараз переключимося на кабельне ТБ. Натисніть «Далі», коли будете готові.</string>
+    <string name="ota2_5_title_satellite">Зараз переключимося на супутникове ТБ. Натисніть «Далі», коли будете готові.</string>
+    <string name="ota2_8_title">Схоже, не вдається перемикати входи на телевізорі. Натисніть «Далі» для продовження.</string>
+    <string name="ota2_9_change_channel_instruction_1">Щоб перемикати канали через Alexa, скажіть %1$s.</string>
+    <string name="ota2_9_change_channel_instruction_2">Щоб перемикати канали через Alexa, скажіть %1$s або %2$s.</string>
+    <string name="ota2_9_switch_back_to_fire_tv_instruction">Щоб повернутися на Fire TV, скажіть %1$s.</string>
+    <string name="ota2_9_title_input_switching_not_successful">%1$s, скажіть %2$s або %3$s.</string>
+    <string name="ota2_9_title_input_switching_not_successful_non_us">%1$s, скажіть %2$s.</string>
+    <string name="ota2_9_title_input_switching_successful">Тепер можна сказати %1$s. %2$s, скажіть %3$s або %4$s. Щоб повернутися на Fire TV, скажіть %5$s.</string>
+    <string name="ota2_9_title_input_switching_successful_non_us">Тепер можна сказати %1$s. %2$s, скажіть %3$s. Щоб повернутися на Fire TV, скажіть %4$s.</string>
+    <string name="ota2_9_title_switching_back_to_fire_tv_not_successful">Тепер можна сказати %1$s. %2$s, скажіть %3$s або %4$s.</string>
+    <string name="ota2_9_title_switching_back_to_fire_tv_not_successful_non_us">Тепер можна сказати %1$s. %2$s, скажіть %3$s.</string>
+    <string name="ota2_9_to_control_your_activity_antenna">Щоб керувати антеною через Alexa</string>
+    <string name="ota2_9_to_control_your_activity_cable">Щоб керувати кабельним ТБ через Alexa</string>
+    <string name="ota2_9_to_control_your_activity_satellite">Щоб керувати супутниковим ТБ через Alexa</string>
+    <string name="ota2_9_you_can_now_say_1">Тепер можна сказати %1$s.</string>
+    <string name="ota_after_input_change_delay_decreaments_accessibility_rwd">Щоб зменшити затримку зміни входу, натисніть «Вліво».</string>
+    <string name="ota_after_input_change_delay_description">Якщо %1$s не реагує на ІЧ-сигнали після перемикання входу, збільште цю затримку.</string>
+    <string name="ota_after_input_change_delay_increments_accessibility_ff">Щоб збільшити затримку зміни входу, натисніть «Вправо».</string>
+    <string name="ota_after_input_change_delay_tittle">Затримка зміни входу</string>
+    <string name="ota_after_input_change_delay_value">Затримка:</string>
+    <string name="ota_change_inputs_description">"Змінити входи, на які виконується перемикання для перегляду ТВ-ефіру.
+
+%1$s"</string>
+    <string name="ota_change_lineup_description">"Виберіть цей варіант, якщо з поточним пакетом каналів телевізор перемикається не на той канал.
+
+Поточний пакет:
+%1$s"</string>
+    <string name="ota_channel_digit_separation_decrements_accessibility_rwd">Щоб зменшити затримку між цифрами каналу, натисніть «Вліво».</string>
+    <string name="ota_channel_digit_separation_description">Якщо %1$s отримує не всі цифри номера під час перемикання каналів, збільште цей інтервал.</string>
+    <string name="ota_channel_digit_separation_increments_accessibility_ff">Щоб збільшити затримку між цифрами каналу, натисніть «Вправо».</string>
+    <string name="ota_channel_digit_separation_title">Інтервал між цифрами каналу</string>
+    <string name="ota_common_switching_multiple_inputs">Перемикання входів</string>
+    <string name="ota_common_switching_single_input">Перемикання входу</string>
+    <string name="ota_confirmation_function_command_item_description">Змінити команду підтвердження, яка надсилається телевізору після введення номера каналу.</string>
+    <string name="ota_confirmation_function_description">Виберіть, чи потрібна телевізору команда підтвердження після введення номера каналу для перемикання.</string>
+    <string name="ota_confirmation_function_disabled_item_description">Зараз після введення номера каналу телевізору не надсилається жодна команда.</string>
+    <string name="ota_ir_options_description">Налаштування інфрачервоних (ІЧ) параметрів під час надсилання команд для антени</string>
+    <string name="ota_menu_header_description">"Керування тим, як Fire TV Cube перемикає канали на телевізорі, та налаштуваннями %1$s.
+
+Розташування:
+%2$s"</string>
+    <string name="ota_menu_header_description_no_activity">"Керування тим, як Fire TV Cube перемикає канали на телевізорі.
+
+Розташування:
+%1$s"</string>
+    <string name="ota_remove_description">Видалити функцію перемикання каналів %1$s. Налаштувати її знову можна пізніше.</string>
+    <string name="ota_remove_title">Видалити %1$s</string>
+    <string name="ota_remove_tv_broadcast">Видалити ТВ-мовлення</string>
+    <string name="ota_tv_broadcasting">ТВ-мовлення</string>
+    <string name="oxford_and_list_dual_terminator">" і "</string>
+    <string name="oxford_and_list_terminator">", і "</string>
+    <string name="oxford_list_separator">", "</string>
+    <string name="oxford_or_list_dual_terminator">" або "</string>
+    <string name="oxford_or_list_terminator">", або "</string>
+    <string name="pathfinder_auto_configured_description">Коли ви віддаєте голосову команду для керування XBOX, телевізор вмикається автоматично.</string>
+    <string name="pathfinder_auto_configured_title">Нова функція</string>
+    <string name="pin1_0_physical_input_name_item_description">Налаштуйте цей пристрій, щоб Fire TV та Alexa могли на нього перемикатися. Після налаштування просто скажіть %1$s.</string>
+    <string name="pin1_0_title">Додати обладнання</string>
+    <string name="pin1_1_title">Пристрій %1$s додано. Тепер ним можна керувати з пульта Fire TV та через Alexa. Скажіть %2$s, %3$s.</string>
+    <string name="pipe">|</string>
+    <string name="play">Відтворити</string>
+    <string name="play_station">Playstation</string>
+    <string name="play_station_2">Playstation 2</string>
+    <string name="play_station_3">Playstation 3</string>
+    <string name="play_station_4">Playstation 4</string>
+    <string name="power_command_description">Змініть цей параметр, якщо %1$s не вмикається або не вимикається.</string>
+    <string name="power_command_description_avr">Змініть цей параметр, якщо ресивер не вмикається або не вимикається.</string>
+    <string name="power_command_description_soundbar">Змініть цей параметр, якщо саундбар не вмикається або не вимикається.</string>
+    <string name="power_command_repetition_description_message">Скільки разів надсилати телевізору ІЧ-сигнал увімкнення та вимкнення.</string>
+    <string name="power_command_repetition_title">Повтор команд живлення</string>
+    <string name="power_command_title">Команда живлення</string>
+    <string name="power_controls_automatic_off_description">Увімкніть, щоб Fire TV автоматично вмикав і вимикав %1$s.</string>
+    <string name="power_controls_automatic_on_description">Fire TV автоматично вмикатиме та вимикатиме %1$s. Вимкніть параметр, якщо обладнання поводиться не так, як очікується.</string>
+    <string name="power_controls_automatic_on_description_avr">Fire TV автоматично вмикатиме та вимикатиме ресивер. Вимкніть параметр, якщо обладнання поводиться не так, як очікується.</string>
+    <string name="power_controls_automatic_on_description_soundbar">Fire TV автоматично вмикатиме та вимикатиме саундбар. Вимкніть параметр, якщо обладнання поводиться не так, як очікується.</string>
+    <string name="power_controls_automatic_turn_on_title">Керування живленням</string>
+    <string name="power_controls_description">Налаштування ввімкнення та вимкнення для %1$s</string>
+    <string name="power_controls_description_avr">Налаштування ввімкнення та вимкнення ресивера</string>
+    <string name="power_controls_description_soundbar">Налаштування ввімкнення та вимкнення саундбара</string>
+    <string name="power_controls_title">Керування живленням</string>
+    <string name="power_off">Вимкнути</string>
+    <string name="power_off_command_repetition_description_message">Скільки разів надсилати телевізору ІЧ-сигнал вимкнення</string>
+    <string name="power_off_command_repetition_title">Вимкнути</string>
+    <string name="power_on">Увімкнути</string>
+    <string name="power_on_command_repetition_description_message">Скільки разів надсилати телевізору ІЧ-сигнал увімкнення</string>
+    <string name="power_on_command_repetition_title">Увімкнути</string>
+    <string name="power_on_delay_description">Якщо %1$s не реагує на ІЧ-сигнали після ввімкнення, збільште цю затримку.</string>
+    <string name="power_on_delay_header_value">Затримка:</string>
+    <string name="power_on_delay_title">Затримка після ввімкнення</string>
+    <string name="power_on_input_description">Виберіть, чи намагається Fire TV повернутися на свій вхід після ввімкнення телевізора фразою %1$s.</string>
+    <string name="power_on_input_detail_description">Виберіть, чи намагається Fire TV Cube повернутися на свій вхід після ввімкнення телевізора фразою %1$s.</string>
+    <string name="power_on_input_fire_tv">Fire TV</string>
+    <string name="power_on_input_fire_tv_cube">Fire TV Cube</string>
+    <string name="power_on_input_fire_tv_cube_detail_description">Повернутися на вхід Fire TV Cube, коли ви вмикаєте телевізор фразою %1$s.</string>
+    <string name="power_on_input_fire_tv_description">Повернутися на вхід Fire TV, коли ви вмикаєте телевізор фразою %1$s.</string>
+    <string name="power_on_input_title">Вхід під час увімкнення</string>
+    <string name="power_on_input_tv_default">Як у телевізорі</string>
+    <string name="power_on_input_tv_default_description">Не намагатися повернутися на вхід Fire TV, коли ви вмикаєте телевізор фразою %1$s, а дотримуватися поведінки телевізора за замовчуванням.</string>
+    <string name="power_on_input_tv_default_detail_description">Не намагатися повернутися на вхід Fire TV Cube, коли ви вмикаєте телевізор фразою %1$s, а дотримуватися поведінки телевізора за замовчуванням.</string>
+    <string name="power_timing_description">Якщо AV-обладнання вмикається або вимикається не одночасно, збільште цей інтервал.</string>
+    <string name="power_timing_header_value">Інтервал:</string>
+    <string name="power_timing_max_value"> (макс.)</string>
+    <string name="power_timing_value">%1$d мс</string>
+    <string name="power_timing_value_max">"%1$d мс
+(макс.)"</string>
+    <string name="prime_video_account_mismatch_error_description">Для трансляції Fire TV і мобільний додаток мають використовувати один і той самий обліковий запис Amazon.</string>
+    <string name="prime_video_account_mismatch_error_title">Не вдалося підключитися для трансляції</string>
+    <string name="prime_video_default_error_description">Повторіть спробу пізніше</string>
+    <string name="prime_video_default_error_title">Не вдалося підключитися для трансляції</string>
+    <string name="provider_not_listed">Ваш провайдер не підтримується</string>
+    <string name="qs_sb_sound">Звук</string>
+    <string name="remote_device_type_description">Alexa Voice Remote Pro</string>
+    <string name="remove_avr_description">Видалити цей ресивер?</string>
+    <string name="remove_avr_title">Видалити ресивер?</string>
+    <string name="remove_device_description">Видалити %1$s?</string>
+    <string name="remove_device_title">Видалити %1$s?</string>
+    <string name="remove_soundbar_description">Видалити цей саундбар?</string>
+    <string name="remove_soundbar_title">Видалити саундбар?</string>
+    <string name="remove_this_device">Видалити цей пристрій</string>
+    <string name="restore_default">Відновити типові налаштування</string>
+    <string name="restore_defaults">Відновити значення за замовчуванням</string>
+    <string name="restore_defaults_description">Ваші зміни буде скасовано, відновляться рекомендовані значення за замовчуванням.</string>
+    <string name="restore_defaults_title">Відновити значення за замовчуванням: %1$s</string>
+    <string name="restore_defaults_title_avr">Відновити значення ресивера за замовчуванням</string>
+    <string name="restore_defaults_title_soundbar">Відновити значення саундбара за замовчуванням</string>
+    <string name="retry">Повторити</string>
+    <string name="roku">Roku</string>
+    <string name="run_device_setup_description">"Fire TV Cube може керувати телевізором та аудіообладнанням.
+    
+Налаштування триватиме 5–10 хвилин"</string>
+    <string name="run_device_setup_title">Налаштувати обладнання</string>
+    <string name="runtime_value_hour_short"> год</string>
+    <string name="runtime_value_min_short"> хв</string>
+    <string name="runtime_value_sec_short"> с</string>
+    <string name="s1_0_title">Тепер з’ясуймо, як Fire TV підключено до вашого обладнання.</string>
+    <string name="s1_10_title">Fire TV не може керувати входами. Додатково налаштувати це можна в розділі Налаштування > Керування обладнанням > Керування пристроями > ТВ > Перемикання входу.</string>
+    <string name="s1_1_title">Як ви перемикаєте входи пультом телевізора?</string>
+    <string name="s1_2_title">Чи потрібно натискати кнопку «OK» на пульті телевізора після переходу до потрібного входу?</string>
+    <string name="s1_4_title_cycle_through_after_current_input">Натисніть на пульті телевізора кнопку входів і перейдіть до входу, наступного за поточним. Натисніть  після перемикання.</string>
+    <string name="s1_4_title_cycle_through_before_current_input">Натисніть на пульті телевізора кнопку входів і перейдіть до входу перед поточним. Натисніть  після перемикання.</string>
+    <string name="s1_4_title_horizontal">Натисніть на пульті телевізора кнопку входів і перейдіть до входу ліворуч від поточного. Натисніть  після перемикання.</string>
+    <string name="s1_4_title_vertical">Натисніть на пульті телевізора кнопку входів і перейдіть до входу під поточним. Натисніть  після перемикання.</string>
+    <string name="s1_5_title">З поверненням! Ми повернули вас автоматично?</string>
+    <string name="s1_7_bottom">Переходом униз</string>
+    <string name="s1_7_left">Переходом ліворуч</string>
+    <string name="s1_7_right">Переходом праворуч</string>
+    <string name="s1_7_title">Як ви змінюєте вхід, коли меню входів відкрито?</string>
+    <string name="s1_7_top">Переходом угору</string>
+    <string name="s2_10_title">Як ви перемикаєте входи пультом телевізора?</string>
+    <string name="s2_11_title">Чи потрібно натискати кнопку «OK» на пульті телевізора після переходу до потрібного входу?</string>
+    <string name="s2_2_cycle_through_above_five_times">На п’ять входів вище поточного</string>
+    <string name="s2_2_cycle_through_above_four_times">На чотири входи вище поточного</string>
+    <string name="s2_2_cycle_through_above_once">На один вхід вище поточного</string>
+    <string name="s2_2_cycle_through_above_three_times">На три входи вище поточного</string>
+    <string name="s2_2_cycle_through_above_two_times">На два входи вище поточного</string>
+    <string name="s2_2_cycle_through_below_five_times">На п’ять входів нижче поточного</string>
+    <string name="s2_2_cycle_through_below_four_times">На чотири входи нижче поточного</string>
+    <string name="s2_2_cycle_through_below_once">На один вхід нижче поточного</string>
+    <string name="s2_2_cycle_through_below_three_times">На три входи нижче поточного</string>
+    <string name="s2_2_cycle_through_below_two_times">На два входи нижче поточного</string>
+    <string name="s2_2_down_five_times">Натиснути «Вниз» п’ять разів</string>
+    <string name="s2_2_down_four_times">Натиснути «Вниз» чотири рази</string>
+    <string name="s2_2_down_once">Натиснути «Вниз» один раз</string>
+    <string name="s2_2_down_three_times">Натиснути «Вниз» три рази</string>
+    <string name="s2_2_down_twice">Натиснути «Вниз» два рази</string>
+    <string name="s2_2_left_five_times">Натиснути «Вліво» п’ять разів</string>
+    <string name="s2_2_left_four_times">Натиснути «Вліво» чотири рази</string>
+    <string name="s2_2_left_once">Натиснути «Вліво» один раз</string>
+    <string name="s2_2_left_three_times">Натиснути «Вліво» три рази</string>
+    <string name="s2_2_left_twice">Натиснути «Вліво» два рази</string>
+    <string name="s2_2_right_five_times">Натиснути «Вправо» п’ять разів</string>
+    <string name="s2_2_right_four_times">Натиснути «Вправо» чотири рази</string>
+    <string name="s2_2_right_once">Натиснути «Вправо» один раз</string>
+    <string name="s2_2_right_three_times">Натиснути «Вправо» три рази</string>
+    <string name="s2_2_right_twice">Натиснути «Вправо» два рази</string>
+    <string name="s2_2_title_cycle_through">Де розташований %1$s відносно поточного входу, коли меню входів відкрито?</string>
+    <string name="s2_2_title_vertical_horizontal">Як звідси перейти до %1$s, коли меню входів відкрито?</string>
+    <string name="s2_2_up_five_times">Натиснути «Вгору» п’ять разів</string>
+    <string name="s2_2_up_four_times">Натиснути «Вгору» чотири рази</string>
+    <string name="s2_2_up_once">Натиснути «Вгору» один раз</string>
+    <string name="s2_2_up_three_times">Натиснути «Вгору» три рази</string>
+    <string name="s2_2_up_twice">Натиснути «Вгору» два рази</string>
+    <string name="s2_3_title">Зараз переключимося на %1$s. Переконайтеся, що пристрій увімкнено, і натисніть «Далі», коли будете готові.</string>
+    <string name="s2_4_title">Перемикання входу</string>
+    <string name="s2_5_title">"Схоже, не вдалося переключитися на %1$s.
+Натисніть  для продовження"</string>
+    <string name="s2_6_title">З поверненням! Ми повернули вас автоматично?</string>
+    <string name="s2_7_title">Тепер можна сказати %1$s. Щоб повернутися на Fire TV Cube, скажіть %2$s.</string>
+    <string name="s2_8_description">"• Змініть спосіб перемикання входів і спробуйте ще раз.
+• Якщо ви знову і знову потрапляєте на цей екран, можливо, телевізор не підтримує перемикання входів. Цей крок можна поки пропустити."</string>
+    <string name="s2_8_title">Не вдалося повернутися на Fire TV. Спробуйте таке:</string>
+    <string name="s2_9_description">"• Змініть кількість натискань кнопки для перемикання на %1$s і спробуйте ще раз.
+• Якщо ви знову і знову потрапляєте на цей екран, можливо, телевізор не підтримує перемикання входів. Цей крок можна поки пропустити."</string>
+    <string name="s2_9_title">Не вдалося переключитися на %1$s. Спробуйте таке:</string>
+    <string name="satellite">Satellite</string>
+    <string name="satellite_reciever_ui_name">Satellite</string>
+    <string name="satellite_reciever_ui_name_lowercase">satellite</string>
+    <string name="sb_audio_delay">Затримка звуку</string>
+    <string name="sb_audio_delay_description">Затримка виведення звуку в мілісекундах</string>
+    <string name="sb_bass_level">Рівень низьких частот</string>
+    <string name="sb_bass_level_description">Збільшення або зменшення рівня низьких частот</string>
+    <string name="sb_dialogue_enhancer">Покращення діалогів</string>
+    <string name="sb_dialogue_enhancer_description">Підвищує розбірливість діалогів і мовлення</string>
+    <string name="sb_dts_tru_volume">DTS Tru Volume</string>
+    <string name="sb_dts_tru_volume_description">Вирівнює гучні та тихі звуки</string>
+    <string name="sb_eq_modes">Режими еквалайзера</string>
+    <string name="sb_eq_modes_description">Змінює рівень одразу кількох частот</string>
+    <string name="sb_eq_modes_dialogue">Діалоги</string>
+    <string name="sb_eq_modes_movie">Фільм</string>
+    <string name="sb_eq_modes_music">Музика</string>
+    <string name="sb_eq_modes_night">Ніч</string>
+    <string name="sb_eq_modes_sports">Спорт</string>
+    <string name="sb_forget_device">Забути цей пристрій</string>
+    <string name="sb_forget_device_description">Видалити відомості про цей пристрій із Fire TV</string>
+    <string name="sb_off">ВИМК</string>
+    <string name="sb_on">УВІМК</string>
+    <string name="sb_reset">Скинути налаштування</string>
+    <string name="sb_reset_description">Повернути налаштування до значень за замовчуванням</string>
+    <string name="sb_sound_source">Джерело звуку</string>
+    <string name="sb_sound_source_bluetooth">Bluetooth</string>
+    <string name="sb_sound_source_description">Вибір джерела аудіовходу</string>
+    <string name="sb_sound_source_hdmi_arc">HDMI ARC</string>
+    <string name="sb_sound_source_optical">Оптичний</string>
+    <string name="sb_sound_source_usb">USB</string>
+    <string name="sb_surround_balance">Баланс тилових колонок</string>
+    <string name="sb_surround_balance_0">0</string>
+    <string name="sb_surround_balance_1l">1L</string>
+    <string name="sb_surround_balance_1r">1R</string>
+    <string name="sb_surround_balance_2l">2L</string>
+    <string name="sb_surround_balance_2r">2R</string>
+    <string name="sb_surround_balance_3l">3L</string>
+    <string name="sb_surround_balance_3r">3R</string>
+    <string name="sb_surround_balance_4l">4L</string>
+    <string name="sb_surround_balance_4r">4R</string>
+    <string name="sb_surround_balance_description">Налаштування балансу між сателітами</string>
+    <string name="sb_surround_balance_left">%sL</string>
+    <string name="sb_surround_balance_right">%sR</string>
+    <string name="sb_surround_effect">Ефект об’ємного звуку</string>
+    <string name="sb_surround_effect_description">Увімкнення та вимкнення обробки об’ємного звуку DTS Virtual X</string>
+    <string name="sb_surround_level">Рівень тилових колонок</string>
+    <string name="sb_surround_level_description">Налаштування гучності сателітів</string>
+    <string name="sb_treble_level">Рівень високих частот</string>
+    <string name="sb_treble_level_description">Збільшення або зменшення рівня високих частот</string>
+    <string name="sd11_2_title_param">Потрібна ваша допомога, щоб точніше визначити %1$s.</string>
+    <string name="sd12_1_description_param">"• Подивіться в посібнику з розміщення, де краще поставити Fire TV Cube.
+• Перевірте, що вибрано правильну марку пристрою %1$s, і спробуйте ще раз. Вибирати потрібно марку, а не провайдера. Марку можна знайти на корпусі пристрою.
+• Продовжте налаштування та виправте це пізніше."</string>
+    <string name="sd12_1_title_param">Схоже, не вдалося зв’язатися з пристроєм %1$s. Спробуйте одну з таких дій:</string>
+    <string name="sd12_2_description_accessibility">"Переконайтеся, що Fire TV Cube добре видно і він не стоїть за обладнанням або в закритій шафі.
+ Розмістіть Fire TV Cube за 15–45 см від телевізора та колонок логотипом до себе.
+ Якщо %1$s стоїть у закритій шафі, використовуйте ІЧ-передавач із комплекту. Натисніть , щоб дізнатися як."</string>
+    <string name="sd12_2_description_cable">"• Переконайтеся, що Fire TV добре видно і він не стоїть за обладнанням або в закритій шафі.
+• Розмістіть Fire TV Cube за 15–45 см від телевізора та колонок логотипом до себе.
+• Якщо cable box стоїть у закритій шафі, використовуйте ІЧ-передавач із комплекту. Натисніть  щоб дізнатися як."</string>
+    <string name="sd12_2_description_graspa_cable">"• Переконайтеся, що між Fire TV Blaster і кабельною приставкою немає перешкод.
+• Якщо cable box стоїть у закритій шафі, використовуйте кабель ІЧ-подовжувача. Натисніть  щоб дізнатися як.
+• Як керуючий пристрій використовується Fire TV Blaster. Щоб змінити це, натисніть «Повторити»."</string>
+    <string name="sd12_2_description_graspa_satellite">"• Переконайтеся, що між Fire TV Blaster і супутниковим ресивером немає перешкод.
+• Якщо супутниковий ресивер стоїть у закритій шафі, використовуйте кабель ІЧ-подовжувача. Натисніть  щоб дізнатися як.
+• Як керуючий пристрій використовується Fire TV Blaster. Щоб змінити це, натисніть «Повторити»."</string>
+    <string name="sd12_2_description_satellite">"• Переконайтеся, що Fire TV добре видно і він не стоїть за обладнанням або в закритій шафі.
+• Розмістіть Fire TV Cube за 15–45 см від телевізора та колонок логотипом до себе.
+• Якщо супутниковий ресивер стоїть у закритій шафі, використовуйте ІЧ-передавач із комплекту. Натисніть , щоб дізнатися як."</string>
+    <string name="sd12_2_title">Fire TV потрібна пряма видимість до обладнання. Кілька порад:</string>
+    <string name="sd12_2_title_graspa">Перш ніж продовжити, перевірте, що Fire TV Blaster стоїть правильно:</string>
+    <string name="sd12_3_subtitle">"ІЧ-подовжувач із комплекту дозволяє Fire TV керувати обладнанням у закритій шафі.
+• Підключіть ІЧ-подовжувач до задньої панелі Fire TV.
+• Розмістіть інший кінець ІЧ-подовжувача поруч із пристроєм, яким потрібно керувати.
+• Натисніть ñ08, щоб продовжити налаштування."</string>
+    <string name="sd12_3_subtitle_graspa">"ІЧ-подовжувач із комплекту дозволяє Fire TV Blaster керувати обладнанням у закритій шафі.
+• Підключіть ІЧ-подовжувач до задньої панелі Fire TV Blaster.
+• Розмістіть інший кінець ІЧ-подовжувача поруч із пристроєм, яким потрібно керувати.
+• Натисніть , щоб продовжити налаштування."</string>
+    <string name="sd12_3_title">Як користуватися ІЧ-подовжувачем:</string>
+    <string name="sd13_1_title_param">Тепер пристроєм %1$s можна керувати через Alexa.</string>
+    <string name="sd14_2_title_param">Налаштувати заново входи для %1$s?</string>
+    <string name="sd1_1_title_param">Зачекайте, збираємо відомості про пристрій %1$s.</string>
+    <string name="sd1_2_title_one_device_tv_remote">Переконайтеся, що %1$s увімкнено і пульт телевізора під рукою.</string>
+    <string name="sd1_2_title_one_device_tv_remote_receiver">Переконайтеся, що %1$s увімкнено і рідні пульти (наприклад, від телевізора та/або ресивера) під рукою.</string>
+    <string name="sd1_2_title_one_device_tv_remote_soundbar">Переконайтеся, що %1$s увімкнено і рідні пульти (наприклад, від телевізора та/або саундбара) під рукою.</string>
+    <string name="sd1_4_description">На жаль, виникла проблема з підключенням. Повторіть спробу.</string>
+    <string name="sd1_4_title">Не вдалося підключитися</string>
+    <string name="sd2_1_title_param">У вас є %1$s?</string>
+    <string name="sd4_1_title_param">Якої марки ваш %1$s?</string>
+    <string name="sd4_4_description">На жаль, %1$s не підтримується. Але з’ясуймо, як %1$s підключено до обладнання.</string>
+    <string name="sd4_5_description">На жаль, %1$s не підтримується. Налаштувати заново підключення %1$s до обладнання?</string>
+    <string name="sd4_6_description">На жаль, виникла проблема з підключенням. Повторіть спробу.</string>
+    <string name="sd4_6_title">Не вдалося підключитися</string>
+    <string name="sd5_1_title">Своїми пультами переключіться на %1$s. Коли з’явиться канал, натисніть  на пульті Fire TV.</string>
+    <string name="sd6_1_restart_test">Перезапустити перевірку</string>
+    <string name="sd6_1_title">Якщо ви бачите цей екран, перевірку потрібно перезапустити.</string>
+    <string name="sde1_0_title_param">Зачекайте, завантажуються відомості: %1$s.</string>
+    <string name="sdl11_2_title">Потрібна ваша допомога, щоб точніше визначити %1$s.</string>
+    <string name="sdl12_1_description">Направте пульт Fire TV прямо на %1$s і спробуйте ще раз.</string>
+    <string name="sdl12_1_description_cable_box_graspa">Переконайтеся, що між Fire TV Blaster і кабельною приставкою немає перешкод, і спробуйте ще раз.</string>
+    <string name="sdl12_1_description_satellite_graspa">Переконайтеся, що між Fire TV Blaster і супутниковим ресивером немає перешкод, і спробуйте ще раз.</string>
+    <string name="sdl12_1_title">Пульту Fire TV не вдається керувати пристроєм %1$s.</string>
+    <string name="sdl12_1_title_cable_box_graspa">Не вдається керувати кабельною приставкою</string>
+    <string name="sdl12_1_title_satellite_graspa">Не вдається керувати супутниковим ресивером</string>
+    <string name="sdl13_1_title">Тепер пульт Fire TV може керувати пристроєм %1$s</string>
+    <string name="sdl14_2_title">Налаштувати заново входи для %1$s?</string>
+    <string name="sdl5_1_bottom_text">Порада: сфотографуйте цей екран, щоб повернутися до нього пізніше.</string>
+    <string name="sdl5_1_description_channel_changes">2. Потім натисніть  на пульті Fire TV і подивіться, чи перемкнувся канал.</string>
+    <string name="sdl5_1_description_guide">2. Потім натисніть  на пульті Fire TV і подивіться, чи з’явилася телепрограма.</string>
+    <string name="sdl5_1_description_power_off">2. Потім натисніть  на пульті Fire TV і подивіться, чи вимкнувся %1$s.</string>
+    <string name="sdl5_1_description_power_on">2. Потім натисніть  на пульті Fire TV і подивіться, чи ввімкнувся %1$s. Увімкнення може тривати кілька секунд.</string>
+    <string name="sdl5_1_description_step_one_tv_remote">1. Пультом телевізора переключіться на %1$s.</string>
+    <string name="sdl5_1_description_step_one_tv_remote_receiver">1. Рідними пультами (наприклад, від телевізора та/або ресивера) переключіться на %1$s.</string>
+    <string name="sdl5_1_description_step_one_tv_remote_soundbar">1. Рідними пультами (наприклад, від телевізора та/або саундбара) переключіться на %1$s.</string>
+    <string name="sdl5_1_description_step_three_tv_remote">3. Поверніться на Fire TV пультом телевізора.</string>
+    <string name="sdl5_1_description_step_three_tv_remote_receiver">3. Поверніться на Fire TV рідними пультами (наприклад, від телевізора та/або ресивера).</string>
+    <string name="sdl5_1_description_step_three_tv_remote_soundbar">3. Поверніться на Fire TV рідними пультами (наприклад, від телевізора та/або саундбара).</string>
+    <string name="sdl5_1_title">Тепер потрібно переключитися на %1$s. Зробіть таке:</string>
+    <string name="sdl5_3_description">На жаль, Fire TV не вдається завершити налаштування пульта. Спробуйте ще раз зараз або пропустіть і поверніться до цього пізніше в розділі «Керування обладнанням» у налаштуваннях.</string>
+    <string name="sdl5_3_title">Помилка пульта</string>
+    <string name="sdl7_1_power_off">Натискання  вимкнуло %1$s?</string>
+    <string name="sdl7_1_power_on">Натискання  увімкнуло %1$s?</string>
+    <string name="sdl7_1_title_channel_change">Натискання  перемкнуло канал на %1$s?</string>
+    <string name="sdl7_1_title_guide">Натискання  показало телепрограму на екрані?</string>
+    <string name="sdl9_2_title">Спробуймо ще раз. Коли будете готові, натисніть «Далі».</string>
+    <string name="search_menu_title">Пошук</string>
+    <string name="second">" с."</string>
+    <string name="seconds">" с."</string>
+    <string name="select">Вибрати</string>
+    <string name="send_ir_on_remote_home_description">Увімкніть ІЧ, якщо кнопка «Додому» на пульті не повертає автоматично на головний екран Fire TV.</string>
+    <string name="send_ir_on_remote_home_off">Лише HDMI-CEC</string>
+    <string name="send_ir_on_remote_home_on">ІЧ та HDMI-CEC</string>
+    <string name="send_ir_on_remote_home_title">Кнопка «Додому»</string>
+    <string name="set_active_source">Зробити активним джерелом</string>
+    <string name="setting_main_title">Керування обладнанням</string>
+    <string name="settings_vertical_list_usage_hint_remote_text">Для переходу між елементами використовуйте кнопки «Вгору» та «Вниз».</string>
+    <string name="sic11_1_audio_device">аудіопристрій</string>
+    <string name="sic11_1_description">"• Переконайтеся, що Fire TV Cube добре видно і він не стоїть за обладнанням або в закритій шафі.
+• Розмістіть Fire TV Cube за 15–45 см від телевізора та колонок логотипом до себе.
+• Якщо %1$s стоїть у закритій шафі, використовуйте ІЧ-передавач із комплекту. Натисніть , щоб дізнатися як.
+• Якщо ви знову і знову потрапляєте на цей екран, можливо, телевізор не підтримує перемикання входів. Цей крок можна поки пропустити."</string>
+    <string name="sic11_1_description_graspa">"• Переконайтеся, що Fire TV і Fire TV Blaster добре видно і вони не стоять за обладнанням або в закритій шафі.
+• Розмістіть Fire TV за 15–45 см від телевізора та колонок логотипом до себе.
+• Якщо %1$s стоїть у закритій шафі, використовуйте ІЧ-передавач із комплекту. Натисніть , щоб дізнатися як.
+• Fire TV Blaster має бути нічим не затулений і спрямований на обладнання, яким керує.
+• Якщо ви знову і знову потрапляєте на цей екран, можливо, телевізор не підтримує перемикання входів. Цей крок можна поки пропустити."</string>
+    <string name="sic11_1_description_without_ir_extender">"• Переконайтеся, що Fire TV Cube добре видно і він не стоїть за обладнанням або в закритій шафі.
+• Розмістіть Fire TV Cube за 15–45 см від телевізора та колонок логотипом до себе.
+• Якщо ви знову і знову потрапляєте на цей екран, можливо, телевізор не підтримує перемикання входів. Цей крок можна поки пропустити."</string>
+    <string name="sic11_1_title">Fire TV Cube потрібна пряма видимість до обладнання. Кілька порад:</string>
+    <string name="sic11_1_title_graspa">Fire TV і Fire TV Blaster потрібна пряма видимість до обладнання. Кілька порад:</string>
+    <string name="sic11_2_description">"ІЧ-подовжувач із комплекту дозволяє Fire TV Cube керувати обладнанням у закритій шафі.
+• Підключіть ІЧ-подовжувач до задньої панелі Fire TV Cube.
+• Розмістіть інший кінець ІЧ-подовжувача поруч із пристроєм, яким потрібно керувати.
+• Натисніть , щоб продовжити налаштування.
+"</string>
+    <string name="sic11_2_title">Як користуватися ІЧ-подовжувачем:</string>
+    <string name="sic12_1_description">"• Поверніться в налаштування керування обладнанням, перевірте конфігурацію входу Fire TV Cube для всіх пристроїв і спробуйте ще раз.
+• Подивіться в посібнику з розміщення, де краще поставити Fire TV Cube, і спробуйте ще раз.
+• Якщо ви знову і знову потрапляєте на цей екран, можливо, телевізор не підтримує перемикання входів. Цей крок можна поки пропустити."</string>
+    <string name="sic12_1_description_graspa">"• Поверніться в налаштування керування обладнанням, перевірте конфігурацію входів для всіх пристроїв і спробуйте ще раз.
+• Подивіться в посібнику з розміщення, де краще поставити Fire TV Cube і Fire TV Blaster, і спробуйте ще раз.
+• Якщо ви знову і знову потрапляєте на цей екран, можливо, телевізор не підтримує перемикання входів. Цей крок можна поки пропустити."</string>
+    <string name="sic12_1_placement_guide">Посібник із розміщення</string>
+    <string name="sic12_1_skip">Пропустити</string>
+    <string name="sic12_1_title">На жаль, не вдалося повернутися на Fire TV Cube. Спробуйте таке:</string>
+    <string name="sic12_1_title_graspa">На жаль, не вдалося повернутися на Fire TV Cube. Спробуйте таке:</string>
+    <string name="sic13_1_title_alexa_skill">Схоже, Alexa не може перемкнути вхід на %1$s. Перемикайте входи рідним пультом. Щоб зв’язати Fire TV Cube із щойно налаштованим пристроєм %1$s, використовуйте налаштування навички в додатку Alexa.</string>
+    <string name="sic13_1_title_failure">На жаль, не вдалося налаштувати %1$s.</string>
+    <string name="sic13_1_title_success">Тепер пристроєм %1$s можна керувати через Alexa. Скажіть %2$s або %3$s. Зверніть увагу: переключитися на вхід %1$s не вдається.</string>
+    <string name="sic2_1_subtitle">Натисніть , якщо ви не перемикаєте входи на телевізорі.</string>
+    <string name="sic2_1_title">Виберіть вхід телевізора, який використовується з %1$s</string>
+    <string name="sic2_2_subtitle">Натисніть , якщо ви не перемикаєте входи на пристрої %1$s.</string>
+    <string name="sic2_2_title">Виберіть вхід пристрою %1$s, який використовується з %2$s.</string>
+    <string name="sic3_1_description_with_one_device">Ви не вибрали вхід пристрою %1$s, який використовується з %2$s. Щоб Fire TV Cube автоматично перемикався на %2$s, потрібно вибрати вхід.</string>
+    <string name="sic3_1_description_with_two_devices">Ви не вибрали жодного входу, який використовується з %1$s. Щоб Fire TV Cube автоматично перемикався на %1$s, потрібно вибрати хоча б один вхід.</string>
+    <string name="sic3_1_select_input">Вибрати вхід</string>
+    <string name="sic3_1_title">Вхід не вибрано</string>
+    <string name="sic4_1_title_single_input">Зараз переключимося на %1$s. Переконайтеся, що пристрій увімкнено, і натисніть «Далі», коли будете готові.</string>
+    <string name="sic5_1_title_multiple_inputs">Перемикання входів</string>
+    <string name="sic5_1_title_single_input">Перемикання входу</string>
+    <string name="sic5_2_title">"Схоже, не вдалося переключитися на %1$s.
+Натисніть  для продовження"</string>
+    <string name="sic6_2_title">Ви повернулися — натисніть  для продовження</string>
+    <string name="sic7_1_title_alexa_skill">Тепер можна сказати %1$s. Щоб повернутися на Fire TV, скажіть %2$s. Щоб зв’язати Fire TV Cube із щойно налаштованим пристроєм %3$s, використовуйте налаштування навички в додатку Alexa.</string>
+    <string name="sic7_1_title_failure">Тепер можна сказати %1$s. Щоб повернутися на Fire TV Cube, скажіть %2$s.</string>
+    <string name="sic7_1_title_success">Тепер можна сказати %1$s. Щоб керувати пристроєм %2$s через Alexa, скажіть %3$s або %4$s. Щоб повернутися на Fire TV Cube, скажіть %5$s.</string>
+    <string name="sic9_1_title">Не вдалося переключитися на %1$s. Перевірте, що %1$s підключено до %2$s на пристрої %3$s.</string>
+    <string name="sic9_2_device_input_param">• %1$s: %2$s</string>
+    <string name="sic9_2_not_configured">Вхід не налаштовано</string>
+    <string name="sic9_2_title">Не вдалося переключитися на %1$s. Перевірте, чи ці входи використовуються для %1$s?</string>
+    <string name="sie1_0_error">Сигнал не виявлено</string>
+    <string name="sie1_0_input_list">Список входів</string>
+    <string name="sie1_0_subtitle">Натисніть  для перемикання на вхід %1$s і перевірки перемикання каналів</string>
+    <string name="sie1_0_subtitle_user_editing_inputs_from_settings">Натисніть  для підтвердження входу %1$s</string>
+    <string name="sie1_0_title">Виберіть вхід для %1$s</string>
+    <string name="sl_header_layout_icon_content_desc">Назад</string>
+    <string name="sleep_timer_card">Таймер сну</string>
+    <string name="sound_bar_inputs_card">Входи саундбара</string>
+    <string name="sound_card">Звук</string>
+    <string name="soundbar_input_title">Вхід саундбара</string>
+    <string name="soundbar_resetting">Скидання…</string>
+    <string name="stb6_1_channel_testing_title">Переконайтеся, що %1$s увімкнено. Потім виберіть «Продовжити» для перевірки підключення.</string>
+    <string name="stb6_3_select_cable_or_satellite_add_cable_button">Додати кабельне ТБ</string>
+    <string name="stb6_3_select_cable_or_satellite_add_satellite_button">Додати %1$s</string>
+    <string name="stb6_3_select_cable_or_satellite_body">"Додайте %1$s, щоб перемикати канали та відкривати телепрограму через Alexa та з пульта Fire TV."</string>
+    <string name="stb6_3_select_cable_or_satellite_default_device_caption">Кабельна або супутникова приставка</string>
+    <string name="stb6_3_select_cable_or_satellite_do_this_later_button">Зробити пізніше</string>
+    <string name="stb6_3_select_cable_or_satellite_title">Додати %1$s?</string>
+    <string name="stb6_4_input_selection_button">Підключено до Cube</string>
+    <string name="stb6_4_input_selection_first_body">"Підключіть %1$s до Fire TV Cube, щоб отримати найкращу якість зображення, зручне керування з пульта та розширені функції Alexa. Якщо не хочете підключати його безпосередньо до Fire TV Cube, виберіть «Пропустити». Перемикати канали через Alexa все одно можна."</string>
+    <string name="stb6_4_input_selection_title">Підключіть %1$s до Fire TV Cube</string>
+    <string name="stb7_1_all_done_body">Скажіть %1$s, %2$s або %3$s.</string>
+    <string name="stb7_1_all_done_header">Готово!</string>
+    <string name="stb7_1_all_done_title">Пристроєм %1$s можна керувати через Alexa та з пульта Fire TV</string>
+    <string name="stb_activity_header_description">"Керування тим, як Fire TV керує пристроєм %1$s, та налаштування ТВ-провайдера.
+
+Розташування:
+%2$s"</string>
+    <string name="stb_activity_header_description_graspa">"Керування тим, як Fire TV керує пристроєм %1$s, та налаштування ТВ-провайдера.
+
+Розташування:
+%2$s
+Цим обладнанням керує Fire TV Blaster"</string>
+    <string name="stb_add_stb_description">"Керуйте пристроєм %1$s та перемикайте канали з Fire TV і Alexa.
+    
+Налаштування триватиме 5–10 хвилин"</string>
+    <string name="stb_automatic_power_on_disabled_description">Увімкніть, щоб Fire TV автоматично вмикав %1$s під час запитів на кшталт перемикання ТВ-каналів.</string>
+    <string name="stb_automatic_power_on_enabled_description">Fire TV автоматично вмикатиме %1$s під час запитів на кшталт перемикання ТВ-каналів. Вимкніть параметр, якщо обладнання поводиться не так, як очікується.</string>
+    <string name="stb_change_inputs">Змінити входи</string>
+    <string name="stb_change_inputs_button_label">Змінити входи</string>
+    <string name="stb_change_inputs_description">"Змінити входи, на які виконується перемикання для перегляду %1$s.
+
+Розташування:
+%2$s"</string>
+    <string name="stb_change_inputs_dialog_title">Змінити входи?</string>
+    <string name="stb_change_lineup_selection_description">Змінити пакет каналів %1$s, який використовується для %2$s.</string>
+    <string name="stb_change_lineups">Змінити пакет каналів</string>
+    <string name="stb_change_mso_provider_description">"Виберіть цей варіант, якщо з поточним пакетом %1$s пристрій %2$s перемикається не на той канал.
+
+Поточний пакет %1$s
+%3$s"</string>
+    <string name="stb_change_profile_description">Змінити ІЧ-профіль пристрою %1$s на %2$s.</string>
+    <string name="stb_change_provide_or_lineups_description">Виберіть, якщо ви змінили ТВ-провайдера або хочете оновити пакет каналів.</string>
+    <string name="stb_change_provider_description">"Виберіть, якщо ви змінили ТВ-провайдера.
+
+Поточний ТВ-провайдер:
+%1$s"</string>
+    <string name="stb_change_providers_lineups_title">Оновити пакет каналів</string>
+    <string name="stb_change_service_provider_title">Змінити ТВ-провайдера</string>
+    <string name="stb_change_tv_provider">Змінити ТВ-провайдера?</string>
+    <string name="stb_channel_changing">Перемикання каналів</string>
+    <string name="stb_channel_changing_description">Виберіть, якщо %1$s перемикає канали не так, як очікується.</string>
+    <string name="stb_channel_channel_confirmation_description">Виберіть, чи потрібна пристрою %1$s команда підтвердження після введення номера каналу для перемикання.</string>
+    <string name="stb_channel_confirmation_disabled_description">Зараз після введення номера каналу пристрою %1$s не надсилається жодна команда.</string>
+    <string name="stb_channel_confirmation_function_description">Змінити команду підтвердження, яка надсилається пристрою %1$s після введення номера каналу.</string>
+    <string name="stb_channel_confirmation_title">Підтвердження каналу</string>
+    <string name="stb_channel_number_padding_title">Доповнення номера каналу</string>
+    <string name="stb_command_channel_confirmation_description">Змінити команду підтвердження, яка надсилається пристрою %1$s після введення номера каналу.</string>
+    <string name="stb_device_type">ТВ-приставка</string>
+    <string name="stb_dialog_change_profile_description">Зміна ІЧ-профілю пристрою %1$s не скасує ваші налаштування.</string>
+    <string name="stb_infrared_options">Параметри ІЧ</string>
+    <string name="stb_input_location">%1$s - %2$s</string>
+    <string name="stb_loading_lineups_indicator">Завантаження провайдерів</string>
+    <string name="stb_menu_header_description">"Керування тим, як Fire TV керує пристроєм %1$s, та налаштування ТВ-провайдера.
+
+Розташування:
+%2$s"</string>
+    <string name="stb_menu_header_description_graspa">"Керування тим, як Fire TV керує пристроєм %1$s, та налаштування ТВ-провайдера.
+
+Розташування:
+%2$s
+Цим обладнанням керує Fire TV Blaster"</string>
+    <string name="stb_number_padding_description">Виберіть, щоб прискорити перемикання каналів або якщо пристрою %1$s потрібні початкові нулі перед номером каналу.</string>
+    <string name="stb_number_padding_label">Доповнення:</string>
+    <string name="stb_onboarding_continue_button">Почати</string>
+    <string name="stb_onboarding_do_later_button">Зробити пізніше</string>
+    <string name="stb_onboarding_notification_subtitle">Відкрийте, щоб завантажити та встановити додаток</string>
+    <string name="stb_onboarding_notification_title">Встановіть додаток %1$s</string>
+    <string name="stb_onboarding_screen_description">"Щоб дізнатися більше та встановити додаток %1$s, виберіть «Почати».
+Встановити його можна й пізніше."</string>
+    <string name="stb_onboarding_screen_title">Відкрити доступ до %1$s на Fire TV?</string>
+    <string name="stb_setup_will_take_up_to_10_minutes">Налаштування триватиме 5–10 хвилин</string>
+    <string name="ste1_0_channel_switching_after_execution_sub_title">Вдалося перемкнути канали?</string>
+    <string name="ste1_0_channel_switching_sub_title">Натисніть «Далі» для перевірки, чи може Fire TV перемикати канали на %s</string>
+    <string name="ste1_0_channel_switching_title">Перемикання каналів</string>
+    <string name="ste1_0_power_toggle_after_execution_sub_title">Вдалося ввімкнути та вимкнути %s?</string>
+    <string name="ste1_0_power_toggle_sub_title">Натисніть «Далі» для перевірки, чи може Fire TV вмикати та вимикати %s</string>
+    <string name="ste1_0_power_toggle_title">Перемикання живлення</string>
+    <string name="ste1_6_title">Тепер пристроєм %1$s можна керувати через Alexa. Скажіть %2$s або %3$s.</string>
+    <string name="ste1_6_title_without_alexa">Тепер пристроєм %1$s можна керувати з пульта Fire TV.</string>
+    <string name="ste_1_4_description_param">Схоже, не вдається зв’язатися з пристроєм %1$s. Перевірте, чи вибрано правильного провайдера %1$s. Можна також продовжити налаштування та зробити це пізніше.</string>
+    <string name="ste_1_4_title_param">Не вдається зв’язатися</string>
+    <string name="subtitle_learned_input">Вивчена кнопка</string>
+    <string name="switch_off">ВИМК</string>
+    <string name="switch_on">УВІМК</string>
+    <string name="t1_2_title">Якої марки ваш телевізор?</string>
+    <string name="t1_4_fire_tv_cube_will_attempt_to_test_your_device_menu_on">На наступному кроці ми відкриємо меню телевізора. Стежте за екраном.</string>
+    <string name="t1_4_fire_tv_cube_will_attempt_to_test_your_device_menu_on_attempts">"На наступному кроці ми відкриємо меню телевізора. Стежте за екраном.
+(Спроба %1$d із %2$d)"</string>
+    <string name="t1_5_do_you_see_menu_on">Ви бачите меню на екрані телевізора?</string>
+    <string name="t6_0_title">Тепер з’ясуймо, як Fire TV підключено до вашого обладнання.</string>
+    <string name="t6_16_description">"• Спробуйте ще раз з іншим входом.
+• Подивіться в посібнику з розміщення, де краще поставити Fire TV, і спробуйте ще раз.
+• Продовжте налаштування та зробіть це пізніше."</string>
+    <string name="t6_16_title">На жаль, не вдалося повернутися на Fire TV. Спробуйте таке:</string>
+    <string name="t6_1_title">Який вхід зараз вибрано на телевізорі?</string>
+    <string name="t6_38_title">Схоже, усе ще вибрано вхід Fire TV. Натисніть  для продовження.</string>
+    <string name="t6_3_title">Пультом телевізора переключіться на інший вхід, наприклад антену або кабельне ТБ. Ми повернемося за кілька секунд.</string>
+    <string name="t6_41_title_avr">На наступному кроці з’ясуймо, як Fire TV підключено до AV-ресивера.</string>
+    <string name="t6_41_title_soundbar">На наступному кроці з’ясуймо, як Fire TV підключено до саундбара.</string>
+    <string name="temp_make_sure_device_has_line_of_sight_receiver">Переконайтеся, що між вибраним пристроєм та AV-ресивером є пряма видимість.</string>
+    <string name="temp_make_sure_device_has_line_of_sight_soundbar">Переконайтеся, що між вибраним пристроєм і саундбаром є пряма видимість.</string>
+    <string name="temp_make_sure_device_has_line_of_sight_with_ir_extender_receiver">"Переконайтеся, що між вибраним пристроєм та AV-ресивером є пряма видимість.
+Щоб керувати AV-ресивером голосом, використовуйте ІЧ-подовжувач."</string>
+    <string name="temp_make_sure_device_has_line_of_sight_with_ir_extender_soundbar">"Переконайтеся, що між вибраним пристроєм і саундбаром є пряма видимість.
+Щоб керувати саундбаром голосом, використовуйте ІЧ-подовжувач."</string>
+    <string name="temp_make_sure_device_is_in_the_same_room_avr">Переконайтеся, що вибраний пристрій розташовано в одній кімнаті з AV-ресивером.</string>
+    <string name="temp_make_sure_device_is_in_the_same_room_soundbar">Переконайтеся, що вибраний пристрій розташовано в одній кімнаті із саундбаром.</string>
+    <string name="temp_which_device_you_use_to_control_device_avr">Яким пристроєм ви хочете керувати AV-ресивером?</string>
+    <string name="temp_which_device_you_use_to_control_device_soundbar">Яким пристроєм ви хочете керувати саундбаром?</string>
+    <string name="test_input">Перевірити вхід</string>
+    <string name="test_volume_again_did_it_work_receiver">Потрібно спробувати ще раз. Спрямуйте пульт Fire TV на ресивер і натискайте кнопки збільшення і зменшення гучності. Гучність музики змінювалася і звук йшов із потрібного аудіопристрою? (Спроба %1$d/%2$d)</string>
+    <string name="test_volume_again_did_it_work_soundbar">Потрібно спробувати ще раз. Спрямуйте пульт Fire TV на саундбар і натискайте кнопки збільшення і зменшення гучності. Гучність музики змінювалася і звук йшов із потрібного аудіопристрою? (Спроба %1$d/%2$d)</string>
+    <string name="test_volume_again_did_it_work_tv">Потрібно спробувати ще раз. Спрямуйте пульт Fire TV на телевізор і натискайте кнопки збільшення і зменшення гучності. Гучність музики змінювалася і звук йшов із потрібного аудіопристрою? (Спроба %1$d/%2$d)</string>
+    <string name="test_volume_again_title_receiver">"Потрібно спробувати ще раз. Спрямуйте пульт Fire TV на ресивер і натискайте кнопки збільшення і зменшення гучності.
+(Спроба %1$d/%2$d)"</string>
+    <string name="test_volume_again_title_soundbar">"Потрібно спробувати ще раз. Спрямуйте пульт Fire TV на саундбар і натискайте кнопки збільшення і зменшення гучності.
+(Спроба %1$d/%2$d)"</string>
+    <string name="test_volume_again_title_tv">"Потрібно спробувати ще раз. Спрямуйте пульт Fire TV на телевізор і натискайте кнопки збільшення і зменшення гучності.
+(Спроба %1$d/%2$d)"</string>
+    <string name="three_times">Три рази</string>
+    <string name="timers_card">Таймери</string>
+    <string name="tivo">TiVo</string>
+    <string name="toggle">Перемикання живлення</string>
+    <string name="toggle_button_off">ВИКЛ</string>
+    <string name="toggle_button_on">УВІМК</string>
+    <string name="top_level_av_receiver_soundbar_description">Тонке налаштування того, як Fire TV Cube керує пристроєм %1$s.</string>
+    <string name="top_level_avr_description">Тонке налаштування того, як Fire TV керує ресивером.</string>
+    <string name="top_level_avr_description_graspa">"Тонке налаштування того, як Fire TV керує ресивером.
+
+Цим обладнанням керує Fire TV Blaster."</string>
+    <string name="top_level_soundbar_description">Тонке налаштування того, як Fire TV керує саундбаром.</string>
+    <string name="top_level_soundbar_description_graspa">"Тонке налаштування того, як Fire TV керує саундбаром.
+
+Цим обладнанням керує Fire TV Blaster."</string>
+    <string name="top_level_tv_description">Тонке налаштування того, як Fire TV керує телевізором.</string>
+    <string name="top_level_tv_description_graspa">"Тонке налаштування того, як Fire TV керує телевізором.
+
+Цим обладнанням керує Fire TV Blaster."</string>
+    <string name="top_level_tv_title">ТВ</string>
+    <string name="tts1_0_description">На жаль, не вдається підключитися до сервера. Перевірте підключення до Wi-Fi і повторіть спробу. Якщо проблема повторюється, зверніться до служби підтримки Amazon.</string>
+    <string name="turn_off">Вимкнути</string>
+    <string name="turn_on">Увімкнути</string>
+    <string name="tv_input_title">Вхід ТВ</string>
+    <string name="twice">Два рази</string>
+    <string name="unchecked">Не позначено</string>
+    <string name="unknown">Невідомо</string>
+    <string name="video_rating_description">Рейтинг для відео</string>
+    <string name="volume_control_description">Якщо гучність змінюється або звук вимикається із затримкою, виберіть тут «Пульт Fire TV». ІЧ-сигнал керування гучністю надсилатиме пульт Fire TV.</string>
+    <string name="volume_control_device_item_avr_message">Під час перегляду Fire TV звук виводитиметься на ресивер.</string>
+    <string name="volume_control_device_item_soundbar_message">Під час перегляду Fire TV звук виводитиметься на саундбар.</string>
+    <string name="volume_control_device_item_tv_message">Під час перегляду Fire TV звук виводитиметься на телевізор.</string>
+    <string name="volume_control_device_message">Вибір пристрою, якому Fire TV надсилає команди гучності під час перегляду Fire TV.</string>
+    <string name="volume_control_device_title">Пристрій керування гучністю</string>
+    <string name="volume_control_lucky_l_description">Під час натискання кнопок вимкнення звуку, гучності та живлення ІЧ-сигнал надсилає пульт Fire TV. Для цього між пультом і обладнанням має бути пряма видимість. Якщо якесь обладнання приховане, виберіть Fire TV Cube.</string>
+    <string name="volume_control_lucky_l_title">Пульт Fire TV</string>
+    <string name="volume_control_stark_description">Під час натискання кнопок вимкнення звуку, гучності та живлення ІЧ-сигнал надсилає Fire TV Cube. Виберіть цей варіант, якщо якесь обладнання стоїть у шафі. Якщо ці кнопки спрацьовують із затримкою, виберіть «Пульт Fire TV».</string>
+    <string name="volume_control_stark_title">Fire TV Cube</string>
+    <string name="volume_control_title">Кнопки гучності та живлення</string>
+    <string name="volume_down">Гучність −</string>
+    <string name="volume_increments_accessibility_ff">Щоб збільшити крок гучності, натисніть «Вправо» на круговій кнопці напрямків.</string>
+    <string name="volume_increments_accessibility_rwd">Щоб зменшити крок гучності, натисніть «Вліво» на круговій кнопці напрямків.</string>
+    <string name="volume_increments_description">Виберіть, на скільки рівнів змінюється гучність пристрою %1$s, коли ви просите Alexa змінити гучність.</string>
+    <string name="volume_increments_description_avr">Виберіть, на скільки рівнів змінюється гучність ресивера, коли ви просите Alexa змінити гучність.</string>
+    <string name="volume_increments_description_soundbar">Виберіть, на скільки рівнів змінюється гучність саундбара, коли ви просите Alexa змінити гучність.</string>
+    <string name="volume_increments_description_tv">Виберіть, на скільки рівнів змінюється гучність телевізора, коли ви просите Alexa змінити гучність.</string>
+    <string name="volume_increments_header_value">Кроків за раз:</string>
+    <string name="volume_increments_title">Кроки гучності</string>
+    <string name="volume_up">Гучність +</string>
+    <string name="wii">Nintendo Wii</string>
+    <string name="wii_u">Nintendo Wii U</string>
+    <string name="xbox">Xbox</string>
+    <string name="xbox_360">Xbox 360</string>
+    <string name="xbox_one">Xbox One</string>
+    <string name="xbox_skill_added_description">Щоб керувати Xbox однією фразою, призначте йому вхід телевізора.</string>
+    <string name="xbox_skill_added_title">Пристрій знайдено</string>
+    <string name="yes">Так</string>
+    <string name="zts1_0_add_device">Додати пристрій</string>
+    <string name="zts1_0_add_device_multiple">Додати пристрої: %1$d</string>
+    <string name="zts1_0_not_now">Не зараз</string>
+    <string name="zts1_0_subtitle2">Зніміть позначку, щоб прибрати пристрій.</string>
+    <string name="zts1_0_subtitle_multiple">Знайдено ці пристрої. Додайте їх, щоб керувати ними з пульта Fire TV і через Alexa.</string>
+    <string name="zts1_0_subtitle_single">Пристрій %1$s знайдено на %2$s %3$s. Додайте його, щоб керувати ним з пульта Fire TV і через Alexa.</string>
+    <string name="zts1_0_title_multiple">Додайте пристрої на Fire TV</string>
+    <string name="zts1_0_title_single">Додайте %1$s на Fire TV</string>
+    <string name="zts1_1_all_done_farfield_utterance_multiple_title">Тепер на ці пристрої можна перемикатися через Alexa. Скажіть %1$s. Щоб повернутися на головний екран, скажіть %2$s.</string>
+    <string name="zts1_1_all_done_farfield_utterance_single_title">Тепер на %1$s можна перемикатися через Alexa. Скажіть %2$s. Щоб повернутися на головний екран, скажіть %3$s.</string>
+    <string name="zts1_1_all_done_nearfield_utterance_multiple_title">Тепер на ці пристрої можна перемикатися через Alexa. Утримуйте  і скажіть %1$s. Щоб повернутися на головний екран, скажіть %2$s.</string>
+    <string name="zts1_1_all_done_nearfield_utterance_single_title">Тепер на %1$s можна перемикатися через Alexa. Утримуйте  і скажіть %2$s. Щоб повернутися на головний екран, скажіть %3$s.</string>
+    <string name="zts1_1_four_devices_utterance">%1$s, %2$s, %3$s або %4$s</string>
+    <string name="zts1_1_manage_devices_title">Керувати пристроями та додавати їх можна в розділі Налаштування > Керування обладнанням.</string>
+    <string name="zts1_1_one_device_utterance">%1$s</string>
+    <string name="zts1_1_three_devices_utterance">%1$s, %2$s або %3$s</string>
+    <string name="zts1_1_two_devices_utterance">%1$s або %2$s</string>
+    <string name="zts_activity_input_changed_body">Керуйте пристроєм через Alexa</string>
+    <string name="zts_activity_input_changed_header">У пристрою %1$s новий вхід: %2$s</string>
+    <string name="zts_activity_input_changed_menu_button_text">Керування: %1$s</string>
+    <string name="zts_device_added_successfully_body">Керуйте пристроєм через Alexa</string>
+    <string name="zts_device_added_successfully_header">Налаштування %1$s завершено</string>
+    <string name="zts_device_added_successfully_menu_button_text">Керування: %1$s</string>
+    <string name="zts_devices_added_successfully_body">Керуйте пристроями через Alexa</string>
+    <string name="zts_devices_added_successfully_header">Налаштування завершено</string>
+    <string name="zts_devices_added_successfully_menu_button_text">Керування пристроями</string>
+</resources>
