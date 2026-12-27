@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="captions_background_color_titles">
+        <item>Па змаўчанні</item>
+        <item>Белы</item>
+        <item>Чорны</item>
+        <item>Чырвоны</item>
+        <item>Зялёны</item>
+        <item>Сіні</item>
+        <item>Жоўты</item>
+        <item>Фіялетавы</item>
+        <item>Бірузовы</item>
+        <item>Няма</item>
+    </string-array>
+    <string-array name="captions_edge_type_titles">
+        <item>Няма</item>
+        <item>Раўнамерны</item>
+        <item>З ценем</item>
+        <item>Прыпадняты</item>
+        <item>Утоплены</item>
+    </string-array>
+    <string-array name="captions_font_color_titles">
+        <item>Па змаўчанні</item>
+        <item>Белы</item>
+        <item>Чорны</item>
+        <item>Чырвоны</item>
+        <item>Зялёны</item>
+        <item>Сіні</item>
+        <item>Жоўты</item>
+        <item>Фіялетавы</item>
+        <item>Бірузовы</item>
+    </string-array>
+    <string-array name="captions_font_size_titles">
+        <item>Малюсенькі</item>
+        <item>Маленькі</item>
+        <item>Звычайны</item>
+        <item>Вялікі</item>
+        <item>Вялізны</item>
+    </string-array>
+    <string-array name="captions_font_size_titles_streamline">
+        <item>Маленькі</item>
+        <item>Звычайны</item>
+        <item>Вялікі</item>
+    </string-array>
+    <string-array name="captions_typeface_titles">
+        <item>Па змаўчанні</item>
+        <item>Нефармальны</item>
+        <item>Рукапісны</item>
+        <item>Монашырынны без засечак</item>
+        <item>Монашырынны з засечкамі</item>
+        <item>Без засечак</item>
+        <item>З засечкамі</item>
+        <item>Капітэль</item>
+    </string-array>
+    <string-array name="captions_window_color_titles">
+        <item>Па змаўчанні</item>
+        <item>Белы</item>
+        <item>Чорны</item>
+        <item>Чырвоны</item>
+        <item>Зялёны</item>
+        <item>Сіні</item>
+        <item>Жоўты</item>
+        <item>Фіялетавы</item>
+        <item>Бірузовы</item>
+        <item>Няма</item>
+    </string-array>
+    <string-array name="countries_supporting_unregistered_non_member_mode">
+        <item>FR</item>
+        <item>RU</item>
+        <item>UZ</item>
+        <item>BE</item>
+        <item>UA</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Звычайная</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="gamepad_instructions">
+        <item>"Націсніце і ўтрымлівайце  на працягу ${pairingTimeout} секунд на гульнявым кантролеры Amazon Fire TV, які вы хочаце злучыць.
+
+Як толькі ён выяўлены, выберыце кантролер са спіса."</item>
+        <item>"Для кантролераў Nyko PlayPad Pro пераканайцеся, што пераключальнік у ніжняй частцы кантролера ўсталяваны на значок геймпада. Уключыце кантролер, затым утрымлівайце  на працягу 3-4 секунд, пакуль святлодыёд не пачне хутка міргаць.
+
+Як толькі ён выяўлены, выберыце кантролер са спіса."</item>
+    </string-array>
+    <string-array name="gamepad_instructions_content_desc">
+        <item>Націсніце і ўтрымлівайце кнопку «Дадому» на працягу ${pairingTimeout} секунд на гульнявым кантролеры Amazon Fire TV, які вы хочаце злучыць. Як толькі ён выяўлены, выберыце кантролер са спіса.</item>
+        <item>Для кантролераў Nyko PlayPad Pro пераканайцеся, што пераключальнік у ніжняй частцы кантролера ўсталяваны на значок геймпада. Уключыце кантролер, затым утрымлівайце кнопку «Дадому» на працягу 3-4 секунд, пакуль святлодыёд не пачне хутка міргаць. Як толькі ён выяўлены, выберыце кантролер са спіса.</item>
+    </string-array>
+    <string-array name="searching_animation">
+        <item>Пошук</item>
+        <item>Пошук.</item>
+        <item>Пошук..</item>
+        <item>Пошук...</item>
+    </string-array>
+    <string-array name="signal_strengths">
+        <item>Па-за зонай дзеяння</item>
+        <item>Слабы</item>
+        <item>Здавальняючы</item>
+        <item>Добры</item>
+        <item>Вельмі добры</item>
+    </string-array>
+    <string-array name="wifi_security_type">
+        <item>Без абароны</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+        <item>WPA3-Personal</item>
+    </string-array>
+    <string-array name="wifi_security_type_with_owe">
+        <item>Без абароны</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+        <item>WPA3-Personal</item>
+        <item>OWE</item>
+    </string-array>
+    <string-array name="wifi_security_type_without_wpa3">
+        <item>Без абароны</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+    </string-array>
+    <string-array name="wifi_security_type_without_wpa3_with_owe">
+        <item>Без абароны</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+        <item>OWE</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Сканаванне…</item>
+        <item>Падключэнне…</item>
+        <item>Аўтарызацыя…</item>
+        <item>Атрыманне IP-адраса…</item>
+        <item>Падключана</item>
+        <item>Прыпынена</item>
+        <item>Адключэнне…</item>
+        <item>Адключана</item>
+        <item>Няўдала</item>
+        <item>Блакіравана</item>
+        <item>Дрэннае злучэнне</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Сканаванне…</item>
+        <item>Падключэнне да %1$s…</item>
+        <item>Аўтарызацыя ў %1$s…</item>
+        <item>Атрыманне IP-адраса ад %1$s…</item>
+        <item>Падключана да %1$s</item>
+        <item>Прыпынена</item>
+        <item>Адключэнне ад %1$s…</item>
+        <item>Адключана</item>
+        <item>Няўдала</item>
+        <item>Блакіравана</item>
+        <item>Дрэннае злучэнне</item>
+    </string-array>
+</resources>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">%d soniya oldinga oʻtkazish</item>
+        <item quantity="one">%d soniya oldinga oʻtkazish</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">%d soniya orqaga oʻtkazish</item>
+        <item quantity="one">%d soniya orqaga oʻtkazish</item>
+    </plurals>
+    <plurals name="keyboard_secret_pin_a11y_pwd_input_description_hidden">
+        <item quantity="one">PIN-kod yashirilgan, %d ta raqam kiritilgan.</item>
+        <item quantity="other">PIN-kod yashirilgan, %d ta raqam kiritilgan.</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">Dasturchi maqomigacha %1$d qadam qoldi</item>
+        <item quantity="other">Dasturchi maqomigacha %1$d qadam qoldi</item>
+    </plurals>
+    <plurals name="time_unit_day">
+        <item quantity="other">kun</item>
+        <item quantity="one">kun</item>
+    </plurals>
+    <plurals name="time_unit_hour">
+        <item quantity="other">s</item>
+        <item quantity="one">s</item>
+    </plurals>
+    <plurals name="time_unit_minute">
+        <item quantity="other">daq</item>
+        <item quantity="one">daq</item>
+    </plurals>
+    <plurals name="unmount_storage_dialog_subtext">
+        <item quantity="other">Ilovalarni «Ilovalarni boshqarish» orqali ichki xotiraga koʻchirib, saqlab qolish mumkin. Tasdiqni koʻrmaguningizcha USB toʻplagichni uzmang.</item>
+        <item quantity="one">Ilovani «Ilovalarni boshqarish» orqali ichki xotiraga koʻchirib, saqlab qolish mumkin. Tasdiqni koʻrmaguningizcha USB toʻplagichni uzmang.</item>
+    </plurals>
+    <plurals name="unmount_storage_dialog_subtext_dev112">
+        <item quantity="other">Ilovalarni «Ilovalarni boshqarish» orqali ichki xotiraga koʻchirib, saqlab qolish mumkin. Tasdiqni koʻrmaguningizcha SD-kartani chiqarmang.</item>
+        <item quantity="one">Ilovani «Ilovalarni boshqarish» orqali ichki xotiraga koʻchirib, saqlab qolish mumkin. Tasdiqni koʻrmaguningizcha SD-kartani chiqarmang.</item>
+    </plurals>
+    <plurals name="unmount_storage_dialog_subtext_dev537">
+        <item quantity="other">Ilovalarni «Ilovalarni boshqarish» orqali ichki xotiraga koʻchirib, saqlab qolish mumkin. Tasdiqni koʻrmaguningizcha SD-kartani chiqarmang.</item>
+        <item quantity="one">Ilovani «Ilovalarni boshqarish» orqali ichki xotiraga koʻchirib, saqlab qolish mumkin. Tasdiqni koʻrmaguningizcha SD-kartani chiqarmang.</item>
+    </plurals>
+    <plurals name="unmount_storage_dialog_text">
+        <item quantity="other">USB toʻplagich chiqarib olingandan soʻng quyidagi ilovalar (%s) mavjud boʻlmay qoladi:</item>
+        <item quantity="one">USB toʻplagich chiqarib olingandan soʻng quyidagi ilova mavjud boʻlmay qoladi:</item>
+    </plurals>
+    <plurals name="unmount_storage_dialog_text_dev112">
+        <item quantity="other">SD-karta chiqarib olingandan soʻng quyidagi ilovalar (%s) mavjud boʻlmay qoladi:</item>
+        <item quantity="one">SD-karta chiqarib olingandan soʻng quyidagi ilova mavjud boʻlmay qoladi:</item>
+    </plurals>
+    <plurals name="unmount_storage_dialog_text_dev537">
+        <item quantity="other">SD-karta chiqarib olingandan soʻng quyidagi ilovalar (%s) mavjud boʻlmay qoladi:</item>
+        <item quantity="one">SD-karta chiqarib olingandan soʻng quyidagi ilova mavjud boʻlmay qoladi:</item>
+    </plurals>
+    <plurals name="unsafe_removal_message">
+        <item quantity="other">"Ulangan USB toʻplagichni kutilmaganda chiqarib olish maʼlumotlar yoʻqolishiga va tizimning beqaror ishlashiga olib kelishi mumkin. Kelajakda toʻplagichni Sozlamalar > Qurilma > USB toʻplagich > Chiqarish orqali chiqarib oling.
+
+Toʻplagich kutilmaganda chiqarib olingani sababli mavjud boʻlmay qolgan ilovalar soni: %s."</item>
+        <item quantity="one">"Ulangan USB toʻplagichni kutilmaganda chiqarib olish maʼlumotlar yoʻqolishiga va tizimning beqaror ishlashiga olib kelishi mumkin. Kelajakda toʻplagichni Sozlamalar > Qurilma > USB toʻplagich > Chiqarish orqali chiqarib oling.
+
+Toʻplagich kutilmaganda chiqarib olingani sababli mavjud boʻlmay qolgan ilovalar soni: %s."</item>
+    </plurals>
+    <plurals name="unsafe_removal_message_dev112">
+        <item quantity="other">"Ulangan SD-kartani kutilmaganda chiqarib olish maʼlumotlar yoʻqolishiga va tizimning beqaror ishlashiga olib kelishi mumkin. Kelajakda kartani Sozlamalar > Qurilma > SD-karta > Chiqarish orqali chiqarib oling.
+
+Karta kutilmaganda chiqarib olingani sababli mavjud boʻlmay qolgan ilovalar soni: %s."</item>
+        <item quantity="one">"Ulangan SD-kartani kutilmaganda chiqarib olish maʼlumotlar yoʻqolishiga va tizimning beqaror ishlashiga olib kelishi mumkin. Kelajakda kartani Sozlamalar > Qurilma > SD-karta > Chiqarish orqali chiqarib oling.
+
+Karta kutilmaganda chiqarib olingani sababli mavjud boʻlmay qolgan ilovalar soni: %s."</item>
+    </plurals>
+    <plurals name="unsafe_removal_message_dev537">
+        <item quantity="other">"Ulangan SD-kartani kutilmaganda chiqarib olish maʼlumotlar yoʻqolishiga va tizimning beqaror ishlashiga olib kelishi mumkin. Kelajakda kartani Sozlamalar > Qurilma > SD-karta > Chiqarish orqali chiqarib oling.
+
+Karta kutilmaganda chiqarib olingani sababli mavjud boʻlmay qolgan ilovalar soni: %s."</item>
+        <item quantity="one">"Ulangan SD-kartani kutilmaganda chiqarib olish maʼlumotlar yoʻqolishiga va tizimning beqaror ishlashiga olib kelishi mumkin. Kelajakda kartani Sozlamalar > Qurilma > SD-karta > Chiqarish orqali chiqarib oling.
+
+Karta kutilmaganda chiqarib olingani sababli mavjud boʻlmay qolgan ilovalar soni: %s."</item>
+    </plurals>
+</resources>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="captions_background_color_titles">
+        <item>Standart</item>
+        <item>Oq</item>
+        <item>Qora</item>
+        <item>Qizil</item>
+        <item>Yashil</item>
+        <item>Koʻk</item>
+        <item>Sariq</item>
+        <item>Binafsharang</item>
+        <item>Firuzarang</item>
+        <item>Yoʻq</item>
+    </string-array>
+    <string-array name="captions_edge_type_titles">
+        <item>Yoʻq</item>
+        <item>Bir tekis</item>
+        <item>Soyali</item>
+        <item>Koʻtarilgan</item>
+        <item>Botirilgan</item>
+    </string-array>
+    <string-array name="captions_font_color_titles">
+        <item>Standart</item>
+        <item>Oq</item>
+        <item>Qora</item>
+        <item>Qizil</item>
+        <item>Yashil</item>
+        <item>Koʻk</item>
+        <item>Sariq</item>
+        <item>Binafsharang</item>
+        <item>Firuzarang</item>
+    </string-array>
+    <string-array name="captions_font_size_titles">
+        <item>Juda kichik</item>
+        <item>Kichik</item>
+        <item>Oddiy</item>
+        <item>Katta</item>
+        <item>Juda katta</item>
+    </string-array>
+    <string-array name="captions_font_size_titles_streamline">
+        <item>Kichik</item>
+        <item>Oddiy</item>
+        <item>Katta</item>
+    </string-array>
+    <string-array name="captions_typeface_titles">
+        <item>Standart</item>
+        <item>Norasmiy</item>
+        <item>Qoʻlyozma</item>
+        <item>Kertiksiz teng enli</item>
+        <item>Kertikli teng enli</item>
+        <item>Kertiksiz</item>
+        <item>Kertikli</item>
+        <item>Kapitel</item>
+    </string-array>
+    <string-array name="captions_window_color_titles">
+        <item>Standart</item>
+        <item>Oq</item>
+        <item>Qora</item>
+        <item>Qizil</item>
+        <item>Yashil</item>
+        <item>Koʻk</item>
+        <item>Sariq</item>
+        <item>Binafsharang</item>
+        <item>Firuzarang</item>
+        <item>Yoʻq</item>
+    </string-array>
+    <string-array name="countries_supporting_unregistered_non_member_mode">
+        <item>FR</item>
+        <item>RU</item>
+        <item>UZ</item>
+        <item>BE</item>
+        <item>UA</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Oddiy</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="gamepad_instructions">
+        <item>"Ulashni xohlagan Amazon Fire TV oʻyin kontrollerida  tugmasini ${pairingTimeout} soniya davomida bosib turing.
+
+U topilishi bilanoq roʻyxatdan kontrollerni tanlang."</item>
+        <item>"Nyko PlayPad Pro kontrollerlari uchun kontrollerning pastki qismidagi kalit geympad belgisiga oʻrnatilganiga ishonch hosil qiling. Kontrollerni yoqing, soʻngra svetodiod tez miltillay boshlaguncha  tugmasini 3-4 soniya bosib turing.
+
+U topilishi bilanoq roʻyxatdan kontrollerni tanlang."</item>
+    </string-array>
+    <string-array name="gamepad_instructions_content_desc">
+        <item>Ulashni xohlagan Amazon Fire TV oʻyin kontrollerida «Uyga» tugmasini ${pairingTimeout} soniya davomida bosib turing. U topilishi bilanoq roʻyxatdan kontrollerni tanlang.</item>
+        <item>Nyko PlayPad Pro kontrollerlari uchun kontrollerning pastki qismidagi kalit geympad belgisiga oʻrnatilganiga ishonch hosil qiling. Kontrollerni yoqing, soʻngra svetodiod tez miltillay boshlaguncha «Uyga» tugmasini 3-4 soniya bosib turing. U topilishi bilanoq roʻyxatdan kontrollerni tanlang.</item>
+    </string-array>
+    <string-array name="searching_animation">
+        <item>Qidiruv</item>
+        <item>Qidiruv.</item>
+        <item>Qidiruv..</item>
+        <item>Qidiruv...</item>
+    </string-array>
+    <string-array name="signal_strengths">
+        <item>Taʼsir doirasidan tashqarida</item>
+        <item>Zaif</item>
+        <item>Qoniqarli</item>
+        <item>Yaxshi</item>
+        <item>Juda yaxshi</item>
+    </string-array>
+    <string-array name="wifi_security_type">
+        <item>Himoyasiz</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+        <item>WPA3-Personal</item>
+    </string-array>
+    <string-array name="wifi_security_type_with_owe">
+        <item>Himoyasiz</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+        <item>WPA3-Personal</item>
+        <item>OWE</item>
+    </string-array>
+    <string-array name="wifi_security_type_without_wpa3">
+        <item>Himoyasiz</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+    </string-array>
+    <string-array name="wifi_security_type_without_wpa3_with_owe">
+        <item>Himoyasiz</item>
+        <item>WEP</item>
+        <item>WPA/WPA2 PSK</item>
+        <item>OWE</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Skanerlanmoqda…</item>
+        <item>Ulanmoqda…</item>
+        <item>Avtorizatsiya…</item>
+        <item>IP-manzil olinmoqda…</item>
+        <item>Ulangan</item>
+        <item>Toʻxtatilgan</item>
+        <item>Uzilmoqda…</item>
+        <item>Uzilgan</item>
+        <item>Muvaffaqiyatsiz</item>
+        <item>Bloklangan</item>
+        <item>Yomon ulanish</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Skanerlanmoqda…</item>
+        <item>%1$s ga ulanilmoqda…</item>
+        <item>%1$s da avtorizatsiya…</item>
+        <item>%1$s dan IP-manzil olinmoqda…</item>
+        <item>%1$s ga ulangan</item>
+        <item>Toʻxtatilgan</item>
+        <item>%1$s dan uzilmoqda…</item>
+        <item>Uzilgan</item>
+        <item>Muvaffaqiyatsiz</item>
+        <item>Bloklangan</item>
+        <item>Yomon ulanish</item>
+    </string-array>
+</resources>
