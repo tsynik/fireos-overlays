@@ -19,10 +19,10 @@
         <item quantity="other">ПИН-код скрыт, введено %d цифры.</item>
     </plurals>
     <plurals name="show_dev_countdown">
-        <item quantity="one">До статуса разработчика остался %1$d шаг.</item>
-        <item quantity="few">До статуса разработчика осталось %1$d шага.</item>
-        <item quantity="many">До статуса разработчика осталось %1$d шагов.</item>
-        <item quantity="other">До статуса разработчика осталось %1$d шага.</item>
+        <item quantity="one">До статуса разработчика остался %1$d шаг</item>
+        <item quantity="few">До статуса разработчика осталось %1$d шага</item>
+        <item quantity="many">До статуса разработчика осталось %1$d шагов</item>
+        <item quantity="other">До статуса разработчика осталось %1$d шага</item>
     </plurals>
     <plurals name="time_unit_day">
         <item quantity="other">дня</item>

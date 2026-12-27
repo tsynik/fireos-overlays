@@ -10,12 +10,12 @@
     <string name="abc_capital_on">ВКЛ</string>
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
     <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
-    <string name="abc_menu_delete_shortcut_label">delete</string>
-    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Enter</string>
     <string name="abc_menu_function_shortcut_label">Function+</string>
     <string name="abc_menu_meta_shortcut_label">Meta+</string>
     <string name="abc_menu_shift_shortcut_label">Shift+</string>
-    <string name="abc_menu_space_shortcut_label">пробел</string>
+    <string name="abc_menu_space_shortcut_label">Пробел</string>
     <string name="abc_menu_sym_shortcut_label">Sym+</string>
     <string name="abc_prepend_shortcut_label">Menu+</string>
     <string name="abc_search_hint">Поиск…</string>
@@ -143,8 +143,7 @@
     <string name="account_sync_title">Синхронизация с Amazon</string>
     <string name="achievements_capital">ДОСТИЖЕНИЯ</string>
     <string name="acon_unblock_warning">"Это включит контент для взрослых на вашем Fire TV.
-Клиенты в возрасте до 18 лет не могут просматривать это
-содержимое.
+Клиенты в возрасте до 18 лет не могут просматривать это содержимое.
 Вам больше 18 лет?"</string>
     <string name="acr_settings_details">Разрешить Amazon использовать автоматическое распознавание контента для сбора данных о том, что вы смотрите на этом телевизоре, и улучшения наших продуктов и услуг.</string>
     <string name="acr_settings_title">Автоматическое распознавание контента</string>
@@ -225,7 +224,7 @@
     <string name="all_files_access_text">Доступ ко всем файлам</string>
     <string name="all_files_allowed">Разрешён доступ ко всем файлам</string>
     <string name="all_files_text">Все файлы</string>
-    <string name="all_installed_applications_category_details">"Просмотр установленных приложений и управление ими, включая остановку, удаление, очистку данных, кеша и умолчаний."</string>
+    <string name="all_installed_applications_category_details">Просмотр установленных приложений и управление ими, включая остановку, удаление, очистку данных, кеша и умолчаний.</string>
     <string name="all_installed_applications_title">Управление приложениями</string>
     <string name="all_media_allowed">Разрешён доступ ко всем медиафайлам</string>
     <string name="allow_access_photos_media_description">Разрешить приложению %1$s доступ к фото и медиафайлам на устройстве.</string>
@@ -596,8 +595,7 @@
     <string name="billing_cycle_label">"Начало расчётного периода: "</string>
     <string name="billing_cycle_value_pattern">{0}-е число каждого месяца</string>
     <string name="black_curtain_question">"Эта страница может содержать материалы для взрослых.
-Лицам до 18 лет не следует рассматривать этот тип
-содержания. Вам больше 18 лет?"</string>
+Лицам до 18 лет не следует рассматривать этот тип содержания. Вам больше 18 лет?"</string>
     <string name="black_curtain_warning">Внимание!</string>
     <string name="block_adult_content_detail">Ограничить просмотр контента для взрослых, предназначенного для пользователей старше 18 лет.</string>
     <string name="block_adult_content_title">Блокировать контент для взрослых</string>
@@ -2260,7 +2258,7 @@ DNS 2:\u0009\u0009%5$s"</string>
     <string name="twenty_four_hour_hud_time_format">HH</string>
     <string name="twenty_four_hour_key">24-часовой формат</string>
     <string name="twenty_four_hour_title">24-часовое время</string>
-    <string name="ui_library_version">Target API 25 drop for app upgrade to FOS6</string>
+    <string name="ui_library_version">Сборка с Target API 25 для обновления приложения до FOS6</string>
     <string name="unchecked">Не отмечено</string>
     <string name="uninstall_application_sizeinfo">Удаление этого приложения освободит %s.</string>
     <string name="uninstall_application_warning_text">Приложение будет удалено из всех профилей. Продолжить?</string>
@@ -2495,11 +2493,11 @@ USB-устройство?"</string>
     <string name="wifi_notifications_subtitle_disabled">ВЫКЛ</string>
     <string name="wifi_notifications_subtitle_enabled">ВКЛ</string>
     <string name="wifi_password_hint" />
-    <string name="wifi_remembered">Сохранена</string>
+    <string name="wifi_remembered">Сохранено</string>
     <string name="wifi_security_none">Нет</string>
     <string name="wifi_security_notification_content">Выполняется проверка Wi-Fi</string>
     <string name="wifi_security_notification_description">Это уведомление исчезнет после завершения синхронизации.</string>
-    <string name="wifi_setup_not_connected">Отключена</string>
+    <string name="wifi_setup_not_connected">Отключено</string>
     <string name="wifi_toggle_detail">Включение и выключение Wi-Fi. Чтобы Alexa отвечала, Fire TV должен быть подключён к интернету по Wi-Fi или Ethernet. При выключенном Wi-Fi дублирование экрана недоступно.</string>
     <string name="wifi_toggle_detail_ethernet_connected">Включение и выключение Wi-Fi. Чтобы Alexa отвечала, Fire TV должен быть подключён к интернету по Wi-Fi или Ethernet. При выключенном Wi-Fi дублирование экрана недоступно. Чтобы увидеть список доступных сетей Wi-Fi, отключите Ethernet при включённом Wi-Fi.</string>
     <string name="wifi_toggle_disable">Выключить Wi-Fi</string>
