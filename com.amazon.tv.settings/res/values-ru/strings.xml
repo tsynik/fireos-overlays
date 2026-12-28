@@ -1761,7 +1761,7 @@ DNS 2:\u0009\u0009%5$s"</string>
     <string name="pair_searching_thunder_found">Выберите этот контроллер из списка для сопряжения с вашим Fire TV</string>
     <string name="pairing_failed_message">Попробуйте выполнить сопряжение с %s в настройках еще раз</string>
     <string name="pairing_failed_message_overlay">Не удалось подключиться к %s</string>
-    <string name="pairing_failed_title">Спаривание не удалось</string>
+    <string name="pairing_failed_title">Сопряжение не удалось</string>
     <string name="parental_controls_settings_detail">Ограничить доступ к видео, покупкам и определённым типам контента.</string>
     <string name="parental_controls_settings_detail_dozer">Ограничить доступ к приложениям и покупкам</string>
     <string name="parental_controls_settings_title">Родительский контроль</string>
@@ -1898,11 +1898,11 @@ DNS 2:\u0009\u0009%5$s"</string>
     <string name="remote_type_voice_programmable_remote">Голосовой пульт с программируемыми кнопками</string>
     <string name="remote_type_voice_remote">Голосовой пульт</string>
     <string name="remote_unknown">Неизвестно</string>
-    <string name="remote_unpair">Нажмите  для отключения</string>
-    <string name="remote_unpair_content_desc">Нажмите кнопку «Меню» для отключения</string>
-    <string name="remote_unpair_input_device_confirmation">Нажмите «ОК» для подтверждения отключения</string>
-    <string name="remote_unpair_remote_confirmation">Нажмите «ОК» для подтверждения отключения</string>
-    <string name="remote_unpair_thunder_confirmation">Нажмите «ОК» для подтверждения отключения</string>
+    <string name="remote_unpair">Нажмите  для отмены сопряжения</string>
+    <string name="remote_unpair_content_desc">Нажмите кнопку «Меню» для отмены сопряжения</string>
+    <string name="remote_unpair_input_device_confirmation">Нажмите «ОК» для подтверждения отмены сопряжения</string>
+    <string name="remote_unpair_remote_confirmation">Нажмите «ОК» для подтверждения отмены сопряжения</string>
+    <string name="remote_unpair_thunder_confirmation">Нажмите «ОК» для подтверждения отмены сопряжения</string>
     <string name="remote_update_remote">Доступно обновление программного обеспечения. Нажмите «ОК» чтобы начать установку</string>
     <string name="remote_update_thunder">Доступно обновление программного обеспечения. Нажмите  чтобы начать установку</string>
     <string name="remote_update_thunder_content_desc">Доступно обновление программного обеспечения. Нажмите кнопку A чтобы начать установку</string>
