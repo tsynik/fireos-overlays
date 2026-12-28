@@ -135,12 +135,12 @@
         <item>Подключение…</item>
         <item>Авторизация…</item>
         <item>Получение IP-адреса…</item>
-        <item>Подключено</item>
-        <item>Приостановлено</item>
+        <item>Подключена</item>
+        <item>Приостановлена</item>
         <item>Отключение…</item>
         <item>Отключено</item>
         <item>Неудачно</item>
-        <item>Блокировано</item>
+        <item>Блокирована</item>
         <item>Плохое соединение</item>
     </string-array>
     <string-array name="wifi_status_with_ssid">
@@ -149,12 +149,12 @@
         <item>Подключение к %1$s…</item>
         <item>Авторизация в %1$s…</item>
         <item>Получение IP-адреса от %1$s…</item>
-        <item>Подключено к %1$s</item>
-        <item>Приостановлено</item>
+        <item>Подключена к %1$s</item>
+        <item>Приостановлена</item>
         <item>Отключение от %1$s…</item>
-        <item>Отключено</item>
+        <item>Отключена</item>
         <item>Неудачно</item>
-        <item>Блокировано</item>
+        <item>Блокирована</item>
         <item>Плохое соединение</item>
     </string-array>
 </resources>

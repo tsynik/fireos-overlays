@@ -1898,11 +1898,11 @@ DNS 2:\u0009\u0009%5$s"</string>
     <string name="remote_type_voice_programmable_remote">Галасавы пульт з праграмуемымі кнопкамі</string>
     <string name="remote_type_voice_remote">Галасавы пульт</string>
     <string name="remote_unknown">Невядома</string>
-    <string name="remote_unpair">Націсніце  для адключэння</string>
-    <string name="remote_unpair_content_desc">Націсніце кнопку «Меню» для адключэння</string>
-    <string name="remote_unpair_input_device_confirmation">Націсніце «ОК» для пацвярджэння адключэння</string>
-    <string name="remote_unpair_remote_confirmation">Націсніце «ОК» для пацвярджэння адключэння</string>
-    <string name="remote_unpair_thunder_confirmation">Націсніце «ОК» для пацвярджэння адключэння</string>
+    <string name="remote_unpair">Націсніце  для адмены спалучэння</string>
+    <string name="remote_unpair_content_desc">Націсніце кнопку «Меню» для адмены спалучэння</string>
+    <string name="remote_unpair_input_device_confirmation">Націсніце «ОК» для пацверджання адмены спалучэння</string>
+    <string name="remote_unpair_remote_confirmation">Націсніце «ОК» для пацверджання адмены спалучэння</string>
+    <string name="remote_unpair_thunder_confirmation">Націсніце «ОК» для пацверджання адмены спалучэння</string>
     <string name="remote_update_remote">Даступна абнаўленне праграмнага забеспячэння. Націсніце «ОК» каб пачаць усталёўку</string>
     <string name="remote_update_thunder">Даступна абнаўленне праграмнага забеспячэння. Націсніце  каб пачаць усталёўку</string>
     <string name="remote_update_thunder_content_desc">Даступна абнаўленне праграмнага забеспячэння. Націсніце кнопку A каб пачаць усталёўку</string>

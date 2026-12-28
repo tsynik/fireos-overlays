@@ -1898,11 +1898,11 @@ koʻrish"</string>
     <string name="remote_type_voice_programmable_remote">Dasturlanadigan tugmali ovozli pult</string>
     <string name="remote_type_voice_remote">Ovozli pult</string>
     <string name="remote_unknown">Nomaʼlum</string>
-    <string name="remote_unpair">Uzish uchun  tugmasini bosing</string>
-    <string name="remote_unpair_content_desc">Uzish uchun «Menyu» tugmasini bosing</string>
-    <string name="remote_unpair_input_device_confirmation">Uzishni tasdiqlash uchun «OK» tugmasini bosing</string>
-    <string name="remote_unpair_remote_confirmation">Uzishni tasdiqlash uchun «OK» tugmasini bosing</string>
-    <string name="remote_unpair_thunder_confirmation">Uzishni tasdiqlash uchun «OK» tugmasini bosing</string>
+    <string name="remote_unpair">Ulanishni bekor qilish uchun  tugmasini bosing</string>
+    <string name="remote_unpair_content_desc">Ulanishni bekor qilish uchun «Menyu» tugmasini bosing</string>
+    <string name="remote_unpair_input_device_confirmation">Ulanishni bekor qilishni tasdiqlash uchun «OK» tugmasini bosing</string>
+    <string name="remote_unpair_remote_confirmation">Ulanishni bekor qilishni tasdiqlash uchun «OK» tugmasini bosing</string>
+    <string name="remote_unpair_thunder_confirmation">Ulanishni bekor qilishni tasdiqlash uchun «OK» tugmasini bosing</string>
     <string name="remote_update_remote">Dasturiy taʼminot yangilanishi mavjud. Oʻrnatishni boshlash uchun «OK» tugmasini bosing</string>
     <string name="remote_update_thunder">Dasturiy taʼminot yangilanishi mavjud. Oʻrnatishni boshlash uchun  tugmasini bosing</string>
     <string name="remote_update_thunder_content_desc">Dasturiy taʼminot yangilanishi mavjud. Oʻrnatishni boshlash uchun A tugmasini bosing</string>

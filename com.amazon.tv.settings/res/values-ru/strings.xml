@@ -2465,7 +2465,7 @@ USB-устройство?"</string>
     <string name="wifi_connecting">Подключение…</string>
     <string name="wifi_denied_dialog_description">Мы сообщили владельцу учётной записи, под которой выполнен вход на этом устройстве, о попытке сменить сеть Wi-Fi. Владелец указал, что не узнаёт новую сеть, и отклонил подключение. За помощью обратитесь в службу поддержки через раздел «Связаться с нами».</string>
     <string name="wifi_denied_dialog_title">Подключение Wi-Fi не распознано</string>
-    <string name="wifi_disabled_generic">Отключено</string>
+    <string name="wifi_disabled_generic">Отключена</string>
     <string name="wifi_disabled_network_failure">Сбой сети</string>
     <string name="wifi_disabled_password_failure">Ошибка авторизации</string>
     <string name="wifi_display_status_available">Доступна для подключения</string>
@@ -2493,11 +2493,11 @@ USB-устройство?"</string>
     <string name="wifi_notifications_subtitle_disabled">ВЫКЛ</string>
     <string name="wifi_notifications_subtitle_enabled">ВКЛ</string>
     <string name="wifi_password_hint" />
-    <string name="wifi_remembered">Сохранено</string>
+    <string name="wifi_remembered">Сохранена</string>
     <string name="wifi_security_none">Нет</string>
     <string name="wifi_security_notification_content">Выполняется проверка Wi-Fi</string>
     <string name="wifi_security_notification_description">Это уведомление исчезнет после завершения синхронизации.</string>
-    <string name="wifi_setup_not_connected">Отключено</string>
+    <string name="wifi_setup_not_connected">Отключена</string>
     <string name="wifi_toggle_detail">Включение и выключение Wi-Fi. Чтобы Alexa отвечала, Fire TV должен быть подключён к интернету по Wi-Fi или Ethernet. При выключенном Wi-Fi дублирование экрана недоступно.</string>
     <string name="wifi_toggle_detail_ethernet_connected">Включение и выключение Wi-Fi. Чтобы Alexa отвечала, Fire TV должен быть подключён к интернету по Wi-Fi или Ethernet. При выключенном Wi-Fi дублирование экрана недоступно. Чтобы увидеть список доступных сетей Wi-Fi, отключите Ethernet при включённом Wi-Fi.</string>
     <string name="wifi_toggle_disable">Выключить Wi-Fi</string>

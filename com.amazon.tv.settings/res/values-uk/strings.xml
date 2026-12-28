@@ -1898,11 +1898,11 @@ DNS 2:\u0009\u0009%5$s"</string>
     <string name="remote_type_voice_programmable_remote">Голосовий пульт із програмованими кнопками</string>
     <string name="remote_type_voice_remote">Голосовий пульт</string>
     <string name="remote_unknown">Невідомо</string>
-    <string name="remote_unpair">Натисніть  для відключення</string>
-    <string name="remote_unpair_content_desc">Натисніть кнопку «Меню» для відключення</string>
-    <string name="remote_unpair_input_device_confirmation">Натисніть «ОК» для підтвердження відключення</string>
-    <string name="remote_unpair_remote_confirmation">Натисніть «ОК» для підтвердження відключення</string>
-    <string name="remote_unpair_thunder_confirmation">Натисніть «ОК» для підтвердження відключення</string>
+    <string name="remote_unpair">Натисніть  для скасування сполучення</string>
+    <string name="remote_unpair_content_desc">Натисніть кнопку «Меню» для скасування сполучення</string>
+    <string name="remote_unpair_input_device_confirmation">Натисніть «ОК» для підтвердження скасування сполучення</string>
+    <string name="remote_unpair_remote_confirmation">Натисніть «ОК» для підтвердження скасування сполучення</string>
+    <string name="remote_unpair_thunder_confirmation">Натисніть «ОК» для підтвердження скасування сполучення</string>
     <string name="remote_update_remote">Доступне оновлення програмного забезпечення. Натисніть «ОК» щоб почати встановлення</string>
     <string name="remote_update_thunder">Доступне оновлення програмного забезпечення. Натисніть  щоб почати встановлення</string>
     <string name="remote_update_thunder_content_desc">Доступне оновлення програмного забезпечення. Натисніть кнопку A щоб почати встановлення</string>
@@ -2461,14 +2461,14 @@ USB-пристрій?"</string>
 %s"</string>
     <string name="weather_dialog_title">Погода</string>
     <string name="wifi">Wi-Fi</string>
-    <string name="wifi_connected">Підключена</string>
+    <string name="wifi_connected">Підключено</string>
     <string name="wifi_connecting">Підключення…</string>
     <string name="wifi_denied_dialog_description">Ми повідомили власника облікового запису, під яким виконано вхід на цьому пристрої, про спробу змінити мережу Wi-Fi. Власник зазначив, що не впізнає нову мережу, і відхилив підключення. По допомогу зверніться до служби підтримки через розділ «Зв’язатися з нами».</string>
     <string name="wifi_denied_dialog_title">Підключення Wi-Fi не розпізнано</string>
     <string name="wifi_disabled_generic">Вимкнено</string>
     <string name="wifi_disabled_network_failure">Збій мережі</string>
     <string name="wifi_disabled_password_failure">Помилка авторизації</string>
-    <string name="wifi_display_status_available">Доступна для підключення</string>
+    <string name="wifi_display_status_available">Доступно для підключення</string>
     <string name="wifi_error_description">Сталася неочікувана помилка. Будь ласка, спробуйте ще раз.</string>
     <string name="wifi_error_title">Помилка Wi-Fi</string>
     <string name="wifi_failed_add_network_message">Не вдалося додати мережу Wi-Fi</string>
@@ -2493,11 +2493,11 @@ USB-пристрій?"</string>
     <string name="wifi_notifications_subtitle_disabled">ВИМК</string>
     <string name="wifi_notifications_subtitle_enabled">УВІМК</string>
     <string name="wifi_password_hint" />
-    <string name="wifi_remembered">Збережена</string>
+    <string name="wifi_remembered">Збережено</string>
     <string name="wifi_security_none">Немає</string>
     <string name="wifi_security_notification_content">Виконується перевірка Wi-Fi</string>
     <string name="wifi_security_notification_description">Це сповіщення зникне після завершення синхронізації.</string>
-    <string name="wifi_setup_not_connected">Відключена</string>
+    <string name="wifi_setup_not_connected">Відключено</string>
     <string name="wifi_toggle_detail">Увімкнення та вимкнення Wi-Fi. Щоб Alexa відповідала, Fire TV має бути підключений до інтернету через Wi-Fi або Ethernet. При вимкненому Wi-Fi дублювання екрана недоступне.</string>
     <string name="wifi_toggle_detail_ethernet_connected">Увімкнення та вимкнення Wi-Fi. Щоб Alexa відповідала, Fire TV має бути підключений до інтернету через Wi-Fi або Ethernet. При вимкненому Wi-Fi дублювання екрана недоступне. Щоб побачити список доступних мереж Wi-Fi, відключіть Ethernet при ввімкненому Wi-Fi.</string>
     <string name="wifi_toggle_disable">Вимкнути Wi-Fi</string>
