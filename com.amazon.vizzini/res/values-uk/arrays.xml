@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alexa_speech_marks_background_color_titles">
+        <item>За замовчуванням</item>
+        <item>Білий</item>
+        <item>Чорний</item>
+        <item>Червоний</item>
+        <item>Зелений</item>
+        <item>Синій</item>
+        <item>Жовтий</item>
+        <item>Пурпуровий</item>
+        <item>Блакитний</item>
+        <item>Немає</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_edge_type_titles">
+        <item>Немає</item>
+        <item>Рівномірний</item>
+        <item>Тінь</item>
+        <item>Опуклий</item>
+        <item>Увігнутий</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_font_color_titles">
+        <item>За замовчуванням</item>
+        <item>Білий</item>
+        <item>Чорний</item>
+        <item>Червоний</item>
+        <item>Зелений</item>
+        <item>Синій</item>
+        <item>Жовтий</item>
+        <item>Пурпуровий</item>
+        <item>Блакитний</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_font_size_titles">
+        <item>Дуже маленький</item>
+        <item>Маленький</item>
+        <item>Звичайний</item>
+        <item>Великий</item>
+        <item>Дуже великий</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_typeface_titles">
+        <item>За замовчуванням</item>
+        <item>Неформальний</item>
+        <item>Курсив</item>
+        <item>Моноширинний без засічок</item>
+        <item>Моноширинний із засічками</item>
+        <item>Без засічок</item>
+        <item>Із засічками</item>
+        <item>Малі прописні</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_window_color_titles">
+        <item>За замовчуванням</item>
+        <item>Білий</item>
+        <item>Чорний</item>
+        <item>Червоний</item>
+        <item>Зелений</item>
+        <item>Синій</item>
+        <item>Жовтий</item>
+        <item>Пурпуровий</item>
+        <item>Блакитний</item>
+        <item>Немає</item>
+    </string-array>
+</resources>

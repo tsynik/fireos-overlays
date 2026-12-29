@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alexa_speech_marks_background_color_titles">
+        <item>Па змаўчанні</item>
+        <item>Белы</item>
+        <item>Чорны</item>
+        <item>Чырвоны</item>
+        <item>Зялёны</item>
+        <item>Сіні</item>
+        <item>Жоўты</item>
+        <item>Пурпурны</item>
+        <item>Блакітны</item>
+        <item>Няма</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_edge_type_titles">
+        <item>Няма</item>
+        <item>Раўнамерны</item>
+        <item>Цень</item>
+        <item>Выпуклы</item>
+        <item>Увагнуты</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_font_color_titles">
+        <item>Па змаўчанні</item>
+        <item>Белы</item>
+        <item>Чорны</item>
+        <item>Чырвоны</item>
+        <item>Зялёны</item>
+        <item>Сіні</item>
+        <item>Жоўты</item>
+        <item>Пурпурны</item>
+        <item>Блакітны</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_font_size_titles">
+        <item>Вельмі малы</item>
+        <item>Малы</item>
+        <item>Звычайны</item>
+        <item>Вялікі</item>
+        <item>Вельмі вялікі</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_typeface_titles">
+        <item>Па змаўчанні</item>
+        <item>Нефармальны</item>
+        <item>Курсіў</item>
+        <item>Манашырынны без засечак</item>
+        <item>Манашырынны з засечкамі</item>
+        <item>Без засечак</item>
+        <item>З засечкамі</item>
+        <item>Малыя прапісныя</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_window_color_titles">
+        <item>Па змаўчанні</item>
+        <item>Белы</item>
+        <item>Чорны</item>
+        <item>Чырвоны</item>
+        <item>Зялёны</item>
+        <item>Сіні</item>
+        <item>Жоўты</item>
+        <item>Пурпурны</item>
+        <item>Блакітны</item>
+        <item>Няма</item>
+    </string-array>
+</resources>

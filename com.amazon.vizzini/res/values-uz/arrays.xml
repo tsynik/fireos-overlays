@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alexa_speech_marks_background_color_titles">
+        <item>Standart</item>
+        <item>Oq</item>
+        <item>Qora</item>
+        <item>Qizil</item>
+        <item>Yashil</item>
+        <item>Ko‘k</item>
+        <item>Sariq</item>
+        <item>Pushti</item>
+        <item>Havorang</item>
+        <item>Yo‘q</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_edge_type_titles">
+        <item>Yo‘q</item>
+        <item>Bir tekis</item>
+        <item>Soya</item>
+        <item>Qavariq</item>
+        <item>Botiq</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_font_color_titles">
+        <item>Standart</item>
+        <item>Oq</item>
+        <item>Qora</item>
+        <item>Qizil</item>
+        <item>Yashil</item>
+        <item>Ko‘k</item>
+        <item>Sariq</item>
+        <item>Pushti</item>
+        <item>Havorang</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_font_size_titles">
+        <item>Juda kichik</item>
+        <item>Kichik</item>
+        <item>Oddiy</item>
+        <item>Katta</item>
+        <item>Juda katta</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_typeface_titles">
+        <item>Standart</item>
+        <item>Norasmiy</item>
+        <item>Kursiv</item>
+        <item>Monospace sans</item>
+        <item>Monospace serif</item>
+        <item>Sans serif</item>
+        <item>Serif</item>
+        <item>Kichik bosh harflar</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_window_color_titles">
+        <item>Standart</item>
+        <item>Oq</item>
+        <item>Qora</item>
+        <item>Qizil</item>
+        <item>Yashil</item>
+        <item>Ko‘k</item>
+        <item>Sariq</item>
+        <item>Pushti</item>
+        <item>Havorang</item>
+        <item>Yo‘q</item>
+    </string-array>
+</resources>

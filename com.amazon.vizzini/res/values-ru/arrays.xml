@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alexa_speech_marks_background_color_titles">
+        <item>По умолчанию</item>
+        <item>Белый</item>
+        <item>Чёрный</item>
+        <item>Красный</item>
+        <item>Зелёный</item>
+        <item>Синий</item>
+        <item>Жёлтый</item>
+        <item>Пурпурный</item>
+        <item>Голубой</item>
+        <item>Нет</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_edge_type_titles">
+        <item>Нет</item>
+        <item>Равномерный</item>
+        <item>Тень</item>
+        <item>Выпуклый</item>
+        <item>Вогнутый</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_font_color_titles">
+        <item>По умолчанию</item>
+        <item>Белый</item>
+        <item>Чёрный</item>
+        <item>Красный</item>
+        <item>Зелёный</item>
+        <item>Синий</item>
+        <item>Жёлтый</item>
+        <item>Пурпурный</item>
+        <item>Голубой</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_font_size_titles">
+        <item>Очень маленький</item>
+        <item>Маленький</item>
+        <item>Обычный</item>
+        <item>Большой</item>
+        <item>Очень большой</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_typeface_titles">
+        <item>По умолчанию</item>
+        <item>Неформальный</item>
+        <item>Курсив</item>
+        <item>Моноширинный без засечек</item>
+        <item>Моноширинный с засечками</item>
+        <item>Без засечек</item>
+        <item>С засечками</item>
+        <item>Малые прописные</item>
+    </string-array>
+    <string-array name="alexa_speech_marks_window_color_titles">
+        <item>По умолчанию</item>
+        <item>Белый</item>
+        <item>Чёрный</item>
+        <item>Красный</item>
+        <item>Зелёный</item>
+        <item>Синий</item>
+        <item>Жёлтый</item>
+        <item>Пурпурный</item>
+        <item>Голубой</item>
+        <item>Нет</item>
+    </string-array>
+</resources>
