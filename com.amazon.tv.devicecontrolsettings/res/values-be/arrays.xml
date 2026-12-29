@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="appliance_group_name_suggestions">
+        <item>Кухня</item>
+        <item>Сталовая</item>
+        <item>Спальня</item>
+        <item>Галоўная спальня</item>
+        <item>Сямейны пакой</item>
+        <item>Гасцёўня</item>
+        <item>Кабінет</item>
+        <item>Офіс</item>
+        <item>Ванная</item>
+        <item>Хол</item>
+        <item>Прыхожая</item>
+        <item>Падвал</item>
+        <item>Гараж</item>
+        <item>Тэраса</item>
+        <item>Сад</item>
+        <item>Ніжні паверх</item>
+        <item>Верхні паверх</item>
+    </string-array>
+</resources>

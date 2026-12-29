@@ -31,210 +31,6 @@
     <string name="a6_8_switching_input_avr">AV-resiveringizda kirishni o‘zgartirish</string>
     <string name="a6_8_switching_input_soundbar">Soundbarda kirishni o‘zgartirish</string>
     <string name="a6_select_input">Kirishni tanlang</string>
-    <string name="accessibility_a1_0_fire_tv_cube_can_control_your_tv_avr_is_next_we_ll_play_audio_to_assist">Keyingi bosqichda AV-resiveringizni o‘rganar ekanmiz, musiqa ijro etamiz…</string>
-    <string name="accessibility_a6_8_switching_input_avr">AV-resiveringizda kirishni o‘zgartirish</string>
-    <string name="accessibility_all_done_av_receiver_settings">Hammasi tayyor! AV-resiveringizni Alexa yordamida boshqarishingiz mumkin.</string>
-    <string name="accessibility_all_done_tv_av_receiver_settings">Hammasi tayyor! Endi televizor va AV-resiverni Alexa yordamida boshqarishingiz mumkin.</string>
-    <string name="accessibility_brands_list_title_avr">AV-resiveringiz qaysi markada?</string>
-    <string name="accessibility_card">Maxsus imkoniyatlar</string>
-    <string name="accessibility_common_add_receiver">AV-resiver qo‘shish</string>
-    <string name="accessibility_common_did_your_turn_off_press_ir_power_avr">Quvvat tugmasini bosganingizda resiveringiz o‘chdimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Quvvat tugmasini bosganda %1$s ni resiverga qaratib turishni unutmang. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma.</string>
-    <string name="accessibility_common_did_your_turn_off_press_ir_power_soundbar">Quvvat tugmasini bosganingizda soundbaringiz o‘chdimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Quvvat tugmasini bosganda %1$s ni soundbarga qaratib turishni unutmang. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma.</string>
-    <string name="accessibility_common_did_your_turn_on_press_ir_power_avr">Quvvat tugmasini bosganingizda resiveringiz yondimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Quvvat tugmasini bosganda %1$s ni resiverga qaratib turishni unutmang. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma.</string>
-    <string name="accessibility_common_did_your_turn_on_press_ir_power_soundbar">Quvvat tugmasini bosganingizda soundbaringiz yondimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Quvvat tugmasini bosganda %1$s ni soundbarga qaratib turishni unutmang. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma.</string>
-    <string name="accessibility_common_is_your_avr_off">"AV-resiveringiz o‘chdimi?
-Musiqa to‘xtagan bo‘lishi kerak"</string>
-    <string name="accessibility_common_is_your_avr_turned_on">"AV-resiveringiz yondimi?
-Musiqani yana eshitishingiz kerak"</string>
-    <string name="accessibility_common_press_ff_button_if_you_dont_switch_inputs_for_avr">Agar AV-resiverda kirishlarni o‘zgartirmasangiz, «Oldinga o‘tkazish» tugmasini, 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing.</string>
-    <string name="accessibility_common_press_ff_button_if_you_dont_switch_inputs_for_soundbar">Agar soundbarda kirishlarni o‘zgartirmasangiz, «Oldinga o‘tkazish» tugmasini, 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing.</string>
-    <string name="accessibility_common_press_power_to_turn_on_title_avr">"Resiverni yoqish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing.
-Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma."</string>
-    <string name="accessibility_common_press_power_to_turn_on_title_soundbar">"Soundbarni yoqish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing.
-Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma."</string>
-    <string name="accessibility_common_trying_again_to_turn_your_receiver_off_and_on">AV-resiverni qayta o‘chirib, yoqishga urinish.</string>
-    <string name="accessibility_common_trying_again_to_turn_your_receiver_on_this_will_take_time">AV-resiverni qayta yoqishga urinish. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_trying_again_to_turn_your_soundbar_on_this_will_take_time">Soundbarni qayta yoqishga urinish. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_turning_your_receiver_off_again">AV-resiverni qayta o‘chirishga urinish.</string>
-    <string name="accessibility_common_turning_your_receiver_off_and_on">AV-resiver o‘chirilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_turning_your_receiver_off_this_will_take_up_to_a_minute">AV-resiver o‘chirilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_turning_your_receiver_on">AV-resiver yoqilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_turning_your_receiver_on_this_will_take_up_to_a_minute">AV-resiver yoqilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_turning_your_soundbar_off_again">Soundbarni qayta o‘chirishga urinish.</string>
-    <string name="accessibility_common_turning_your_soundbar_off_and_on">Soundbar o‘chirilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_turning_your_soundbar_off_this_will_take_up_to_a_minute">Soundbar o‘chirilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_turning_your_soundbar_on">Soundbar yoqilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_turning_your_soundbar_on_this_will_take_up_to_a_minute">Soundbar yoqilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_turning_your_tv_off_again">Televizorni qayta o‘chirishga urinish.</string>
-    <string name="accessibility_common_turning_your_tv_off_and_on_please_wait">Televizor o‘chirilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_turning_your_tv_off_this_will_take_up_to_a_minute">Televizor o‘chirilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_turning_your_tv_on_this_will_take_up_to_a_minute">Televizor yoqilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_common_we_ll_now_turn_your_avr_off_and_on">Endi AV-resiveringizni o‘chirib, yoqamiz. Davom ettirish uchun «Keyingi» ni bosing.</string>
-    <string name="accessibility_common_we_ll_now_turn_your_soundbar_off_and_on">Endi soundbaringizni o‘chirib, yoqamiz. Davom ettirish uchun «Keyingi» ni bosing.</string>
-    <string name="accessibility_common_we_ll_now_turn_your_tv_off_and_on">Hozir televizorni o‘chirib, yoqamiz. Davom ettirish uchun «Keyingi» ni bosing.</string>
-    <string name="accessibility_common_we_ll_now_turn_your_tv_off_and_on_projector">Hozir televizorni o‘chirib, yoqamiz. Davom ettirish uchun «Keyingi» ni bosing. Kengaytirilgan sozlamaga kirish uchun yoki proyektoringiz bo‘lsa, «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_common_we_ll_now_turn_your_tv_off_and_on_projector_attempts">Hozir televizorni o‘chirib, yoqamiz. Davom ettirish uchun «Keyingi» ni bosing. (%1$d / %2$d urinish). Kengaytirilgan sozlamaga kirish uchun yoki proyektoringiz bo‘lsa, «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_common_what_input_are_you_currently_using_on_your_avr_to_view_this">AV-resiveringiz hozirda qaysi kirishga sozlangan?</string>
-    <string name="accessibility_g10_1_volume_learning_instructions_receiver_mute">AV-resiver masofadan boshqarish pultini Fire TV oldiga qarating va ovozni o‘chirish tugmasini bosing.</string>
-    <string name="accessibility_g10_1_volume_learning_instructions_receiver_volume_up">AV-resiver masofadan boshqarish pultini Fire TV oldiga qarating va ovozni oshirish tugmasini bosing.</string>
-    <string name="accessibility_g10_21_description_avr">"Afsuski, bu ishlamadi. Davom ettirishimiz uchun AV-resiver masofadan boshqarish pulti yordamida ovozni yoqing."</string>
-    <string name="accessibility_g11_1_press_instruction_avr">"AV-resiver masofadan boshqarish pultini Fire TV’ga qarating, so‘ng Fire TV’ga o‘tkazuvchi tugmani bosing."</string>
-    <string name="accessibility_g11_7_description_avr">Bu tugmani sinash uchun yordamingiz kerak. AV-resiver masofadan boshqarish pulti yordamida boshqa kirishga, masalan, antenna, kabel yoki boshqa qurilmaga o‘ting. Boshqa kirishga o‘tgach, Fire TV masofadan boshqarish pultidagi oldinga o‘tkazish tugmasini bosing. Oldinga o‘tkazish tugmasi — 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugma.</string>
-    <string name="accessibility_g11_7_description_soundbar">Bu tugmani sinash uchun yordamingiz kerak. Soundbar masofadan boshqarish pulti yordamida boshqa kirishga, masalan, antenna, kabel yoki boshqa qurilmaga o‘ting. Boshqa kirishga o‘tgach, Fire TV masofadan boshqarish pultidagi oldinga o‘tkazish tugmasini bosing. Oldinga o‘tkazish tugmasi — 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugma.</string>
-    <string name="accessibility_g1_1_body">Qurilmalarni boshqarish uchun Fire TV masofadan boshqarish pulti va Alexa’dan foydalaning</string>
-    <string name="accessibility_g1_1_body_ir_extender_shipped_in_the_box">Qurilmalarni boshqarish uchun Fire TV masofadan boshqarish pulti va Alexa’dan foydalaning. E’tibor bering, Fire TV uskunangizni to‘g‘ridan-to‘g‘ri ko‘rishi kerak. Maslahatlar uchun «Menyu» tugmasini ikki marta bosing. «Menyu» tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_g1_5_title">Soundbar yoki AV-resiverdan foydalanasizmi?</string>
-    <string name="accessibility_g1_6_subtitle">"Yopiq shkafda emas. To‘siqsiz. Sizga qarab.
-• Dinamiklardan kamida bir metr masofada. Agar yopiq shkafda AV-resiver, kabel pristavkasi yoki sun’iy yo‘ldosh resiveri kabi media qurilmalaringiz bo‘lsa, IR-uzaytirgichdan foydalaning."</string>
-    <string name="accessibility_g1_6_subtitle_without_ir_extender">"Yopiq shkafda emas. To‘siqsiz. Sizga qarab.
-• Dinamiklardan kamida bir metr masofada."</string>
-    <string name="accessibility_g2_2_subtitle">IR-profilni raqam bo‘yicha topish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_g5_2_power_learning_instructions_receiver">AV-resiveringiz uchun quvvat tugmasini o‘rganish uchun yordamingiz kerak:</string>
-    <string name="accessibility_g5_4_volume_learning_instructions_receiver">AV-resiveringiz uchun ovoz tugmalarini o‘rganish uchun yordamingiz kerak:</string>
-    <string name="accessibility_g5_do_you_have_dedicated_button_receiver">AV-resiver masofadan boshqarish pultida Fire TV’ga o‘tkazishga imkon beruvchi tugma bormi?</string>
-    <string name="accessibility_g5_instructions_description_avr">"AV-resiver masofadan boshqarish pultini toping (divan yostig‘i ostiga qarang). Fire TV masofadan boshqarish pulti va AV-resiver masofadan boshqarish pultini ushlab, Fire TV oldida bir metr masofada turing. Tayyor bo‘lgach, Fire TV masofadan boshqarish pulti bilan «Keyingi» ni bosing."</string>
-    <string name="accessibility_g5_instructions_description_soundbar">"Soundbar masofadan boshqarish pultini toping (divan yostig‘i ostiga qarang). Fire TV masofadan boshqarish pulti va soundbar masofadan boshqarish pultini ushlab, Fire TV oldida bir metr masofada turing. Tayyor bo‘lgach, Fire TV masofadan boshqarish pulti bilan «Keyingi» ni bosing."</string>
-    <string name="accessibility_g5_instructions_description_tv">"Televizor pultini toping (divan yostig‘i ostiga qarang). Fire TV masofadan boshqarish pulti va televizor masofadan boshqarish pultini ushlab, Fire TV oldida bir metr masofada turing. Tayyor bo‘lgach, Fire TV masofadan boshqarish pulti bilan «Keyingi» ni bosing."</string>
-    <string name="accessibility_g7_1_title_receiver">"AV-resiver masofadan boshqarish pultini Fire TV oldiga qarating va quvvat tugmasini bosing. AV-resiver o‘chishi mumkin."</string>
-    <string name="accessibility_g7_25_tell_user_testing_learned_button_receiver">"Endi AV-resiveringizni o‘chirish va yoqishni sinaymiz, shuning uchun uning yoqilganligiga ishonch hosil qiling. Sizdan musiqani tinglash ham so‘raladi."</string>
-    <string name="accessibility_g8_14_text">"IR-uzaytirgich kabelidan qanday foydalanish:
-Paketga kiritilgan IR-uzaytirgich Fire TV’ga yopiq shkafda joylashgan uskunani boshqarish imkonini beradi. IR-uzaytirgich kabelini Fire TV orqa qismiga ulang. Kabelning ikkinchi uchini boshqarmoqchi bo‘lgan qurilmangiz, masalan, AV-resiver yoniga qo‘ying. Sozlashni davom ettirish uchun «Orqaga» ni bosing."</string>
-    <string name="accessibility_g8_14_text_graspa">"IR-uzaytirgich kabelidan qanday foydalanish:
-IR-uzaytirgich kabeli Fire TV Blaster’ga yopiq shkafda joylashgan uskunani boshqarish imkonini beradi. IR-uzaytirgich kabelini Fire TV Blaster orqa paneliga ulang. Ikkinchi uchini boshqarmoqchi bo‘lgan qurilmangiz, masalan, AV-resiver yoniga qo‘ying. Sozlashni davom ettirish uchun «Orqaga» ni bosing."</string>
-    <string name="accessibility_g8_16_subtitle">Fire TV ko‘rinishiga ishonch hosil qiling va u uskunangiz orqasida yoki yopiq shkafda emasligini tekshiring. Fire TV’ni televizor va logotipi sizga qaragan har qanday dinamikdan 1–2 metr masofada joylashtiring. Yopiq shkafda media uskunangiz bo‘lsa, paketga kiritilgan IR-uzaytirgichdan foydalaning. Buni qanday qilishni bilish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_g8_16_subtitle_without_ir_extender">Fire TV ko‘rinishiga ishonch hosil qiling va u uskunangiz orqasida yoki yopiq shkafda emasligini tekshiring. Fire TV’ni televizor va logotipi sizga qaragan har qanday dinamikdan 1–2 metr masofada joylashtiring.</string>
-    <string name="accessibility_g8_3_description">Fire TV Cube ko‘rinishiga ishonch hosil qiling va u uskunangiz orqasida yoki yopiq shkafda emasligini tekshiring. Fire TV Cube’ni televizor va logotipi sizga qaragan har qanday dinamikdan 1–2 metr masofada joylashtiring. Yopiq shkafda media uskunangiz bo‘lsa, paketga kiritilgan IR-uzaytirgichdan foydalaning. Buni qanday qilishni bilish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_g8_3_description_graspa">Fire TV ko‘rinishiga ishonch hosil qiling va u uskunangiz orqasida yoki yopiq shkafda emasligini tekshiring. Fire TV’ni televizor va logotipi sizga qaragan har qanday dinamikdan 1–2 metr masofada joylashtiring. Yopiq shkafda media uskunangiz bo‘lsa, paketga kiritilgan IR-uzaytirgichdan foydalaning. Buni qanday qilishni bilish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_g8_3_description_graspa_available">${pn} ko‘rinishiga ishonch hosil qiling va u uskunangiz orqasida yoki yopiq shkafda emasligini tekshiring. Fire TV’ni televizor va logotipi sizga qaragan har qanday dinamikdan 1–2 metr masofada joylashtiring. Yopiq shkafda media uskunangiz bo‘lsa, paketga kiritilgan IR-uzaytirgichdan foydalaning. Buni qanday qilishni bilish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_g_8_2_description">%1$s infraqizil IR-nazorat uchun yoqilganligiga ishonch hosil qiling va «Davom ettirish» ni bosing. Bluetooth qurilmalarini keyinroq sozlamalarda sozlash mumkin. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_i5a_2_title">Kirishlaringiz kerakli qurilmaga o‘zgargan bo‘lsa, Fire TV Cube masofadan boshqarish pultida oldinga o‘tkazish tugmasini bosing. Kirishlar kerakli qurilmaga o‘zgarmagan bo‘lsa, orqaga o‘tkazish tugmasini bosing.</string>
-    <string name="accessibility_i5b_2_title">Agar Fire TV Cube ekranda yana fokusda bo‘lsa, Fire TV Cube masofadan boshqarish pultida «Oldinga o‘tkazish» ni bosing. Agar Fire TV Cube fokusda bo‘lmasa, Fire TV Cube masofadan boshqarish pultida «Orqaga o‘tkazish» (Orqaga) ni bosing.</string>
-    <string name="accessibility_ie1_2_device_input_param">%1$s: %2$s</string>
-    <string name="accessibility_ie4_description">Keyin buni sinab ko‘ring: uskunalarni boshqarish sozlamalariga qaytib, barcha qurilmalaringiz uchun Fire TV Cube kirish konfiguratsiyasini tekshiring va qayta urinib ko‘ring. Fire TV Cube’ni qayerga joylashtirish kerakligini bilish uchun joylashtirish qo‘llanmasini ko‘ring va qayta urinib ko‘ring</string>
-    <string name="accessibility_ie4_title">Afsuski, Fire TV Cube’ga qayta olmadik. Fire TV Cube’ga qaytish uchun asl masofadan boshqarish pultlaridan foydalaning.</string>
-    <string name="accessibility_if_avr_turned_off_press_ff_if_on_press_rewind">Agar AV-resiveringiz o‘chiq bo‘lsa, Fire TV masofadan boshqarish pultida «Oldinga o‘tkazish» tugmasini bosing. Agar AV-resiveringiz hali ham yoniq bo‘lsa, Fire TV masofadan boshqarish pultida «Orqaga o‘tkazish» ni bosing.</string>
-    <string name="accessibility_if_avr_turned_on_press_ff_if_off_press_rewind">Agar AV-resiveringiz yoniq bo‘lsa, Fire TV masofadan boshqarish pultida «Oldinga o‘tkazish» tugmasini bosing. Agar AV-resiver hali ham o‘chiq bo‘lsa, Fire TV masofadan boshqarish pultida Orqaga o‘tkazish ni bosing.</string>
-    <string name="accessibility_if_fire_tv_cube_is_back_in_focus_press_ff">Agar Fire TV ekranda yana fokusda bo‘lsa, «Oldinga o‘tkazish» ni, 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing. Agar Fire TV fokusda bo‘lmasa, Orqaga o‘tkazish ni, 3 ta kichik tugmadan iborat pastki qatordagi chap tugmani bosing.</string>
-    <string name="accessibility_if_fire_tv_cube_is_no_longer_in_focus">Agar Fire TV endi ekranda fokusda bo‘lmasa, «Oldinga o‘tkazish» tugmasini, 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing. Agar Fire TV hali ham fokusda bo‘lsa, «Orqaga o‘tkazish» ni, 3 ta kichik tugmadan iborat pastki qatordagi chap tugmani bosing.</string>
-    <string name="accessibility_if_soundbar_turned_off_press_ff_if_on_press_rewind">Agar soundbar o‘chiq bo‘lsa, Fire TV masofadan boshqarish pultida Oldinga o‘tkazish tugmasini bosing. Agar soundbar hali ham yoniq bo‘lsa, Fire TV masofadan boshqarish pultida Orqaga o‘tkazish ni bosing.</string>
-    <string name="accessibility_if_soundbar_turned_on_press_ff_if_off_press_rewind">Agar soundbar yoniq bo‘lsa, Fire TV masofadan boshqarish pultida Oldinga o‘tkazish tugmasini bosing. Agar soundbar hali ham o‘chiq bo‘lsa, Fire TV masofadan boshqarish pultida Orqaga o‘tkazish ni bosing.</string>
-    <string name="accessibility_if_tv_turned_off_press_ff_if_on_press_rewind">Agar televizor o‘chiq bo‘lsa, «Oldinga o‘tkazish» tugmasini, 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing. Agar televizor hali ham yoniq bo‘lsa, Orqaga o‘tkazish ni, 3 ta kichik tugmadan iborat pastki qatordagi chap tugmani bosing.</string>
-    <string name="accessibility_if_tv_turned_on_press_ff_if_is_off_press_rewind">Agar televizor yoniq bo‘lsa, «Oldinga o‘tkazish» tugmasini, 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing. Agar televizoringiz hali ham o‘chiq bo‘lsa, Orqaga o‘tkazish ni, 3 ta kichik tugmadan iborat pastki qatordagi chap tugmani bosing.</string>
-    <string name="accessibility_ir_learning_common_find_your_remote_receiver">Fire TV masofadan boshqarish pulti va AV-resiver masofadan boshqarish pultini ushlab, Fire TV oldida bir metr masofada turing. Tayyor bo‘lgach, Fire TV masofadan boshqarish pulti bilan «Keyingi» ni bosing.</string>
-    <string name="accessibility_ir_learning_common_find_your_remote_soundbar">Fire TV masofadan boshqarish pulti va soundbar masofadan boshqarish pultini ushlab, Fire TV oldida bir metr masofada turing. Tayyor bo‘lgach, Fire TV masofadan boshqarish pulti bilan «Keyingi» ni bosing.</string>
-    <string name="accessibility_ir_learning_common_find_your_remote_tv">Fire TV masofadan boshqarish pulti va televizor masofadan boshqarish pultini ushlab, Fire TV oldida bir metr masofada turing. Tayyor bo‘lgach, Fire TV masofadan boshqarish pulti bilan «Keyingi» ni bosing.</string>
-    <string name="accessibility_l1_10_title_receiver">Resiveringiz qaysi markada?</string>
-    <string name="accessibility_l1_11_title_did_it_work">Bu ishladimi? Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l1_11_title_receiver">Fire TV masofadan boshqarish pulti resiverga qaratilgan bo‘lsa, ovozni bir necha marta o‘zgartirish uchun «Ovozni oshirish» va «Ovozni pasaytirish» tugmalarini almashtirib bosing. Ovoz yuqoriga va pastga bitta tugma bilan boshqariladi. Yelpig‘ich tugma — 3 ta kichik tugmadan iborat ikkinchi qator ostida joylashgan uzun tugma. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l1_11_title_soundbar">Fire TV masofadan boshqarish pulti soundbarga qaratilgan bo‘lsa, ovozni bir necha marta o‘zgartirish uchun «Ovozni oshirish» va «Ovozni pasaytirish» tugmalarini almashtirib bosing. Ovoz yuqoriga va pastga bitta tugma bilan boshqariladi. Yelpig‘ich tugma — 3 ta kichik tugmadan iborat ikkinchi qator ostida joylashgan uzun tugma. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l1_11_title_tv">Fire TV masofadan boshqarish pulti televizorga qaratilgan bo‘lsa, ovozni bir necha marta o‘zgartirish uchun «Ovozni oshirish» va «Ovozni pasaytirish» tugmalarini almashtirib bosing. Ovoz yuqoriga va pastga bitta tugma bilan boshqariladi. Yelpig‘ich tugma — 3 ta kichik tugmadan iborat ikkinchi qator ostida joylashgan uzun tugma. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l1_14_title_receiver">Fire TV masofadan boshqarish pulti resiveringizni boshqarishda qiynalmoqda.</string>
-    <string name="accessibility_l1_16_title">Fire TV masofadan boshqarish pulti %1$s televizorini boshqarishda qiynalmoqda. Fire TV masofadan boshqarish pultini to‘g‘ridan-to‘g‘ri televizorga qaratayotganingizga ishonch hosil qiling va qayta urinib ko‘ring. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l1_16_title_generic_brand">Fire TV masofadan boshqarish pulti televizorni boshqarishda qiynalmoqda. Fire TV masofadan boshqarish pultini to‘g‘ridan-to‘g‘ri televizorga qaratayotganingizga ishonch hosil qiling va qayta urinib ko‘ring. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l1_3_title">Keyingi bosqichda musiqa ijro etamiz. Ovoz yoqilganligiga ishonch hosil qiling, so‘ng davom eting. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l1_5_title_did_they_work">Bu ishladimi? Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l1_5_title_tv">Fire TV masofadan boshqarish pulti televizorga qaratilgan bo‘lsa, ovozni bir necha marta o‘zgartirish uchun «Ovozni oshirish» va «Ovozni pasaytirish» tugmalarini almashtirib bosing. Ovoz yuqoriga va pastga bitta tugma bilan boshqariladi. Yelpig‘ich tugma — 3 ta kichik tugmadan iborat ikkinchi qator ostida joylashgan uzun tugma. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l1_7_title">%1$s televizoringizni aniqladik. Bu to‘g‘rimi? Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l1_9_have_receiver">Men AV-resiverdan foydalanaman</string>
-    <string name="accessibility_l1_9_title">Soundbar yoki AV-resiverdan foydalanasizmi?</string>
-    <string name="accessibility_l2_14_title_rwd_ffwd">Fire TV masofadan boshqarish pulti bilan ovozni bir necha marta o‘zgartiring. Ovoz yuqoriga va pastga orqaga o‘tkazish va oldinga o‘tkazish tugmalari bilan boshqariladi. Orqaga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi chap tugma. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l2_14_title_with_buttons">Bu ish berdimi?</string>
-    <string name="accessibility_l2_18_title">Yana bir bor urinib ko‘rishimiz kerak. Fire TV masofadan boshqarish pulti televizorga qaratilgan bo‘lsa, ovozni bir necha marta o‘zgartirish uchun «Ovozni oshirish» va «Ovozni pasaytirish» tugmalaridan foydalaning. Ovoz yuqoriga va pastga bitta tugma bilan boshqariladi. Yelpig‘ich tugma — 3 ta kichik tugmadan iborat ikkinchi qator ostida joylashgan uzun tugma.</string>
-    <string name="accessibility_l2_18_title_with_buttons">Bu ish berdimi?</string>
-    <string name="accessibility_l2_19_title_avr">Ko‘rinishidan, Fire TV masofadan boshqarish pultini resiveringizga mos keladigan qilib yangilashimiz kerak.</string>
-    <string name="accessibility_l2_21_title_avr">Resiverni boshqarish uchun Fire TV masofadan boshqarish pultidan ham foydalanishingiz mumkin. Hozir sozlamoqchimisiz?</string>
-    <string name="accessibility_l2_7_title">Televizorni o‘chirish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing. 10 soniya kuting, so‘ng yana yoqish uchun quvvat tugmasini qayta bosing. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma.</string>
-    <string name="accessibility_l2_7_title_ffwd">Televizorni o‘chirish uchun Fire TV masofadan boshqarish pultidagi oldinga o‘tkazish tugmasini bosing. 10 soniya kuting, so‘ng yana yoqish uchun oldinga o‘tkazish tugmasini qayta bosing. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l2_7_title_retry">Televizorni o‘chirish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing. 10 soniya kuting, so‘ng yana yoqish uchun quvvat tugmasini qayta bosing. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma. %1$d/%2$d urinish</string>
-    <string name="accessibility_l2_7_title_retry_ffwd">Televizorni o‘chirish uchun Fire TV masofadan boshqarish pultidagi oldinga o‘tkazish tugmasini bosing. 10 soniya kuting, so‘ng yana yoqish uchun oldinga o‘tkazish tugmasini qayta bosing. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma. %1$d/%2$d urinish</string>
-    <string name="accessibility_l2_9_title">"Quvvat tugmasini bosganingizda televizoringiz o‘chib, keyin yana yondimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Quvvat tugmasini bosganda Fire TV masofadan boshqarish pultini televizorga qaratib turishni unutmang. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma."</string>
-    <string name="accessibility_l2_9_title_ffwd">"Oldinga o‘tkazish tugmasini bosganingizda televizoringiz o‘chib, keyin yana yondimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Fire TV Blaster boshqarmoqchi bo‘lgan televizoringizni to‘g‘ridan-to‘g‘ri ko‘rishiga ishonch hosil qiling. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma."</string>
-    <string name="accessibility_l3_12_title_avr">Keyingi bosqichda musiqa ijro etamiz. Resiverda ovoz yoqilganligiga ishonch hosil qiling, so‘ng davom eting.</string>
-    <string name="accessibility_l3_14_title_avr">"Fire TV masofadan boshqarish pulti resiverga qaratilgan bo‘lsa, ovozni bir necha marta o‘zgartirish uchun undan foydalaning. Ovoz yuqoriga va pastga yelpig‘ich tugma bilan boshqariladi. Yelpig‘ich tugma — 3 ta kichik tugmadan iborat ikkinchi qator ostida joylashgan uzun tugma."</string>
-    <string name="accessibility_l3_14_title_did_they_work">Bu ish berdimi?</string>
-    <string name="accessibility_l3_14_title_graspa">Fire TV masofadan boshqarish pulti bilan ovozni bir necha marta o‘zgartiring. Ovoz yuqoriga va pastga bitta tugma bilan boshqariladi. Yelpig‘ich tugma — 3 ta kichik tugmadan iborat ikkinchi qator ostida joylashgan uzun tugma.</string>
-    <string name="accessibility_l3_14_title_rwd_ffwd">Fire TV masofadan boshqarish pulti bilan ovozni bir necha marta o‘zgartiring. Ovoz yuqoriga va pastga orqaga o‘tkazish va oldinga o‘tkazish tugmalari bilan boshqariladi. Orqaga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi chap tugma. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l3_14_title_soundbar">Fire TV masofadan boshqarish pulti soundbarga qaratilgan bo‘lsa, ovozni bir necha marta o‘zgartirish uchun undan foydalaning. Ovoz yuqoriga va pastga bitta tugma bilan boshqariladi. Yelpig‘ich tugma — 3 ta kichik tugmadan iborat ikkinchi qator ostida joylashgan uzun tugma.</string>
-    <string name="accessibility_l3_17_title_avr">"Resiverni o‘chirish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma."</string>
-    <string name="accessibility_l3_17_title_retry_avr">"Resiver yoniqligiga ishonch hosil qiling, so‘ng resiverni o‘chirish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma. %1$d/%2$d urinish"</string>
-    <string name="accessibility_l3_17_title_retry_soundbar">"Soundbar yoniqligiga ishonch hosil qiling, so‘ng soundbarni o‘chirish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma. %1$d/%2$d urinish"</string>
-    <string name="accessibility_l3_17_title_soundbar">"Soundbarni o‘chirish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma."</string>
-    <string name="accessibility_l3_7_title_avr">"Resiverni o‘chirish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing. 10 soniya kuting, so‘ng yana yoqish uchun quvvat tugmasini qayta bosing. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma."</string>
-    <string name="accessibility_l3_7_title_avr_ffwd">"Resiverni o‘chirish uchun Fire TV masofadan boshqarish pultidagi oldinga o‘tkazish tugmasini bosing. So‘ng yana yoqish uchun oldinga o‘tkazish tugmasini qayta bosing. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma."</string>
-    <string name="accessibility_l3_7_title_retry_avr">"Resiverni o‘chirish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing. 10 soniya kuting, so‘ng yana yoqish uchun quvvat tugmasini qayta bosing. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma. %1$d/%2$d urinish"</string>
-    <string name="accessibility_l3_7_title_retry_avr_ffwd">"Resiverni o‘chirish uchun Fire TV masofadan boshqarish pultidagi oldinga o‘tkazish tugmasini bosing. So‘ng yana yoqish uchun oldinga o‘tkazish tugmasini qayta bosing. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma. %1$d/%2$d urinish. Chiqish uchun orqaga o‘tkazish tugmasini bosing. Orqaga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi chap tugma."</string>
-    <string name="accessibility_l3_7_title_retry_soundbar">"Soundbarni o‘chirish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing. 10 soniya kuting, so‘ng yana yoqish uchun quvvat tugmasini qayta bosing. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma. %1$d/%2$d urinish"</string>
-    <string name="accessibility_l3_7_title_retry_soundbar_ffwd">Soundbarni o‘chirish uchun Fire TV masofadan boshqarish pultidagi oldinga o‘tkazish tugmasini bosing. So‘ng yana yoqish uchun oldinga o‘tkazish tugmasini qayta bosing. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma. %1$d/%2$d urinish. Chiqish uchun orqaga o‘tkazish tugmasini bosing. Orqaga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi chap tugma.</string>
-    <string name="accessibility_l3_7_title_soundbar">Soundbarni o‘chirish uchun Fire TV masofadan boshqarish pultidagi quvvat tugmasini bosing. 10 soniya kuting, so‘ng yana yoqish uchun quvvat tugmasini qayta bosing. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma.</string>
-    <string name="accessibility_l3_7_title_soundbar_ffwd">Soundbarni o‘chirish uchun Fire TV masofadan boshqarish pultidagi oldinga o‘tkazish tugmasini bosing. So‘ng yana yoqish uchun oldinga o‘tkazish tugmasini qayta bosing. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l3_9_title_avr_ffwd">Oldinga o‘tkazish tugmasini bosganingizda resiveringiz o‘chib, keyin yana yondimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Fire TV Blaster boshqarmoqchi bo‘lgan resiverni to‘g‘ridan-to‘g‘ri ko‘rishiga ishonch hosil qiling. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l3_9_title_avr_graspa">Quvvat tugmasini bosganingizda resiveringiz o‘chib, keyin yana yondimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Fire TV Blaster boshqarmoqchi bo‘lgan resiverni to‘g‘ridan-to‘g‘ri ko‘rishiga ishonch hosil qiling. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma.</string>
-    <string name="accessibility_l3_9_title_avr_ir">Quvvat tugmasini bosganingizda resiveringiz o‘chib, keyin yana yondimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Quvvat tugmasini bosganda %1$s ni resiverga qaratib turishni unutmang. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma.</string>
-    <string name="accessibility_l3_9_title_soundbar_ffwd">Oldinga o‘tkazish tugmasini bosganingizda soundbaringiz o‘chib, keyin yana yondimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Fire TV Blaster boshqarmoqchi bo‘lgan soundbarni to‘g‘ridan-to‘g‘ri ko‘rishiga ishonch hosil qiling. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma.</string>
-    <string name="accessibility_l3_9_title_soundbar_graspa">Quvvat tugmasini bosganingizda soundbaringiz o‘chib, keyin yana yondimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Fire TV Blaster boshqarmoqchi bo‘lgan soundbarni to‘g‘ridan-to‘g‘ri ko‘rishiga ishonch hosil qiling. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma.</string>
-    <string name="accessibility_l3_9_title_soundbar_ir">Quvvat tugmasini bosganingizda soundbaringiz o‘chib, keyin yana yondimi? Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Quvvat tugmasini bosganda %1$s ni soundbarga qaratib turishni unutmang. Quvvat tugmasi — masofadan boshqarish pultining yuqori chap burchagidagi tugma.</string>
-    <string name="accessibility_l4_13_description_avr">Resiveringiz uchun noto‘g‘ri kirish o‘rnatilgan ko‘rinadi. Qayta urinib ko‘ring.</string>
-    <string name="accessibility_l4_13_description_tv_avr">Televizor va resiveringiz uchun noto‘g‘ri kirishlar o‘rnatilgan ko‘rinadi. Qayta urinib ko‘ring.</string>
-    <string name="accessibility_l4_18_title_avr">Fire TV uchun foydalanadigan resiver kirishini tanlang.</string>
-    <string name="accessibility_l4_19_title">- Yana bir bor urinib ko‘ramiz. Kirishlarni almashtirgach, qaytish uchun Fire TV masofadan boshqarish pultida «Oldinga o‘tkazish» ni bosing. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma. Muammoga duch kelsangiz, orqaga qaytish uchun asl masofadan boshqarish pultlaridan foydalaning.</string>
-    <string name="accessibility_l4_23_description_avr">Resiveringiz uchun noto‘g‘ri kirish o‘rnatilgan ko‘rinadi. Qayta urinib ko‘ring.</string>
-    <string name="accessibility_l4_23_description_tv_avr">Televizor va resiveringiz uchun noto‘g‘ri kirishlar o‘rnatilgan ko‘rinadi. Qayta urinib ko‘ring.</string>
-    <string name="accessibility_l4_2_subtitle">Televizorda kirishlarni o‘zgartirmasangiz, oldinga o‘tkazish tugmasini bosing.</string>
-    <string name="accessibility_l4_4_subtitle_avr">Resiverda kirishlarni o‘zgartirmasangiz, oldinga o‘tkazish tugmasini bosing.</string>
-    <string name="accessibility_l4_4_subtitle_soundbar">Soundbarda kirishlarni o‘zgartirmasangiz, oldinga o‘tkazish tugmasini bosing.</string>
-    <string name="accessibility_l4_4_title_avr">%1$s uchun resiver kirishini tanlang</string>
-    <string name="accessibility_l4_5_title">%1$s ni qo‘shish uchun avval unga o‘tishingiz kerak. Kirishlarni almashtirgach, qaytish uchun Fire TV masofadan boshqarish pultida «Oldinga o‘tkazish» ni bosing. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma. Muammoga duch kelsangiz, orqaga qaytish uchun asl masofadan boshqarish pultlaridan foydalaning.</string>
-    <string name="accessibility_l4_7_title">Agar Fire TV hali ham fokusda bo‘lsa, Fire TV masofadan boshqarish pultida «Orqaga o‘tkazish» ni bosing. «Orqaga o‘tkazish» tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi chap tugma.</string>
-    <string name="accessibility_l4_8_description_avr">Fire TV masofadan boshqarish pulti resiverga to‘g‘ridan-to‘g‘ri qaratilganligiga ishonch hosil qiling va qayta urinib ko‘ring. Boshqa kirishni tanlashga harakat qiling. Agar bu ekranga bir necha marta qaytsangiz, %1$s bu funksiyani qo‘llab-quvvatlamasligi mumkin. Kirishlaringiz orasida almashish uchun baribir %2$s deb aytishingiz mumkin.</string>
-    <string name="accessibility_l4_8_description_graspa_avr">Fire TV Blaster resiverni to‘g‘ridan-to‘g‘ri ko‘rishiga ishonch hosil qiling va qayta urinib ko‘ring. Boshqa kirishni tanlashga harakat qiling. Agar bu ekranga bir necha marta qaytsangiz, %1$s bu funksiyani qo‘llab-quvvatlamasligi mumkin. Kirishlaringiz orasida almashish uchun baribir %2$s deb aytishingiz mumkin.</string>
-    <string name="accessibility_l4_8_description_graspa_soundbar">Fire TV Blaster soundbarni to‘g‘ridan-to‘g‘ri ko‘rishiga ishonch hosil qiling va qayta urinib ko‘ring. Boshqa kirishni tanlashga harakat qiling. Agar bu ekranga bir necha marta qaytsangiz, %1$s bu funksiyani qo‘llab-quvvatlamasligi mumkin. Kirishlaringiz orasida almashish uchun baribir %2$s deb aytishingiz mumkin.</string>
-    <string name="accessibility_l4_8_description_graspa_tv">Fire TV Blaster televizoringizni to‘g‘ridan-to‘g‘ri ko‘rishiga ishonch hosil qiling va qayta urinib ko‘ring. Boshqa kirishni tanlashga harakat qiling. Agar bu ekranga bir necha marta qaytsangiz, %1$s bu funksiyani qo‘llab-quvvatlamasligi mumkin. Kirishlaringiz orasida almashish uchun baribir %2$s deb aytishingiz mumkin.</string>
-    <string name="accessibility_l4_8_description_graspa_tv_avr">Fire TV Blaster televizor va resiverni to‘g‘ridan-to‘g‘ri ko‘rishiga ishonch hosil qiling va qayta urinib ko‘ring. Boshqa kirishni tanlashga harakat qiling. Agar bu ekranga bir necha marta qaytsangiz, %1$s bu funksiyani qo‘llab-quvvatlamasligi mumkin. Kirishlaringiz orasida almashish uchun baribir %2$s deb aytishingiz mumkin.</string>
-    <string name="accessibility_l4_8_description_graspa_tv_soundbar">Fire TV Blaster televizor va soundbarni to‘g‘ridan-to‘g‘ri ko‘rishiga ishonch hosil qiling va qayta urinib ko‘ring. Boshqa kirishni tanlashga harakat qiling. Agar bu ekranga bir necha marta qaytsangiz, %1$s bu funksiyani qo‘llab-quvvatlamasligi mumkin. Kirishlaringiz orasida almashish uchun baribir %2$s deb aytishingiz mumkin.</string>
-    <string name="accessibility_l4_8_description_tv_avr">Fire TV masofadan boshqarish pulti televizor va resiverga to‘g‘ridan-to‘g‘ri qaratilganligiga ishonch hosil qiling va qayta urinib ko‘ring. Boshqa kirishni tanlashga harakat qiling. Agar bu ekranga bir necha marta qaytsangiz, %1$s bu funksiyani qo‘llab-quvvatlamasligi mumkin. Kirishlaringiz orasida almashish uchun baribir %2$s deb aytishingiz mumkin.</string>
-    <string name="accessibility_ls1_1_subtitle">"• Yopiq shkafda emas. To‘siqsiz. Sizga qarab.• Dinamiklardan kamida bir metr masofada."</string>
-    <string name="accessibility_ota1_1_description">Yopiq shkafda emas. To‘siqsiz. Sizga qarab. Dinamiklardan kamida bir metr masofada.</string>
-    <string name="accessibility_press_ff_if_you_do_not_change_input_on_your_tv">"Televizoringizda kirishlarni o‘zgartirmasangiz, «Oldinga o‘tkazish» tugmasini, 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing."</string>
-    <string name="accessibility_sdl5_1_title_channel_changes">"Keyin %1$s ga o‘tishingiz kerak bo‘ladi. Iltimos, quyidagi amallarni bajaring: Avval asl masofadan boshqarish pultlari yordamida %1$s ga o‘ting. U yerga yetib borgach, Fire TV masofadan boshqarish pultida «Oldinga o‘tkazish» ni bosing va kanal almashayotganini tekshiring. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma. Asl masofadan boshqarish pultlari yordamida Fire TV’ga qayting. Muammoga duch kelsangiz, orqaga qaytish uchun asl masofadan boshqarish pultlaridan foydalaning."</string>
-    <string name="accessibility_sdl5_1_title_guide">"Keyin %1$s ga o‘tishingiz kerak bo‘ladi. Iltimos, quyidagi amallarni bajaring: Avval asl masofadan boshqarish pultlari yordamida %1$s ga o‘ting. Shundan so‘ng, Fire TV masofadan boshqarish pultida «Oldinga o‘tkazish» tugmasini bosing va televizor dasturlari qo‘llanmasi paydo bo‘ladimi, tekshiring. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma. Asl masofadan boshqarish pultlari yordamida Fire TV’ga qayting. Muammoga duch kelsangiz, orqaga qaytish uchun asl masofadan boshqarish pultlaridan foydalaning."</string>
-    <string name="accessibility_sdl5_1_title_power_off">"Keyin %1$s ga o‘tishingiz kerak bo‘ladi. Iltimos, quyidagi amallarni bajaring: Avval asl masofadan boshqarish pultlari yordamida %1$s ga o‘ting. Shundan so‘ng, Fire TV masofadan boshqarish pultida «Oldinga o‘tkazish» ni bosing va %1$s o‘chdimi, tekshiring. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma. Asl masofadan boshqarish pultlari yordamida Fire TV’ga qayting. Muammoga duch kelsangiz, orqaga qaytish uchun asl masofadan boshqarish pultlaridan foydalaning."</string>
-    <string name="accessibility_sdl5_1_title_power_on">"Keyin %1$s ga o‘tishingiz kerak bo‘ladi. Iltimos, quyidagi amallarni bajaring: Avval asl masofadan boshqarish pultlari yordamida %1$s ga o‘ting. Shundan so‘ng, Fire TV masofadan boshqarish pultida «Oldinga o‘tkazish» ni bosing va %1$s yoniqmi, tekshiring. Oldinga o‘tkazish tugmasi — uchta kichik tugmadan iborat ikkinchi qatordagi o‘ng tugma. Asl masofadan boshqarish pultlari yordamida Fire TV’ga qayting. Muammoga duch kelsangiz, orqaga qaytish uchun asl masofadan boshqarish pultlaridan foydalaning."</string>
-    <string name="accessibility_select_code_for_avr">AV-resiveringiz uchun IR-profilni tanlang</string>
-    <string name="accessibility_sic12_1_title">Afsuski, Fire TV Cube’ga qayta olmadik. Fire TV Cube’ga qaytish uchun asl masofadan boshqarish pultlaridan foydalaning.</string>
-    <string name="accessibility_sic5_2_title">Kirishlaringiz kerakli qurilmaga o‘zgargan bo‘lsa, Fire TV Cube masofadan boshqarish pultida oldinga o‘tkazish tugmasini bosing. Kirishlar kerakli qurilmaga o‘zgarmagan bo‘lsa, orqaga o‘tkazish tugmasini bosing.</string>
-    <string name="accessibility_sic6_2_title">Agar Fire TV Cube ekranda yana fokusda bo‘lsa, Fire TV Cube masofadan boshqarish pultida «Oldinga o‘tkazish» ni bosing. Agar Fire TV Cube fokusda bo‘lmasa, Fire TV Cube masofadan boshqarish pultida «Orqaga o‘tkazish» (Orqaga) ni bosing.</string>
-    <string name="accessibility_sic_12_1_description">Keyin buni sinab ko‘ring: uskunalarni boshqarish sozlamalariga qaytib, barcha qurilmalaringiz uchun Fire TV Cube kirish konfiguratsiyasini tekshiring va qayta urinib ko‘ring. Fire TV Cube’ni qayerga joylashtirish kerakligini bilish uchun joylashtirish qo‘llanmasini ko‘ring va qayta urinib ko‘ring</string>
-    <string name="accessibility_sorry_please_power_tv_with_your_remote">Kechirasiz, televizor javob bermayapti. Iltimos, televizor masofadan boshqarish pulti yordamida uni yoqing va Fire TV kirishida yoqilganligiga ishonch hosil qiling. U yana yoqilgach, davom ettirish uchun «Keyingi» ni bosing.</string>
-    <string name="accessibility_sorry_the_avr_is_not_responding_please_turn_it_on_and_try_a_different_code_set_or_teach_fire_tv_cube">Afsuski, AV-resiver javob bermayapti. Iltimos, uni yoqing va boshqa IR-profilni sinab ko‘ring yoki AV-resiver masofadan boshqarish pulti yordamida Fire TV’ni o‘rgating.</string>
-    <string name="accessibility_sorry_the_avr_is_not_responding_please_turn_it_on_and_with_remote">Kechirasiz, AV-resiver javob bermayapti. Iltimos, AV-resiver masofadan boshqarish pulti yordamida uni yoqing va Fire TV kirishida yoqilganligiga ishonch hosil qiling. U yana yoqilgach, davom ettirish uchun «Keyingi» ni bosing.</string>
-    <string name="accessibility_sorry_the_soundbar_is_not_responding_please_turn_it_on_and_try_a_different_code_set_or_teach_fire_tv_cube">Afsuski, soundbar javob bermayapti. Uni yoqing va boshqa IR-profilni sinab ko‘ring yoki soundbar masofadan boshqarish pulti yordamida Fire TV’ni o‘rgating.</string>
-    <string name="accessibility_sorry_the_soundbar_is_not_responding_please_turn_it_on_and_with_remote">Kechirasiz, soundbar javob bermayapti. Soundbar masofadan boshqarish pulti yordamida uni yoqing va Fire TV kirishida yoqilganligiga ishonch hosil qiling. U yana yoqilgach, davom ettirish uchun «Keyingi» ni bosing.</string>
-    <string name="accessibility_sorry_the_tv_is_not_responding_please_turn_it_on_and_try_different_code_or_teach_fire_tv_cube">Kechirasiz, televizor javob bermayapti. Iltimos, uni yoqing va boshqa IR-profilni sinab ko‘ring yoki televizor masofadan boshqarish pulti yordamida Fire TV’ni o‘rgating.</string>
-    <string name="accessibility_sorry_we_are_unable_to_switch_back_to_fire_tv_cube">Afsuski, Fire TV’ga qayta olmadik. Fire TV’ga qaytish uchun televizor masofadan boshqarish pultidan foydalaning. So‘ng buni sinab ko‘ring:</string>
-    <string name="accessibility_sorry_we_are_unable_to_switch_back_to_fire_tv_cube_receiver">Afsuski, Fire TV’ga qayta olmadik. Fire TV’ga qaytish uchun AV-resiver masofadan boshqarish pultidan foydalaning. So‘ng buni sinab ko‘ring:</string>
-    <string name="accessibility_sorry_we_are_unable_to_switch_back_to_fire_tv_cube_soundbar">Afsuski, Fire TV’ga qayta olmadik. Fire TV’ga qaytish uchun soundbar masofadan boshqarish pultidan foydalaning. So‘ng buni sinab ko‘ring:</string>
-    <string name="accessibility_t6_16_description">Boshqa kiritish usulini sinab ko‘ring. Fire TV’ni qayerga joylashtirish kerakligini bilish uchun Joylashtirish qo‘llanmasini ko‘ring va qayta urinib ko‘ring. Sozlashni davom ettiring va buni keyinroq bajaring.</string>
-    <string name="accessibility_t6_41_title_avr">Keyingi bosqichda Fire TV’ning AV-resiveringizga qanday ulanganligini bilib olamiz.</string>
-    <string name="accessibility_test_volume_again_did_it_work">Bu ishladimi? Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_test_volume_again_title_receiver">Yana bir bor urinib ko‘rishimiz kerak. Fire TV masofadan boshqarish pulti resiverga qaratilgan bo‘lsa, ovozni bir necha marta o‘zgartirish uchun «Ovozni oshirish» va «Ovozni pasaytirish» tugmalarini almashtirib bosing. Ovoz bitta tugma bilan boshqariladi. Yelpig‘ich tugma — 3 ta kichik tugmadan iborat ikkinchi qator ostida joylashgan uzun tugma. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. «Menyu» tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_test_volume_again_title_soundbar">Yana bir bor urinib ko‘rishimiz kerak. Fire TV masofadan boshqarish pulti soundbarga qaratilgan bo‘lsa, ovozni bir necha marta o‘zgartirish uchun «Ovozni oshirish» va «Ovozni pasaytirish» tugmalarini almashtirib bosing. Ovoz bitta tugma bilan boshqariladi. Yelpig‘ich tugma — 3 ta kichik tugmadan iborat ikkinchi qator ostida joylashgan uzun tugma. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. «Menyu» tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_test_volume_again_title_tv">Yana bir bor urinib ko‘rishimiz kerak. Fire TV masofadan boshqarish pulti televizorga qaratilgan bo‘lsa, ovozni bir necha marta o‘zgartirish uchun «Ovozni oshirish» va «Ovozni pasaytirish» tugmalarini almashtirib bosing. Ovoz bitta tugma bilan boshqariladi. Yelpig‘ich tugma — 3 ta kichik tugmadan iborat ikkinchi qator ostida joylashgan uzun tugma. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. «Menyu» tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_try_again_with_different_input">Boshqa kiritish usulini sinab ko‘ring. Masofadan boshqarish pultida Fire TV’ga o‘tkazuvchi maxsus tugma bo‘lsa, Fire TV’ni o‘rgatishingiz mumkin. Kengaytirilgan sozlamaga kirish uchun «Menyu» tugmasini ikki marta bosing. «Menyu» tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_trying_again_to_turn_your_tv_this_will_take_a_minute">Televizorni qayta yoqishga urinish. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_turning_your_tv_back_on_this_will_take_a_minute">Televizor yoqilmoqda. Bu bir daqiqagacha davom etishi mumkin. Kuting.</string>
-    <string name="accessibility_ui_g2_2_subtitle">IR-profilni raqam bo‘yicha topish uchun  ni ikki marta bosing. Menyu tugmasi — 3 ta kichik tugmadan iborat yuqori qatordagi o‘ng tugma.</string>
-    <string name="accessibility_ui_g8_3_description">"Fire TV ko‘rinishiga ishonch hosil qiling va u uskunangiz orqasida yoki yopiq shkafda emasligini tekshiring.
-Fire TV’ni televizor va logotipi sizga qaragan har qanday dinamikdan 1 metrgacha masofada joylashtiring.
-Yopiq shkafda media uskunangiz bo‘lsa, paketga kiritilgan IR-uzaytirgichdan foydalaning. Buni qanday qilishni bilish uchun  ni ikki marta bosing."</string>
-    <string name="accessibility_ui_g8_3_description_graspa">"Fire TV ko‘rinishiga ishonch hosil qiling va u uskunangiz orqasida yoki yopiq shkafda emasligini tekshiring.
-Fire TV’ni televizor va logotipi sizga qaragan har qanday dinamikdan 1 metrgacha masofada joylashtiring.
-Yopiq shkafda media uskunangiz bo‘lsa, paketga kiritilgan IR-uzaytirgichdan foydalaning. Buni qanday qilishni bilish uchun  ni ikki marta bosing."</string>
-    <string name="accessibility_ui_g8_3_description_graspa_available">"Fire TV ko‘rinishiga ishonch hosil qiling va u uskunangiz orqasida yoki yopiq shkafda emasligini tekshiring.
-Fire TV’ni televizor va logotipi sizga qaragan har qanday dinamikdan 1 metrgacha masofada joylashtiring.
-Yopiq shkafda media uskunangiz bo‘lsa, paketga kiritilgan IR-uzaytirgichdan foydalaning. Buni qanday qilishni bilish uchun  ni ikki marta bosing."</string>
-    <string name="accessibility_using_your_remove_change_to_different_input_avr">AV-resiver masofadan boshqarish pulti yordamida boshqa kirishga, masalan, o‘yin yoki kabelga o‘ting. O‘tgach, «Oldinga o‘tkazish» ni, 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing. Agar AV-resiverda boshqa kirishdan foydalanmasangiz, «Orqaga o‘tkazish» ni, 3 ta kichik tugmadan iborat pastki qatordagi chap tugmani bosing.</string>
-    <string name="accessibility_using_your_remove_change_to_different_input_soundbar">Soundbar masofadan boshqarish pulti yordamida boshqa kirishga, masalan, o‘yin yoki kabelga o‘ting. O‘tgach, «Oldinga o‘tkazish» ni, 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing. Agar soundbarda boshqa kirishdan foydalanmasangiz, «Orqaga o‘tkazish» ni, 3 ta kichik tugmadan iborat pastki qatordagi chap tugmani bosing.</string>
-    <string name="accessibility_using_your_tv_remove_change_to_different_input">Televizor pulti yordamida boshqa kirishga, masalan, antenna yoki kabelga o‘ting. O‘tgach, «Oldinga o‘tkazish» ni, 3 ta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing. Agar televizoringizda boshqa kirishdan foydalanmasangiz, «Orqaga o‘tkazish» ni, 3 ta kichik tugmadan iborat pastki qatordagi chap tugmani bosing.</string>
     <string name="account_and_profile_card_title">Hisob va profil</string>
     <string name="add_equipment">Uskuna qo‘shish</string>
     <string name="add_equipment_description">Fire TV va Alexa o‘tishi yoki boshqarishi mumkin bo‘lgan qo‘shimcha qurilmalarni qo‘shing.</string>
@@ -379,8 +175,8 @@ Joriy soundbar:
     <string name="common_did_your_device_mute">%1$s ovozni o‘chirdimi?</string>
     <string name="common_did_your_device_power_off">%1$s o‘chdimi?</string>
     <string name="common_did_your_device_power_on">%1$s ni yoqdingizmi?</string>
-    <string name="common_did_your_turn_on_press_power_avr">Bosganingizda resiveringiz yondimi?</string>
-    <string name="common_did_your_turn_on_press_power_soundbar">Bosganingizda soundbaringiz yondimi?</string>
+    <string name="common_did_your_turn_on_press_power_avr">Bosganingizda resiveringiz yondimi ?</string>
+    <string name="common_did_your_turn_on_press_power_soundbar">Bosganingizda soundbaringiz yondimi ?</string>
     <string name="common_did_your_tv_turn_on">Televizoringiz yondimi?</string>
     <string name="common_do_not_change_inputs">Men kirishlarni o‘zgartirmayapman</string>
     <string name="common_do_not_need_to_switch_input_avr">Men AV-resiverimda boshqa kirishlardan foydalanmayman</string>
@@ -398,7 +194,7 @@ Joriy soundbar:
     <string name="common_having_trouble_tv_receiver_remotes">Muammoga duch kelsangiz, orqaga qaytish uchun asl masofadan boshqarish pultlaridan (masalan, televizor va/yoki resiver masofadan boshqarish pulti) foydalaning.</string>
     <string name="common_having_trouble_tv_remote">Muammoga duch kelsangiz, orqaga qaytish uchun TV masofadan boshqarish pultidan foydalaning.</string>
     <string name="common_having_trouble_tv_soundbar_remotes">Muammoga duch kelsangiz, orqaga qaytish uchun asl masofadan boshqarish pultlaridan (masalan, televizor va/yoki soundbar masofadan boshqarish pulti) foydalaning.</string>
-    <string name="common_if_you_are_still_seeing_this_screen_press_rewind_button">Agar bu ekranni ko‘rayotgan bo‘lsangiz, davom ettirish uchun «Orqaga o‘tkazish» ni bosing.</string>
+    <string name="common_if_you_are_still_seeing_this_screen_press_rewind_button">Agar bu ekranni ko‘rayotgan bo‘lsangiz, davom ettirish uchun  ni bosing.</string>
     <string name="common_ignore">e’tiborsiz qoldirish</string>
     <string name="common_input_not_listed">Kirish ko‘rsatilmagan</string>
     <string name="common_ir_firetv_blaster">Fire TV Blaster</string>
@@ -424,21 +220,21 @@ Sozlash tugagach, Sozlamalar > Uskunalarni boshqarish ga o‘tib, qayta urinib k
     <string name="common_next">Keyingi</string>
     <string name="common_next_we_will_power_on_your_device">Keyin qurilmangizni yoqamiz</string>
     <string name="common_no">Yo‘q</string>
-    <string name="common_no_rewind">Yo‘q</string>
+    <string name="common_no_rewind">Yo‘q </string>
     <string name="common_ok">OK</string>
     <string name="common_placement_guide">Joylashtirish qo‘llanmasi</string>
     <string name="common_please_power_on_avr_with_origin_remote">Iltimos, asl masofadan boshqarish pulti yordamida AV-resiverni yoqing. Tayyor bo‘lgach «Keyingi» ni bosing.</string>
     <string name="common_please_power_on_soundbar_with_origin_remote">Asl masofadan boshqarish pulti yordamida soundbarni yoqing. Tayyor bo‘lgach «Keyingi» ni bosing.</string>
-    <string name="common_please_try_again_power_button_ir_avr">Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Bosganda %1$s ni resiverga qaratib turishni unutmang.</string>
-    <string name="common_please_try_again_power_button_ir_soundbar">Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Bosganda %1$s ni soundbarga qaratib turishni unutmang.</string>
-    <string name="common_press_ff_advanced_setup">Kengaytirilgan sozlama uchun «Oldinga o‘tkazish» ni bosing</string>
-    <string name="common_press_ff_button_if_you_dont_switch_inputs_for_avr">AV-resiveringizda kirishlarni o‘zgartirmasangiz, «Oldinga o‘tkazish» ni bosing.</string>
-    <string name="common_press_ff_button_if_you_dont_switch_inputs_for_soundbar">Soundbarda kirishlarni o‘zgartirmasangiz, «Oldinga o‘tkazish» ni bosing.</string>
-    <string name="common_press_ff_if_you_do_not_change_input_on_your_tv">Televizorda kirishlarni o‘zgartirmasangiz, «Oldinga o‘tkazish» ni bosing.</string>
+    <string name="common_please_try_again_power_button_ir_avr">Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Bosganda %1$s ni resiverga qaratib turishni unutmang .</string>
+    <string name="common_please_try_again_power_button_ir_soundbar">Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Bosganda %1$s ni soundbarga qaratib turishni unutmang .</string>
+    <string name="common_press_ff_advanced_setup">Chiqish uchun  tugmasini bosing yoki kengaytirilgan sozlash uchun  tugmasini bosing.</string>
+    <string name="common_press_ff_button_if_you_dont_switch_inputs_for_avr">AV-resiveringizda kirishlarni o‘zgartirmasangiz,  ni bosing.</string>
+    <string name="common_press_ff_button_if_you_dont_switch_inputs_for_soundbar">Soundbarda kirishlarni o‘zgartirmasangiz,  ni bosing.</string>
+    <string name="common_press_ff_if_you_do_not_change_input_on_your_tv">Televizorda kirishlarni o‘zgartirmasangiz,  ni bosing.</string>
     <string name="common_press_menu_to_enter_advanced_setup">Kengaytirilgan sozlamaga kirish uchun «Menyu» ni bosing.</string>
     <string name="common_press_menu_to_enter_advanced_setup_and_projector">Kengaytirilgan sozlamaga kirish uchun yoki proyektoringiz bo‘lsa, «Menyu» ni bosing.</string>
-    <string name="common_press_power_to_turn_on_avr">Resiverni yoqish uchun Fire TV masofadan boshqarish pultida «Quvvat» ni bosing.</string>
-    <string name="common_press_power_to_turn_on_soundbar">Soundbarni yoqish uchun Fire TV masofadan boshqarish pultida «Quvvat» ni bosing.</string>
+    <string name="common_press_power_to_turn_on_avr">Resiverni yoqish uchun Fire TV masofadan boshqarish pultida  ni bosing.</string>
+    <string name="common_press_power_to_turn_on_soundbar">Soundbarni yoqish uchun Fire TV masofadan boshqarish pultida  ni bosing.</string>
     <string name="common_press_rwd_button_to_skip_this_step">Bu bosqichni o‘tkazib yuborish uchun «Orqaga o‘tkazish» ni bosing.</string>
     <string name="common_press_rwd_to_skip_this_step">Bu bosqichni o‘tkazib yuborish uchun «Orqaga o‘tkazish» ni bosing.</string>
     <string name="common_previously_selected_param">%1$s - avval tanlangan</string>
@@ -860,11 +656,11 @@ Yopiq shkafda AV-resiver, kabel pristavkasi yoki sun’iy yo‘ldosh resiveri ka
 • Uskuna yopiq shkafda bo‘lsa, paketdagi IR-uzaytirgich kabelidan foydalaning. Buni qanday qilishni bilish uchun  tugmasini bosing."</string>
     <string name="g8_3_description_graspa">"• Fire TV Blaster va boshqarilayotgan uskuna o‘rtasida to‘siq yo‘qligiga ishonch hosil qiling.
 • Uskuna yopiq shkafda bo‘lsa, Fire TV Blaster ham shkafda bo‘lishi kerak yoki IR-uzaytirgich kabelidan foydalaning. Buni qanday qilishni bilish uchun  tugmasini bosing.
-• Boshqaruvchi qurilma sifatida Fire TV Blaster ishlatilmoqda. Buni o‘zgartirish uchun  tugmasini bosing"</string>
+• Boshqaruvchi qurilma sifatida Fire TV Blaster ishlatilmoqda. Buni o‘zgartirish uchun  tugmasini bosing"</string>
     <string name="g8_3_description_graspa_available">"• Fire TV yaxshi ko‘rinishiga va uskuna orqasida yoki yopiq shkafda emasligiga ishonch hosil qiling.
 • Fire TV’ni televizor va dinamiklardan 30–60 sm masofada, logotipi sizga qarab joylashtiring.
 • Uskuna yopiq shkafda bo‘lsa, paketdagi IR-uzaytirgich kabelidan foydalaning. Buni qanday qilishni bilish uchun  tugmasini bosing.
-• Boshqaruvchi qurilma sifatida Fire TV ishlatilmoqda. Buni o‘zgartirish uchun  tugmasini bosing"</string>
+• Boshqaruvchi qurilma sifatida Fire TV ishlatilmoqda. Buni o‘zgartirish uchun  tugmasini bosing"</string>
     <string name="g8_3_title">Davom ettirishdan oldin Fire TV Cube to‘g‘ri joyda ekanligiga ishonch hosil qiling:</string>
     <string name="g8_3_title_graspa">Davom ettirishdan oldin Fire TV Blaster to‘g‘ri joyda ekanligiga ishonch hosil qiling:</string>
     <string name="g8_4_subtitle">Agar bu bosqichlarni o‘tkazib yuborsangiz, Fire TV’ga ulangan uskunani boshqara olmaymiz.</string>
@@ -907,7 +703,7 @@ Kengaytirilgan sozlamaga o‘tish uchun  tugmasini bosing."</string>
     <string name="i1_10_no_input_selected_desc">Sozlashni davom ettirish uchun kirishni tanlashingiz kerak.</string>
     <string name="i1_10_no_input_selected_title">Davom ettirib bo‘lmaydi</string>
     <string name="i1_11_set_up">Sozlash:</string>
-    <string name="i1_11_subtitle">Bu bosqichni o‘tkazib yuborish uchun  tugmasini bosing</string>
+    <string name="i1_11_subtitle">Bu bosqichni o‘tkazib yuborish uchun  tugmasini bosing</string>
     <string name="i1_11_title">Qaysi %1$s dan foydalanmoqchisiz?</string>
     <string name="i1_13_title">Endi %1$s deb aytishingiz mumkin. Fire TV Cube’ga qaytish uchun shunchaki %2$s deb ayting.</string>
     <string name="i1_5_message_one">Endi Alexa’dan %1$s amallaringizni, shu jumladan televizorni yoqishni bitta ibora bilan boshqarishni so‘rashingiz mumkin.</string>
@@ -921,7 +717,7 @@ Kengaytirilgan sozlamaga o‘tish uchun  tugmasini bosing."</string>
 davom ettirish uchun  tugmasini bosing."</string>
     <string name="i5b_2_input_changed">Kirish o‘zgarishi aniqlandi</string>
     <string name="i5b_2_title">"Agar bu ekranni ko‘rayotgan bo‘lsangiz,
-davom ettirish uchun  tugmasini bosing."</string>
+davom ettirish uchun  tugmasini bosing."</string>
     <string name="ie1_1_title">%1$s ga o‘tib bo‘lmadi. %1$s televizordagi %2$s ga ulanganligini tekshiring.</string>
     <string name="ie1_2_device_input_param">• %1$s: %2$s</string>
     <string name="ie1_2_title">%1$s ga o‘tib bo‘lmadi. Iltimos, %1$s qaysi kirishlardan foydalanishini tekshiring.</string>
@@ -1100,7 +896,7 @@ Televizordagi keyingi kirishga o‘tish uchun %1$s deb aytishingiz mumkin."</str
     <string name="input_shortcut_avr_inputs">Resiver kirishi</string>
     <string name="input_shortcut_change_inputs">Kirishni o‘zgartirish</string>
     <string name="input_shortcut_device_function">%2$s bilan foydalanadigan %1$s kirishini tanlang.</string>
-    <string name="input_shortcut_device_function_skip">Agar %1$s qurilmasida kirishlarni o‘zgartirmasangiz,  tugmasini bosing</string>
+    <string name="input_shortcut_device_function_skip">Agar %1$s qurilmasida kirishlarni o‘zgartirmasangiz,  tugmasini bosing</string>
     <string name="input_shortcut_device_function_skip_voice_view">Agar %1$s qurilmangizda kirishlarni o‘zgartirmasangiz, oldinga o‘tkazish tugmasini bosing.</string>
     <string name="input_shortcut_device_location">Qurilma joylashuvi</string>
     <string name="input_shortcut_device_type">Qurilma turi</string>
@@ -1108,7 +904,7 @@ Televizordagi keyingi kirishga o‘tish uchun %1$s deb aytishingiz mumkin."</str
     <string name="input_shortcut_edit">Bu yorliqni tahrirlash</string>
     <string name="input_shortcut_edit_voice_view">Bu yorliqni tahrirlash uchun tanlash tugmasini bosing.</string>
     <string name="input_shortcut_fix_now">Hozir tuzatish</string>
-    <string name="input_shortcut_input_selection_skip">Agar %1$s qurilmasida kirishlarni o‘zgartirmasangiz –  tugmasini bosing</string>
+    <string name="input_shortcut_input_selection_skip">Agar %1$s qurilmasida kirishlarni o‘zgartirmasangiz –  tugmasini bosing</string>
     <string name="input_shortcut_item_description">"Fire TV va Alexa o‘tishi uchun bu qurilmani sozlang.
     
 Sozlagach,  ni bosib turing va %1$s deb ayting
@@ -1263,9 +1059,9 @@ So‘nggi yangilanish:
     <string name="ir_profile">IR-profil</string>
     <string name="ir_profile_description">%1$s ga tayinlangan IR-profilni o‘zgartiring yoki yangilanishlar mavjudligini tekshiring.</string>
     <string name="ir_profile_title">IR-profil</string>
-    <string name="ir_repeating_signals_accessibility_ff">Bir marta takrorlash uchun: «Oldinga o‘tkazish» ni, uchta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing.</string>
+    <string name="ir_repeating_signals_accessibility_ff">Bir marta takrorlash uchun: «Fast Forward» ni, uchta kichik tugmadan iborat pastki qatordagi o‘ng tugmani bosing.</string>
     <string name="ir_repeating_signals_accessibility_play_pause">Uch marta takrorlash uchun: «Play Pause» ni, uchta kichik tugmadan iborat pastki qatordagi o‘rta tugmani bosing.</string>
-    <string name="ir_repeating_signals_accessibility_rwd">Ikki marta takrorlash uchun: «Orqaga o‘tkazish» ni, uchta kichik tugmadan iborat pastki qatordagi chap tugmani bosing.</string>
+    <string name="ir_repeating_signals_accessibility_rwd">Ikki marta takrorlash uchun: «Rewind» ni, uchta kichik tugmadan iborat pastki qatordagi chap tugmani bosing.</string>
     <string name="ir_repeating_signals_description">Bir xil IR-signal %1$s ga necha marta yuborilishini sozlang.</string>
     <string name="ir_repeating_signals_description_avr">Bir xil IR-signal resiveringizga necha marta yuborilishini sozlang.</string>
     <string name="ir_repeating_signals_description_soundbar">Bir xil IR-signal soundbarga necha marta yuborilishini sozlang.</string>
@@ -1316,8 +1112,8 @@ So‘nggi yangilanish:
     <string name="l1_9_title">Soundbar yoki resiverdan foydalanasizmi?</string>
     <string name="l2_12_title">Keyingi bosqichda musiqa ijro etamiz. Ovoz yetarli ekanligiga ishonch hosil qiling, so‘ng davom eting.</string>
     <string name="l2_14_title">Fire TV pultini televizorga qaratib, ovozni oshirish va pasaytirish tugmalarini almashtirib bosing.</string>
-    <string name="l2_14_title_rew_ffwd">Ovozni pasaytirish va oshirish uchun  va  tugmalarini bosing.</string>
-    <string name="l2_14_title_rew_ffwd_confirmation">Ovozni pasaytirish va oshirish uchun  va  tugmalarini bosing. Musiqa ovozi o‘zgardimi va ovoz kerakli audio qurilmadan chiqdimi?</string>
+    <string name="l2_14_title_rew_ffwd">Ovozni pasaytirish va oshirish uchun  va  tugmalarini bosing.</string>
+    <string name="l2_14_title_rew_ffwd_confirmation">Ovozni pasaytirish va oshirish uchun  va  tugmalarini bosing. Musiqa ovozi o‘zgardimi va ovoz kerakli audio qurilmadan chiqdimi?</string>
     <string name="l2_14_title_with_buttons">Fire TV pultini televizorga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing. Musiqa ovozi o‘zgardimi va ovoz kerakli audio qurilmadan chiqdimi?</string>
     <string name="l2_18_title">Yana bir bor urinib ko‘rish kerak. Fire TV pultini televizorga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing.</string>
     <string name="l2_18_title_with_buttons">Yana bir bor urinib ko‘rish kerak. Fire TV pultini televizorga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing. Musiqa ovozi o‘zgardimi va ovoz kerakli audio qurilmadan chiqdimi?</string>
@@ -1338,22 +1134,22 @@ So‘nggi yangilanish:
     <string name="l2_31_title">Fire TV pulti yangilandi. %1$s ni qayta sozlash kerak ko‘rinadi. Hozir bajaramizmi?</string>
     <string name="l2_5_title">%1$s televizori aniqlandi. To‘g‘rimi?</string>
     <string name="l2_6_title">Televizoringiz qaysi markada?</string>
-    <string name="l2_7_description">Chiqish uchun  ni, yoki kengaytirilgan sozlama uchun  ni bosing.</string>
+    <string name="l2_7_description">Chiqish uchun  ni, yoki kengaytirilgan sozlama uchun  ni bosing.</string>
     <string name="l2_7_description_ffwd">Chiqish uchun  ni, yoki kengaytirilgan sozlama uchun  ni bosing.</string>
     <string name="l2_7_title">"Televizorni o‘chirish uchun Fire TV pultida  ni bosing.
 10 soniya kuting va uni yoqish uchun  ni yana bosing."</string>
-    <string name="l2_7_title_ffwd">"Televizorni o‘chirish uchun Fire TV pultida  ni bosing.
-10 soniya kuting va uni yoqish uchun  ni yana bosing."</string>
+    <string name="l2_7_title_ffwd">"Televizorni o‘chirish uchun Fire TV pultida  ni bosing.
+10 soniya kuting va uni yoqish uchun  ni yana bosing."</string>
     <string name="l2_7_title_retry">"Televizorni o‘chirish uchun Fire TV pultida  ni bosing.
 10 soniya kuting va uni yoqish uchun  ni yana bosing.
 (%1$d/%2$d urinish)"</string>
-    <string name="l2_7_title_retry_ffwd">"Televizorni o‘chirish uchun Fire TV pultida  ni bosing.
-10 soniya kuting va uni yoqish uchun  ni yana bosing.
+    <string name="l2_7_title_retry_ffwd">"Televizorni o‘chirish uchun Fire TV pultida  ni bosing.
+10 soniya kuting va uni yoqish uchun  ni yana bosing.
 (%1$d/%2$d urinish)"</string>
     <string name="l2_9_description">Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring.  ni bosganda Fire TV pultini televizorga qaratib turing.</string>
     <string name="l2_9_description_graspa">Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Fire TV Blaster va televizor o‘rtasida to‘g‘ridan-to‘g‘ri ko‘rinish borligiga ishonch hosil qiling.</string>
     <string name="l2_9_title"> ni bosganingizda televizor o‘chib, keyin yana yondimi?</string>
-    <string name="l2_9_title_ffwd"> ni bosganingizda televizor o‘chib, keyin yana yondimi?</string>
+    <string name="l2_9_title_ffwd"> ni bosganingizda televizor o‘chib, keyin yana yondimi?</string>
     <string name="l3_12_title_avr">Keyingi bosqichda musiqa yangraydi. Resiverda ovoz oshirilganligiga ishonch hosil qiling va davom eting.</string>
     <string name="l3_12_title_soundbar">Keyingi bosqichda musiqa yangraydi. Soundbarda ovoz oshirilganligiga ishonch hosil qiling va davom eting.</string>
     <string name="l3_14_title_avr">Fire TV pultini resiverga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing.</string>
@@ -1361,8 +1157,8 @@ So‘nggi yangilanish:
     <string name="l3_14_title_did_they_work_soundbar">Fire TV pultini soundbarga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing. Musiqa ovozi o‘zgardimi va ovoz kerakli audio qurilmadan chiqdimi?</string>
     <string name="l3_14_title_graspa">Ovozni oshirish va pasaytirish tugmalarini bosing.</string>
     <string name="l3_14_title_graspa_confirmation">Ovozni oshirish va pasaytirish tugmalarini bosing. Musiqa ovozi o‘zgardimi va ovoz kerakli audio qurilmadan chiqdimi?</string>
-    <string name="l3_14_title_rew_ffwd">Ovozni pasaytirish va oshirish uchun  va  tugmalarini bosing.</string>
-    <string name="l3_14_title_rew_ffwd_confirmation">Ovozni pasaytirish va oshirish uchun  va  tugmalarini bosing. Musiqa ovozi o‘zgardimi va ovoz kerakli audio qurilmadan chiqdimi?</string>
+    <string name="l3_14_title_rew_ffwd">Ovozni pasaytirish va oshirish uchun  va  tugmalarini bosing.</string>
+    <string name="l3_14_title_rew_ffwd_confirmation">Ovozni pasaytirish va oshirish uchun  va  tugmalarini bosing. Musiqa ovozi o‘zgardimi va ovoz kerakli audio qurilmadan chiqdimi?</string>
     <string name="l3_14_title_soundbar">Fire TV pultini soundbarga qaratib, ovozni oshirish va pasaytirish tugmalarini bosing</string>
     <string name="l3_17_title_avr">Resiverni o‘chirish uchun Fire TV pultida  ni bosing.</string>
     <string name="l3_17_title_retry_avr">"Resiver yoqilganligiga ishonch hosil qiling va uni o‘chirish uchun Fire TV pultida  ni bosing.
@@ -1395,36 +1191,36 @@ So‘nggi yangilanish:
 To‘g‘rimi?"</string>
     <string name="l3_5_title_soundbar">"%1$s soundbari aniqlandi.
 To‘g‘rimi?"</string>
-    <string name="l3_7_description">Chiqish uchun  ni, yoki kengaytirilgan sozlama uchun  ni bosing.</string>
+    <string name="l3_7_description">Chiqish uchun  ni, yoki kengaytirilgan sozlama uchun  ni bosing.</string>
     <string name="l3_7_description_retry_ffwd">Chiqish uchun  ni bosing.</string>
     <string name="l3_7_title_avr">"Resiverni o‘chirish uchun Fire TV pultida  ni bosing.
 10 soniya kuting va uni yoqish uchun  ni yana bosing."</string>
-    <string name="l3_7_title_avr_ffwd">"Resiverni o‘chirish uchun Fire TV pultida  ni bosing.
-10 soniya kuting va uni yoqish uchun  ni yana bosing."</string>
+    <string name="l3_7_title_avr_ffwd">"Resiverni o‘chirish uchun Fire TV pultida  ni bosing.
+10 soniya kuting va uni yoqish uchun  ni yana bosing."</string>
     <string name="l3_7_title_retry_avr">"Resiverni o‘chirish uchun Fire TV pultida  ni bosing.
 10 soniya kuting va uni yoqish uchun  ni yana bosing.
 (%1$d/%2$d urinish)"</string>
-    <string name="l3_7_title_retry_avr_ffwd">"Resiverni o‘chirish uchun Fire TV pultida  ni bosing.
-10 soniya kuting va uni yoqish uchun  ni yana bosing.
+    <string name="l3_7_title_retry_avr_ffwd">"Resiverni o‘chirish uchun Fire TV pultida  ni bosing.
+10 soniya kuting va uni yoqish uchun  ni yana bosing.
 %1$d/%2$d urinish."</string>
     <string name="l3_7_title_retry_soundbar">"Soundbarni o‘chirish uchun Fire TV pultida  ni bosing.
 10 soniya kuting va uni yoqish uchun  ni yana bosing.
 (%1$d/%2$d urinish)"</string>
-    <string name="l3_7_title_retry_soundbar_ffwd">"Soundbarni o‘chirish uchun Fire TV pultida  ni bosing.
-10 soniya kuting va uni yoqish uchun  ni yana bosing.
+    <string name="l3_7_title_retry_soundbar_ffwd">"Soundbarni o‘chirish uchun Fire TV pultida  ni bosing.
+10 soniya kuting va uni yoqish uchun  ni yana bosing.
 %1$d/%2$d urinish."</string>
     <string name="l3_7_title_soundbar">"Soundbarni o‘chirish uchun Fire TV pultida  ni bosing.
 10 soniya kuting va uni yoqish uchun  ni yana bosing."</string>
-    <string name="l3_7_title_soundbar_ffwd">"Soundbarni o‘chirish uchun Fire TV pultida  ni bosing.
-10 soniya kuting va uni yoqish uchun  ni yana bosing."</string>
+    <string name="l3_7_title_soundbar_ffwd">"Soundbarni o‘chirish uchun Fire TV pultida  ni bosing.
+10 soniya kuting va uni yoqish uchun  ni yana bosing."</string>
     <string name="l3_9_description_avr_graspa">Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Fire TV Blaster va resiver o‘rtasida to‘g‘ridan-to‘g‘ri ko‘rinish borligiga ishonch hosil qiling.</string>
     <string name="l3_9_description_avr_ir">Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring.  ni bosganda %1$s ni resiverga qaratib turing.</string>
     <string name="l3_9_description_soundbar_graspa">Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring. Fire TV Blaster va soundbar o‘rtasida to‘g‘ridan-to‘g‘ri ko‘rinish borligiga ishonch hosil qiling.</string>
     <string name="l3_9_description_soundbar_ir">Ishonchingiz komil bo‘lmasa, qayta urinib ko‘ring.  ni bosganda %1$s ni soundbarga qaratib turing.</string>
     <string name="l3_9_title_avr"> ni bosganingizda resiver o‘chib, keyin yana yondimi?</string>
-    <string name="l3_9_title_avr_ffwd"> ni bosganingizda resiver o‘chib, keyin yana yondimi?</string>
+    <string name="l3_9_title_avr_ffwd"> ni bosganingizda resiver o‘chib, keyin yana yondimi?</string>
     <string name="l3_9_title_soundbar"> ni bosganingizda soundbar o‘chib, keyin yana yondimi?</string>
-    <string name="l3_9_title_soundbar_ffwd"> ni bosganingizda soundbar o‘chib, keyin yana yondimi?</string>
+    <string name="l3_9_title_soundbar_ffwd"> ni bosganingizda soundbar o‘chib, keyin yana yondimi?</string>
     <string name="l4_11_title">%1$s ga o‘tib bo‘ldimi?</string>
     <string name="l4_13_description_avr">Noto‘g‘ri resiver kirishi tanlangan ko‘rinadi. Qayta urinib ko‘ring.</string>
     <string name="l4_13_description_soundbar">Noto‘g‘ri soundbar kirishi tanlangan ko‘rinadi. Qayta urinib ko‘ring.</string>
@@ -1435,9 +1231,9 @@ To‘g‘rimi?"</string>
     <string name="l4_16_title">Fire TV ulangan televizor kirishini tanlang.</string>
     <string name="l4_18_title_avr">Fire TV ulangan resiver kirishini tanlang.</string>
     <string name="l4_18_title_soundbar">Fire TV ulangan soundbar kirishini tanlang.</string>
-    <string name="l4_19_title">Yana bir bor urinib ko‘ramiz. Kirishni almashtirgach, qaytish uchun Fire TV pultida  ni bosing.</string>
+    <string name="l4_19_title">Yana bir bor urinib ko‘ramiz. Kirishni almashtirgach, qaytish uchun Fire TV pultida  ni bosing.</string>
     <string name="l4_20_title">Kirishlar almashtirilmoqda…</string>
-    <string name="l4_21_title"> tugmasini bosish sizni Fire TV’ga qaytardimi?</string>
+    <string name="l4_21_title"> tugmasini bosish sizni Fire TV’ga qaytardimi?</string>
     <string name="l4_22_title">"Boshlashdan oldin %1$s yoqilganligiga ishonch hosil qiling.
 Sozlash vaqtida Fire TV pulti televizorga qaratilgan bo‘lishi kerak."</string>
     <string name="l4_22_title_graspa">"Boshlashdan oldin %1$s yoqilganligiga ishonch hosil qiling.
@@ -1455,13 +1251,13 @@ Sozlash vaqtida Fire TV Blaster va televizor o‘rtasida to‘g‘ridan-to‘g�
     <string name="l4_26_title_success_graspa">%1$s qurilmasini Alexa orqali boshqarish uchun  ni bosib turing va %2$s yoki %3$s deb ayting. Agar televizor, soundbar yoki resiver sozlangan bo‘lsa, Fire TV Blaster’dan ham foydalanish kerak. Buni keyingi bosqichda o‘zgartirish mumkin.</string>
     <string name="l4_28_subtitle">Sozlashni davom ettirish uchun kirishni tanlash kerak.</string>
     <string name="l4_28_title">Davom ettirib bo‘lmaydi</string>
-    <string name="l4_2_subtitle">Televizorda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
+    <string name="l4_2_subtitle">Televizorda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
     <string name="l4_2_title">%1$s uchun televizor kirishini tanlang</string>
-    <string name="l4_4_subtitle_avr">Resiverda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
-    <string name="l4_4_subtitle_soundbar">Soundbarda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
+    <string name="l4_4_subtitle_avr">Resiverda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
+    <string name="l4_4_subtitle_soundbar">Soundbarda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
     <string name="l4_4_title_avr">%1$s uchun resiver kirishini tanlang</string>
     <string name="l4_4_title_soundbar">%1$s uchun soundbar kirishini tanlang</string>
-    <string name="l4_5_title">%1$s ni qo‘shish uchun avval unga o‘tish kerak. Kirishni almashtirgach, qaytish uchun Fire TV pultida  ni bosing.</string>
+    <string name="l4_5_title">%1$s ni qo‘shish uchun avval unga o‘tish kerak. Kirishni almashtirgach, qaytish uchun Fire TV pultida  ni bosing.</string>
     <string name="l4_7_title">%1$s ga o‘tib bo‘lmaganga o‘xshaydi. Davom ettirish uchun  ni bosing.</string>
     <string name="l4_8_description_avr">"• Fire TV pultini to‘g‘ridan-to‘g‘ri resiverga qaratib, qayta urinib ko‘ring.
 • Boshqa kirishni tanlashga harakat qiling.
@@ -1504,15 +1300,15 @@ Kirishlar orasida baribir %2$s iborasi bilan almashishingiz mumkin."</string>
 • Agar bu ekranga qayta-qayta tushsangiz, %1$s bu funksiyani qo‘llab-quvvatlamasligi mumkin.
 Kirishlar orasida baribir %2$s iborasi bilan almashishingiz mumkin."</string>
     <string name="l4_8_title">Mana nimalarni sinab ko‘rish mumkin:</string>
-    <string name="l5_10_description_avr">Resiverda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
-    <string name="l5_10_description_soundbar">Soundbarda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
+    <string name="l5_10_description_avr">Resiverda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
+    <string name="l5_10_description_soundbar">Soundbarda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
     <string name="l5_10_title_avr">Resiverda hozir qaysi kirish tanlangan?</string>
     <string name="l5_10_title_soundbar">Soundbarda hozir qaysi kirish tanlangan?</string>
     <string name="l5_12_description">Agar biror narsa noto‘g‘ri ketsa, asl pultlar bilan orqaga qayting.</string>
-    <string name="l5_12_title_receiver">Resiver pulti bilan boshqa kirishga o‘ting. So‘ng Fire TV pultini resiverga qaratib,  ni bosing.</string>
-    <string name="l5_12_title_soundbar">Soundbar pulti bilan boshqa kirishga o‘ting. So‘ng Fire TV pultini soundbarga qaratib,  ni bosing.</string>
+    <string name="l5_12_title_receiver">Resiver pulti bilan boshqa kirishga o‘ting. So‘ng Fire TV pultini resiverga qaratib,  ni bosing.</string>
+    <string name="l5_12_title_soundbar">Soundbar pulti bilan boshqa kirishga o‘ting. So‘ng Fire TV pultini soundbarga qaratib,  ni bosing.</string>
     <string name="l5_13_title">Kirishni almashtirish</string>
-    <string name="l5_15_title"> tugmasi sizni Fire TV’ga qaytardimi?</string>
+    <string name="l5_15_title"> tugmasi sizni Fire TV’ga qaytardimi?</string>
     <string name="l5_16_description_avr">"• Fire TV pultini to‘g‘ridan-to‘g‘ri resiverga qaratib, qayta urinib ko‘ring.
 • Boshqa kirishni tanlashga harakat qiling.
 • Agar bu ekranga qayta-qayta tushsangiz, resiver bu funksiyani qo‘llab-quvvatlamasligi mumkin.
@@ -1547,9 +1343,9 @@ Menyu > Settings ga o‘ting va nomni o‘zgartirish uchun bu TV ni tanlang."</s
     <string name="l5_21_title">Kichik eslatma…</string>
     <string name="l5_2_title">Televizorda hozir qaysi kirish tanlangan?</string>
     <string name="l5_4_description">Agar biror narsa noto‘g‘ri ketsa, asl pultlar bilan orqaga qayting.</string>
-    <string name="l5_4_title">Televizor pulti bilan boshqa kirishga o‘ting. So‘ng Fire TV pultini televizorga qaratib,  ni bosing.</string>
+    <string name="l5_4_title">Televizor pulti bilan boshqa kirishga o‘ting. So‘ng Fire TV pultini televizorga qaratib,  ni bosing.</string>
     <string name="l5_5_title">Kirishni almashtirish</string>
-    <string name="l5_7_title"> tugmasi sizni Fire TV’ga qaytardimi?</string>
+    <string name="l5_7_title"> tugmasi sizni Fire TV’ga qaytardimi?</string>
     <string name="l5_8_description">"• Fire TV pultini to‘g‘ridan-to‘g‘ri televizorga qaratib, qayta urinib ko‘ring.
 • Boshqa kirishni tanlashga harakat qiling.
 • Agar bu ekranga qayta-qayta tushsangiz, televizor bu funksiyani qo‘llab-quvvatlamasligi mumkin.
@@ -1667,8 +1463,8 @@ variantlari"</string>
     <string name="ota2_10_title">"%1$s ga o‘tib bo‘lmaganga o‘xshaydi.
 Davom ettirish uchun  ni bosing."</string>
     <string name="ota2_11_title">Xush kelibsiz. Davom ettirish uchun «Keyingi» ni bosing.</string>
-    <string name="ota2_4_subtitle_avr">Resiverda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
-    <string name="ota2_4_subtitle_soundbar">Soundbarda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
+    <string name="ota2_4_subtitle_avr">Resiverda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
+    <string name="ota2_4_subtitle_soundbar">Soundbarda kirishlarni o‘zgartirmasangiz,  ni bosing</string>
     <string name="ota2_4_title_avr_antenna">Antenna bilan foydalanadigan resiver kirishini tanlang.</string>
     <string name="ota2_4_title_avr_cable">Kabel TV bilan foydalanadigan resiver kirishini tanlang.</string>
     <string name="ota2_4_title_avr_satellite">Sun’iy yo‘ldosh TV bilan foydalanadigan resiver kirishini tanlang.</string>
@@ -1817,10 +1613,10 @@ Sozlash 5–10 daqiqa davom etadi"</string>
     <string name="s1_10_title">Fire TV kirishlarni boshqara olmaydi. Buni qo‘shimcha ravishda Sozlamalar > Uskunalarni boshqarish > Qurilmalarni boshqarish > TV > Kirishni almashtirish bo‘limida sozlash mumkin.</string>
     <string name="s1_1_title">Televizor pulti bilan kirishlarni qanday almashtirasiz?</string>
     <string name="s1_2_title">Kerakli kirishga o‘tgach, televizor pultida «OK» tugmasini bosish kerakmi?</string>
-    <string name="s1_4_title_cycle_through_after_current_input">Televizor pultida kirishlar tugmasini bosing va joriy kirishdan keyingi kirishga o‘ting. Almashtirgach,  ni bosing.</string>
-    <string name="s1_4_title_cycle_through_before_current_input">Televizor pultida kirishlar tugmasini bosing va joriy kirishdan oldingi kirishga o‘ting. Almashtirgach,  ni bosing.</string>
-    <string name="s1_4_title_horizontal">Televizor pultida kirishlar tugmasini bosing va joriy kirishning chap tomonidagi kirishga o‘ting. Almashtirgach,  ni bosing.</string>
-    <string name="s1_4_title_vertical">Televizor pultida kirishlar tugmasini bosing va joriy kirish ostidagi kirishga o‘ting. Almashtirgach,  ni bosing.</string>
+    <string name="s1_4_title_cycle_through_after_current_input">Televizor pultida kirishlar tugmasini bosing va joriy kirishdan keyingi kirishga o‘ting. Almashtirgach,  ni bosing.</string>
+    <string name="s1_4_title_cycle_through_before_current_input">Televizor pultida kirishlar tugmasini bosing va joriy kirishdan oldingi kirishga o‘ting. Almashtirgach,  ni bosing.</string>
+    <string name="s1_4_title_horizontal">Televizor pultida kirishlar tugmasini bosing va joriy kirishning chap tomonidagi kirishga o‘ting. Almashtirgach,  ni bosing.</string>
+    <string name="s1_4_title_vertical">Televizor pultida kirishlar tugmasini bosing va joriy kirish ostidagi kirishga o‘ting. Almashtirgach,  ni bosing.</string>
     <string name="s1_5_title">Xush kelibsiz! Biz sizni avtomatik qaytardikmi?</string>
     <string name="s1_7_bottom">Pastga o‘tish</string>
     <string name="s1_7_left">Chapga o‘tish</string>
@@ -1967,7 +1763,7 @@ Davom ettirish uchun  ni bosing"</string>
     <string name="sd4_5_description">Afsuski, %1$s qo‘llab-quvvatlanmaydi. %1$s ning uskunaga ulanishini qayta sozlaymizmi?</string>
     <string name="sd4_6_description">Afsuski, ulanishda muammo yuz berdi. Qayta urinib ko‘ring.</string>
     <string name="sd4_6_title">Ulanib bo‘lmadi</string>
-    <string name="sd5_1_title">Asl pultlaringiz bilan %1$s ga o‘ting. Kanal paydo bo‘lgach, Fire TV pultida  ni bosing.</string>
+    <string name="sd5_1_title">Asl pultlaringiz bilan %1$s ga o‘ting. Kanal paydo bo‘lgach, Fire TV pultida  ni bosing.</string>
     <string name="sd6_1_restart_test">Tekshiruvni qayta boshlash</string>
     <string name="sd6_1_title">Agar bu ekranni ko‘rayotgan bo‘lsangiz, tekshiruvni qayta boshlash kerak.</string>
     <string name="sde1_0_title_param">Kuting, ma’lumotlar yuklanmoqda: %1$s.</string>
@@ -1981,10 +1777,10 @@ Davom ettirish uchun  ni bosing"</string>
     <string name="sdl13_1_title">Endi Fire TV pulti %1$s qurilmasini boshqara oladi</string>
     <string name="sdl14_2_title">%1$s uchun kirishlarni qayta sozlaymizmi?</string>
     <string name="sdl5_1_bottom_text">Maslahat: keyinroq qaytish uchun bu ekranni suratga oling.</string>
-    <string name="sdl5_1_description_channel_changes">2. So‘ng Fire TV pultida  ni bosing va kanal almashganini tekshiring.</string>
-    <string name="sdl5_1_description_guide">2. So‘ng Fire TV pultida  ni bosing va teleprogramma paydo bo‘lganini tekshiring.</string>
-    <string name="sdl5_1_description_power_off">2. So‘ng Fire TV pultida  ni bosing va %1$s o‘chganini tekshiring.</string>
-    <string name="sdl5_1_description_power_on">2. So‘ng Fire TV pultida  ni bosing va %1$s yonganini tekshiring. Yoqilish bir necha soniya davom etishi mumkin.</string>
+    <string name="sdl5_1_description_channel_changes">2. So‘ng Fire TV pultida  ni bosing va kanal almashganini tekshiring.</string>
+    <string name="sdl5_1_description_guide">2. So‘ng Fire TV pultida  ni bosing va teleprogramma paydo bo‘lganini tekshiring.</string>
+    <string name="sdl5_1_description_power_off">2. So‘ng Fire TV pultida  ni bosing va %1$s o‘chganini tekshiring.</string>
+    <string name="sdl5_1_description_power_on">2. So‘ng Fire TV pultida  ni bosing va %1$s yonganini tekshiring. Yoqilish bir necha soniya davom etishi mumkin.</string>
     <string name="sdl5_1_description_step_one_tv_remote">1. Televizor pulti bilan %1$s ga o‘ting.</string>
     <string name="sdl5_1_description_step_one_tv_remote_receiver">1. Asl pultlar (masalan, televizor va/yoki resiver) bilan %1$s ga o‘ting.</string>
     <string name="sdl5_1_description_step_one_tv_remote_soundbar">1. Asl pultlar (masalan, televizor va/yoki soundbar) bilan %1$s ga o‘ting.</string>
@@ -1994,10 +1790,10 @@ Davom ettirish uchun  ni bosing"</string>
     <string name="sdl5_1_title">Endi %1$s ga o‘tish kerak. Quyidagilarni bajaring:</string>
     <string name="sdl5_3_description">Afsuski, Fire TV pultni sozlashni yakunlay olmayapti. Hozir qayta urinib ko‘ring yoki o‘tkazib yuborib, keyinroq sozlamalardagi «Uskunalarni boshqarish» bo‘limiga qayting.</string>
     <string name="sdl5_3_title">Pult xatosi</string>
-    <string name="sdl7_1_power_off"> ni bosish %1$s ni o‘chirdimi?</string>
-    <string name="sdl7_1_power_on"> ni bosish %1$s ni yoqdimi?</string>
-    <string name="sdl7_1_title_channel_change"> ni bosish %1$s da kanalni almashtirdimi?</string>
-    <string name="sdl7_1_title_guide"> ni bosish ekranda teleprogrammani ko‘rsatdimi?</string>
+    <string name="sdl7_1_power_off"> ni bosish %1$s ni o‘chirdimi?</string>
+    <string name="sdl7_1_power_on"> ni bosish %1$s ni yoqdimi?</string>
+    <string name="sdl7_1_title_channel_change"> ni bosish %1$s da kanalni almashtirdimi?</string>
+    <string name="sdl7_1_title_guide"> ni bosish ekranda teleprogrammani ko‘rsatdimi?</string>
     <string name="sdl9_2_title">Yana bir bor urinib ko‘ramiz. Tayyor bo‘lgach, «Keyingi» ni bosing.</string>
     <string name="search_menu_title">Qidirish</string>
     <string name="second">" son"</string>
@@ -2044,9 +1840,9 @@ Davom ettirish uchun  ni bosing"</string>
     <string name="sic13_1_title_alexa_skill">Ko‘rinishidan, Alexa %1$s ga kirishni almashtira olmaydi. Kirishlarni asl pult bilan almashtiring. Fire TV Cube’ni hozir sozlangan %1$s qurilmasiga bog‘lash uchun Alexa ilovasidagi ko‘nikma sozlamalaridan foydalaning.</string>
     <string name="sic13_1_title_failure">Afsuski, %1$s ni sozlab bo‘lmadi.</string>
     <string name="sic13_1_title_success">Endi %1$s qurilmasini Alexa orqali boshqarish mumkin. %2$s yoki %3$s deb ayting. E’tibor bering: %1$s kirishiga o‘tib bo‘lmaydi.</string>
-    <string name="sic2_1_subtitle">Televizorda kirishlarni o‘zgartirmasangiz,  ni bosing.</string>
+    <string name="sic2_1_subtitle">Televizorda kirishlarni o‘zgartirmasangiz,  ni bosing.</string>
     <string name="sic2_1_title">%1$s bilan foydalanadigan televizor kirishini tanlang</string>
-    <string name="sic2_2_subtitle">%1$s qurilmasida kirishlarni o‘zgartirmasangiz,  ni bosing.</string>
+    <string name="sic2_2_subtitle">%1$s qurilmasida kirishlarni o‘zgartirmasangiz,  ni bosing.</string>
     <string name="sic2_2_title">%2$s bilan foydalanadigan %1$s qurilmasi kirishini tanlang.</string>
     <string name="sic3_1_description_with_one_device">%2$s bilan foydalanadigan %1$s qurilmasi kirishini tanlamadingiz. Fire TV Cube avtomatik %2$s ga o‘tishi uchun kirishni tanlash kerak.</string>
     <string name="sic3_1_description_with_two_devices">%1$s bilan foydalanadigan birorta kirishni tanlamadingiz. Fire TV Cube avtomatik %1$s ga o‘tishi uchun kamida bitta kirishni tanlash kerak.</string>
@@ -2057,7 +1853,7 @@ Davom ettirish uchun  ni bosing"</string>
     <string name="sic5_1_title_single_input">Kirishni almashtirish</string>
     <string name="sic5_2_title">"%1$s ga o‘tib bo‘lmaganga o‘xshaydi.
 Davom ettirish uchun  ni bosing"</string>
-    <string name="sic6_2_title">Qaytdingiz — davom ettirish uchun  ni bosing</string>
+    <string name="sic6_2_title">Qaytdingiz — davom ettirish uchun  ni bosing</string>
     <string name="sic7_1_title_alexa_skill">Endi %1$s deb aytishingiz mumkin. Fire TV’ga qaytish uchun %2$s deb ayting. Fire TV Cube’ni hozir sozlangan %3$s qurilmasiga bog‘lash uchun Alexa ilovasidagi ko‘nikma sozlamalaridan foydalaning.</string>
     <string name="sic7_1_title_failure">Endi %1$s deb aytishingiz mumkin. Fire TV Cube’ga qaytish uchun %2$s deb ayting.</string>
     <string name="sic7_1_title_success">Endi %1$s deb aytishingiz mumkin. %2$s qurilmasini Alexa orqali boshqarish uchun %3$s yoki %4$s deb ayting. Fire TV Cube’ga qaytish uchun %5$s deb ayting.</string>
@@ -2067,8 +1863,8 @@ Davom ettirish uchun  ni bosing"</string>
     <string name="sic9_2_title">%1$s ga o‘tib bo‘lmadi. %1$s uchun aynan shu kirishlar ishlatilayotganini tekshiring?</string>
     <string name="sie1_0_error">Signal aniqlanmadi</string>
     <string name="sie1_0_input_list">Kirishlar ro‘yxati</string>
-    <string name="sie1_0_subtitle">%1$s kirishiga o‘tish va kanal almashtirishni tekshirish uchun  ni bosing</string>
-    <string name="sie1_0_subtitle_user_editing_inputs_from_settings">%1$s kirishini tasdiqlash uchun  ni bosing</string>
+    <string name="sie1_0_subtitle">%1$s kirishiga o‘tish va kanal almashtirishni tekshirish uchun  ni bosing</string>
+    <string name="sie1_0_subtitle_user_editing_inputs_from_settings">%1$s kirishini tasdiqlash uchun  ni bosing</string>
     <string name="sie1_0_title">%1$s uchun kirishni tanlang</string>
     <string name="sl_header_layout_icon_content_desc">Orqaga</string>
     <string name="sleep_timer_card">Uyqu taymeri</string>
