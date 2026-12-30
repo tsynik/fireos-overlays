@@ -81,7 +81,7 @@ Muammo davom etsa, Fire TV’ni qayta ishga tushirib ko‘ring."</string>
     <string name="error_child_profile_multi_button_message">"Bolalar profillari tugma yorliqlaridan foydalana olmaydi."</string>
     <string name="error_child_profile_single_button">"Bolalar profillari %1$s tugma yorlig‘idan foydalana olmaydi."</string>
     <string name="error_child_profile_title">Kattalar profiliga o‘ting</string>
-    <string name="error_deregistered_msg">Ro‘yxatdan o‘tgan foydalanuvchilar Alexa va 7000 dan ortiq kanal, ilova va o‘yinlardan foydalanishlari mumkin. Televizoringizni Amazon hisobingizga ulash uchun Sozlamalar > Hisob qaydnomasi bo'limiga o'ting.</string>
+    <string name="error_deregistered_msg">Ro‘yxatdan o‘tgan foydalanuvchilar Alexa va 7000 dan ortiq kanal, ilova va o‘yinlardan foydalanishlari mumkin. Televizoringizni Amazon hisobingizga ulash uchun Sozlamalar > Hisob qaydnomasi bo‘limiga o‘ting.</string>
     <string name="error_general_button">Qayta urinish</string>
     <string name="error_general_description">"Nimadir xato ketdi. Ushbu yorliqni qayta belgilab ko‘ring.
 
