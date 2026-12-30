@@ -136,7 +136,7 @@
     <string name="accessibility_card">Спеціальні можливості</string>
     <string name="accessibility_card_search_description">Налаштування субтитрів, VoiceView та інших спеціальних можливостей.</string>
     <string name="accessibility_remote_hint_for_horizontal_orientation">Для переходу між елементами використовуйте кнопки «Вліво» та «Вправо»</string>
-    <string name="account_and_profile_card_title">Обліковий запис і профіль</string>
+    <string name="account_and_profile_card_title">Обліковий запис</string>
     <string name="account_loading_text">Завантаження…</string>
     <string name="account_sync_details">Синхронізуйте придбаний вами контент Amazon</string>
     <string name="account_sync_text">Синхронізація…</string>

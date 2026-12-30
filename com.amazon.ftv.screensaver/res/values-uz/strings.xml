@@ -28,7 +28,7 @@
     <string name="abc_shareactionprovider_share_with_application">%s orqali ulashish</string>
     <string name="abc_toolbar_collapse_description">Yig‘ish</string>
     <string name="accessibility_card">Maxsus imkoniyatlar</string>
-    <string name="account_and_profile_card_title">Hisob va profil</string>
+    <string name="account_and_profile_card_title">Hisob</string>
     <string name="achievements_capital">YUTUQLAR</string>
     <string name="action_hint_text">Batafsil ma’lumot uchun %s tugmasini bosing</string>
     <string name="action_play_hint_text">Treylerni ko‘rish uchun %s tugmasini bosing</string>

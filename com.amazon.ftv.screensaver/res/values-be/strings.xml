@@ -28,7 +28,7 @@
     <string name="abc_shareactionprovider_share_with_application">Падзяліцца праз %s</string>
     <string name="abc_toolbar_collapse_description">Згарнуць</string>
     <string name="accessibility_card">Спецыяльныя магчымасці</string>
-    <string name="account_and_profile_card_title">Уліковы запіс і профіль</string>
+    <string name="account_and_profile_card_title">Уліковы запіс</string>
     <string name="achievements_capital">ДАСЯГНЕННІ</string>
     <string name="action_hint_text">Націсніце %s, каб даведацца больш</string>
     <string name="action_play_hint_text">Націсніце %s, каб паглядзець трэйлер</string>

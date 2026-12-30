@@ -31,7 +31,7 @@
     <string name="a6_8_switching_input_avr">Зміна входу на вашому AV-ресивері</string>
     <string name="a6_8_switching_input_soundbar">Зміна входу на звуковій панелі</string>
     <string name="a6_select_input">Виберіть вхід</string>
-    <string name="account_and_profile_card_title">Обліковий запис і профіль</string>
+    <string name="account_and_profile_card_title">Обліковий запис</string>
     <string name="add_equipment">Додати обладнання</string>
     <string name="add_equipment_description">Додайте додаткові пристрої, на які Fire TV і Alexa можуть перемикатися або керувати ними.</string>
     <string name="add_equipment_tv_description">"За допомогою пульта дистанційного керування Fire TV і Alexa ви можете вмикати і вимикати телевізор, змінювати гучність і перемикатися між входами.

@@ -136,7 +136,7 @@ Ilovalarni Sozlamalar > Ilovalar > Ilovalarni boshqarish bo‘limida o‘chirish
     <string name="accessibility_card">Maxsus imkoniyatlar</string>
     <string name="accessibility_card_search_description">Subtitrlar, VoiceView va boshqa maxsus imkoniyatlarni sozlash.</string>
     <string name="accessibility_remote_hint_for_horizontal_orientation">Elementlar orasida o‘tish uchun «Chapga» va «O‘ngga» tugmalaridan foydalaning</string>
-    <string name="account_and_profile_card_title">Hisob va profil</string>
+    <string name="account_and_profile_card_title">Hisob</string>
     <string name="account_loading_text">Yuklanmoqda…</string>
     <string name="account_sync_details">Sotib olgan Amazon kontentingizni sinxronlang</string>
     <string name="account_sync_text">Sinxronlanmoqda…</string>

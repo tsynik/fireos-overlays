@@ -136,7 +136,7 @@
     <string name="accessibility_card">Специальные возможности</string>
     <string name="accessibility_card_search_description">Настройка субтитров, VoiceView и других специальных возможностей.</string>
     <string name="accessibility_remote_hint_for_horizontal_orientation">Для перехода между элементами используйте кнопки «Влево» и «Вправо»</string>
-    <string name="account_and_profile_card_title">Учётная запись и профиль</string>
+    <string name="account_and_profile_card_title">Учётная запись</string>
     <string name="account_loading_text">Загрузка…</string>
     <string name="account_sync_details">Синхронизируйте приобретенный вами контент Amazon</string>
     <string name="account_sync_text">Синхронизация…</string>
@@ -683,7 +683,7 @@
     <string name="bueller_video_settings_title">Экран</string>
     <string name="bueller_wifi_wps_pbs_settings">Подключение WPS</string>
     <string name="bueller_wps_pbc_title">Подключение кнопкой WPS</string>
-    <string name="bueller_wps_pin_title">Подключение WPS (ПИН)</string>
+    <string name="bueller_wps_pin_title">Подключение WPS (PIN)</string>
     <string name="button_okay_text">ОК</string>
     <string name="buy_episode">"Купить серию %1$d
 %2$s %3$s"</string>
@@ -1411,7 +1411,7 @@
     <string name="keyboard_secret_pin_a11y_pwd_three">«Вниз» 3</string>
     <string name="keyboard_secret_pin_a11y_pwd_two">«Вправо» 2</string>
     <string name="keyboard_secret_pin_a11y_pwd_zero">«ОК» 0</string>
-    <string name="keyboard_secret_pin_a11y_zero_to_four">«ОК» — 0, «Вверх» — 1, «Вправо» — 2, «Вниз» — 3, «Влево» — 4. Для цифр от 5 до 9 дважды нажмите кнопку меню.</string>
+    <string name="keyboard_secret_pin_a11y_zero_to_four">«ОК» — 0, «Вверх» — 1, «Вправо» — 2, «Вниз» — 3, «Влево» — 4. Для цифр от 5 до 9 дважды нажмите кнопку «Меню».</string>
     <string name="keyboard_voice_input_default_hint">Нажмите и удерживайте  чтобы произносить слова и фразы</string>
     <string name="kids_card">Детские профили</string>
     <string name="kids_settings_detail">Управление настройками детских профилей: добавление контента, ограничения по времени и детский PIN.</string>
@@ -1655,7 +1655,7 @@ DNS 2:\u0009\u0009%5$s"</string>
     <string name="network_wifi_wps_failed_tkip">Настройка безопасности беспроводного роутера (TKIP) не поддерживается</string>
     <string name="network_wifi_wps_failed_wep">Настройка безопасности беспроводного роутера (WEP) не поддерживается</string>
     <string name="network_wifi_wps_onstart_pbc">Нажмите кнопку Wi-Fi Protected Setup на вашем маршрутизаторе. Она может называться «WPS» или содержать этот символ:</string>
-    <string name="network_wifi_wps_onstart_pin">Введите ПИН %1$s на вашем Wi-Fi роутере. Настройка может занять до двух минут.</string>
+    <string name="network_wifi_wps_onstart_pin">Введите PIN %1$s на вашем Wi-Fi роутере. Настройка может занять до двух минут.</string>
     <string name="network_wifi_wps_pin_dialog_text">Чтобы подключиться к Интернету с помощью PIN-кода WPS, введите следующий PIN-код на маршрутизаторе Wi-Fi. Эта настройка может занять до двух минут.</string>
     <string name="network_wifi_wps_pin_dialog_text_wpa3_supported">Чтобы подключиться к Интернету по PIN-коду WPS, введите этот PIN на Wi-Fi-роутере. Настройка может занять до двух минут. WPA3 в WPS не поддерживается.</string>
     <string name="network_wifi_wps_pin_dialog_title">Подключить Wi-Fi с помощью PIN-кода WPS</string>
@@ -1972,7 +1972,7 @@ DNS 2:\u0009\u0009%5$s"</string>
 заставкой"</string>
     <string name="set_default_browser_details">Нажмите «ОК» чтобы установить браузер по умолчанию</string>
     <string name="set_pin_dialog_desc">Для управления контентом для взрослых необходимо установить PIN-код Amazon Video для своей учетной записи. Перейдите на сайт www.amazon.co.jp/PIN, чтобы обновить или сбросить свой PIN-код.</string>
-    <string name="set_pin_dialog_title">Настрой свой ПИН-код</string>
+    <string name="set_pin_dialog_title">Настрой свой PIN-код</string>
     <string name="settings_search_default_results_hint_text">Рекомендуемые настройки</string>
     <string name="settings_search_keyboard_backspace_key_content_description">Backspace</string>
     <string name="settings_search_keyboard_clear_key_content_description">Очистить</string>
@@ -2496,9 +2496,12 @@ USB-устройство?"</string>
     <string name="wifi_remembered">Сохранена</string>
     <string name="wifi_security_none">Нет</string>
     <string name="wifi_security_notification_content">Выполняется проверка Wi-Fi</string>
-    <string name="wifi_security_notification_description">Это уведомление исчезнет после завершения синхронизации.</string>
+    <string name="wifi_security_notification_description">Это уведомление исчезнет после завершения синхронизации</string>
     <string name="wifi_setup_not_connected">Отключена</string>
-    <string name="wifi_toggle_detail">Включение и выключение Wi-Fi. Чтобы Alexa отвечала, Fire TV должен быть подключён к интернету по Wi-Fi или Ethernet. При выключенном Wi-Fi дублирование экрана недоступно.</string>
+    <string name="wifi_toggle_detail">"Физическое включение и выключение Wi-Fi. 
+
+Чтобы Alexa отвечала, Fire TV должен быть подключён к интернету по Wi-Fi или Ethernet. 
+При выключенном Wi-Fi дублирование экрана недоступно."</string>
     <string name="wifi_toggle_detail_ethernet_connected">Включение и выключение Wi-Fi. Чтобы Alexa отвечала, Fire TV должен быть подключён к интернету по Wi-Fi или Ethernet. При выключенном Wi-Fi дублирование экрана недоступно. Чтобы увидеть список доступных сетей Wi-Fi, отключите Ethernet при включённом Wi-Fi.</string>
     <string name="wifi_toggle_disable">Выключить Wi-Fi</string>
     <string name="wifi_toggle_disable_cancel">Отмена</string>
@@ -2506,11 +2509,11 @@ USB-устройство?"</string>
     <string name="wifi_toggle_disable_title">Выключить Wi-Fi?</string>
     <string name="wifi_toggle_title">Wi-Fi</string>
     <string name="wifi_troubleshoot_cancel_text">Отмена</string>
-    <string name="wifi_troubleshoot_description">"• Проверьте, что интернет-сигнал сильный и работает на других устройствах.
+    <string name="wifi_troubleshoot_description">"• Проверьте, что сигнал сильный и Интернет работает на других устройствах.
 • Убедитесь, что пароль Wi-Fi введён правильно.
-• Перезапустите устройства домашней сети. Отключите модем или адаптер от питания на несколько минут и включите снова.%1$s
-• Перезапустите устройство Fire TV."</string>
-    <string name="wifi_troubleshoot_details">Быстрая помощь при проблемах с подключением к Wi-Fi.</string>
+• Перезапустите устройства домашней сети. Отключите роутер или адаптер от питания на несколько минут и включите снова.%1$s
+• Перезапустите ваш Fire TV."</string>
+    <string name="wifi_troubleshoot_details">Быстрая помощь при проблемах с подключением к Wi-Fi</string>
     <string name="wifi_troubleshoot_network_option_text">"
 • Выключите и снова включите Wi-Fi на Fire TV. Для этого используйте параметр включения и выключения сети в настройках сети."</string>
     <string name="wifi_troubleshoot_restart_text">Перезагрузить Fire TV</string>

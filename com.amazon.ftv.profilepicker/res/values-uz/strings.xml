@@ -105,7 +105,7 @@
     <string name="profile_picker_orientation_text">Profillar har bir foydalanuvchiga o‘z ilovalari, kutubxonasi va maxsus imkoniyatlar sozlamalarini sozlash imkonini beradi. Profillarga tez sozlamalar orqali kirish uchun «Uy» tugmasini bosib turing yoki asosiy menyuning chap qismiga o‘ting.</string>
     <string name="profile_retrieve_error_subtitle">Afsuski, hozirda profillarni ko‘rsata olmaymiz. Keyinroq qayta urinib ko‘ring. Muammo hal bo‘lmasa, Amazon qo‘llab-quvvatlash xizmatiga murojaat qiling.</string>
     <string name="profile_retrieve_error_title">Profil xatosi</string>
-    <string name="profile_settings">Profil sozlamalari</string>
+    <string name="profile_settings">Hisob sozlamalari</string>
     <string name="profile_unenroll_error_subtitle">Afsuski, profilingiz ro‘yxatdan chiqarishni bekor qila olmaymiz. Keyinroq qayta urinib ko‘ring. Muammo hal bo‘lmasa, Amazon qo‘llab-quvvatlash xizmatiga murojaat qiling.</string>
     <string name="profile_unenroll_error_title">Profil xatosi</string>
     <string name="profile_update_error_subtitle">Afsuski, profilingizni yangilay olmaymiz. Keyinroq qayta urinib ko‘ring. Muammo hal bo‘lmasa, Amazon qo‘llab-quvvatlash xizmatiga murojaat qiling.</string>

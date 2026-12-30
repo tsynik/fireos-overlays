@@ -2,7 +2,7 @@
 <resources>
     <string name="accessibility_card">Специальные возможности</string>
     <string name="accessibility_card_title">Специальные возможности</string>
-    <string name="account_and_profile_card_title">Настройки аккаунта и профиля</string>
+    <string name="account_and_profile_card_title">Учётная запись</string>
     <string name="adjust_audio_sync_description">Нажимайте влево или вправо на пульте, чтобы настроить синхронизацию звука между Fire TV и другими устройствами в вашей группе мультирум.</string>
     <string name="adjust_audio_sync_title">Настроить синхронизацию звука</string>
     <string name="alexa_app_description">Нажмите «OK», чтобы узнать о приложении Alexa.</string>
@@ -134,7 +134,7 @@
     <string name="overlay_search_error">Извините, повторите, пожалуйста. Было не совсем понятно.</string>
     <string name="overlay_search_press">Нажмите  для текстового поиска</string>
     <string name="overlay_search_select">Нажмите «OK» чтобы просмотреть результаты</string>
-    <string name="overlay_voice_button">Нажмите и удерживайте , затем говорите после звукового сигнала</string>
+    <string name="overlay_voice_button">Нажмите и удерживайте , затем говорите после звукового сигнала.</string>
     <string name="overlay_voice_button_experiment">. Вы можете сказать, например:</string>
     <string name="power_on_with_alexa_notification_menu_button">для редактирования</string>
     <string name="power_on_with_alexa_notification_text">Включение ТВ с помощью Alexa включено</string>
@@ -152,7 +152,7 @@
     <string name="right_panel_title">ДРУГИЕ ДЕЙСТВИЯ</string>
     <string name="sa_failure_message">Ошибка назначения ярлыка %1$s на %2$s</string>
     <string name="sa_failure_title">Ошибка обновления ярлыка</string>
-    <string name="sa_success_message">Ярлык для %1$s назначен. Для сброса нажмите и удерживайте.</string>
+    <string name="sa_success_message">Ярлык для %1$s назначен. Для сброса нажмите и удерживайте кнопку.</string>
     <string name="sa_success_title">Ярлык назначен</string>
     <string name="search_term_content_description">Результаты,%1$s,%2$d из %3$d</string>
     <string name="settings_vertical_list_usage_hint_remote_text">Используйте кнопки Вверх и Вниз для перемещения между элементами</string>

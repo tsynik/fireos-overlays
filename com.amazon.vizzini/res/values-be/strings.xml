@@ -2,7 +2,7 @@
 <resources>
     <string name="accessibility_card">Спецыяльныя магчымасці</string>
     <string name="accessibility_card_title">Спецыяльныя магчымасці</string>
-    <string name="account_and_profile_card_title">Налады ўліковага запісу і профілю</string>
+    <string name="account_and_profile_card_title">Уліковы запіс</string>
     <string name="adjust_audio_sync_description">Націскайце ўлева або ўправа на пульце, каб наладзіць сінхранізацыю гуку паміж Fire TV і іншымі прыладамі ў вашай групе мультирум.</string>
     <string name="adjust_audio_sync_title">Наладзіць сінхранізацыю гуку</string>
     <string name="alexa_app_description">Націсніце SELECT, каб даведацца пра праграму Alexa.</string>

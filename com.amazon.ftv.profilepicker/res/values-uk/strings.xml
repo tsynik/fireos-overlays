@@ -105,7 +105,7 @@
     <string name="profile_picker_orientation_text">Профілі дозволяють кожному користувачеві налаштовувати власні додатки, бібліотеку та налаштування спеціальних можливостей. Утримуйте кнопку «Домівка», щоб отримати доступ до профілів через швидкі налаштування, або перейдіть до лівої частини головного меню.</string>
     <string name="profile_retrieve_error_subtitle">На жаль, профілі не можуть бути відображені наразі. Повторіть спробу пізніше. Якщо проблема не усунена, зверніться до служби підтримки Amazon.</string>
     <string name="profile_retrieve_error_title">Помилка профілю</string>
-    <string name="profile_settings">Налаштування профілю</string>
+    <string name="profile_settings">Налаштування облікового запису</string>
     <string name="profile_unenroll_error_subtitle">На жаль, ми не можемо скасувати реєстрацію вашого профілю. Повторіть спробу пізніше. Якщо проблема не усунена, зверніться до служби підтримки Amazon.</string>
     <string name="profile_unenroll_error_title">Помилка профілю</string>
     <string name="profile_update_error_subtitle">На жаль, ми не можемо оновити ваш профіль. Повторіть спробу пізніше. Якщо проблема не усунена, зверніться до служби підтримки Amazon.</string>

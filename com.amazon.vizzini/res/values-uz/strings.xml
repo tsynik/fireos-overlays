@@ -2,7 +2,7 @@
 <resources>
     <string name="accessibility_card">Maxsus imkoniyatlar</string>
     <string name="accessibility_card_title">Maxsus imkoniyatlar</string>
-    <string name="account_and_profile_card_title">Hisob va profil sozlamalari</string>
+    <string name="account_and_profile_card_title">Hisob</string>
     <string name="adjust_audio_sync_description">Fire TV va ko‘p xonali musiqa guruhingizdagi boshqa qurilmalar o‘rtasidagi audio sinxronizatsiyasini sozlash uchun pultda chapga yoki o‘ngga bosing.</string>
     <string name="adjust_audio_sync_title">Audio sinxronizatsiyasini sozlash</string>
     <string name="alexa_app_description">Alexa ilovasi haqida bilish uchun SELECT tugmasini bosing.</string>

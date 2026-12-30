@@ -48,7 +48,7 @@
     <string name="accessibility_screenshot">Скриншот</string>
     <string name="accessibility_trailer">Трейлер</string>
     <string name="accessibility_usage_hint">Для перехода между категориями используйте кнопки «Вверх» и «Вниз». Для перехода между элементами категории используйте кнопки «Влево» и «Вправо». В поле поиска нажмите ОК, чтобы искать с клавиатуры, или удерживайте кнопку микрофона для голосового поиска.</string>
-    <string name="account_and_profile_card_title">Учётная запись и профиль</string>
+    <string name="account_and_profile_card_title">Учётная запись</string>
     <string name="achievements_capital">ДОСТИЖЕНИЯ</string>
     <string name="add_to_watchlist">"Добавить в
 список к просмотру"</string>
