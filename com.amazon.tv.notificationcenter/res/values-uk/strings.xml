@@ -9,7 +9,7 @@
     <string name="accessibility_card">Спеціальні можливості</string>
     <string name="accessibility_nc_orientation_text">Сповіщення: містить сповіщення, наприклад системні повідомлення та доступні оновлення додатків.</string>
     <string name="accessibility_nc_usage_hint_text">Використовуйте клавіші «Вліво» та «Вправо» для переміщення між елементами. Натисніть «Меню» двічі для параметрів.</string>
-    <string name="account_and_profile_card_title">Обліковий запис і профіль</string>
+    <string name="account_and_profile_card_title">Обліковий запис</string>
     <string name="alexa_card">Alexa</string>
     <string name="amazon_account_signup_card">Вхід/реєстрація в обліковому записі Amazon</string>
     <string name="amzn_rating_content_description">%1$.1f із 5 зірок</string>

@@ -117,7 +117,7 @@
     <string name="remove_profile_title">Bu profilni Fire TV dan o‘chirasizmi?</string>
     <string name="remove_warning_text_multimodal">Hisob egasi profilini o‘chirib bo‘lmaydi</string>
     <string name="remove_warning_text">"Hisob egasi profilini o‘chirib bo‘lmaydi. 
-Agar bu Fire TV ni boshqa hisobda ro‘yxatdan o‘tkazmoqchi bo‘lsangiz, «Sozlamalar» > «Hisob va profil» ga o‘ting."</string>
+Agar bu Fire TV ni boshqa hisobda ro‘yxatdan o‘tkazmoqchi bo‘lsangiz, «Sozlamalar» > «Hisob» ga o‘ting."</string>
     <string name="search_menu_title">Qidirish</string>
     <string name="settings_vertical_list_usage_hint_remote_text">Elementlar orasida harakatlanish uchun «Yuqoriga» va «Pastga» tugmalaridan foydalaning</string>
     <string name="transition_title_placeholder">Salom</string>

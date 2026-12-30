@@ -9,7 +9,7 @@
     <string name="accessibility_card">Maxsus imkoniyatlar</string>
     <string name="accessibility_nc_orientation_text">Bildirishnomalar: tizim xabarlari va mavjud ilova yangilanishlari kabi bildirishnomalarni oʻz ichiga oladi.</string>
     <string name="accessibility_nc_usage_hint_text">Elementlar oʻrtasida harakatlanish uchun «Chapga» va «Oʻngga» tugmalaridan foydalaning. Parametrlar uchun «Menyu» tugmasini ikki marta bosing.</string>
-    <string name="account_and_profile_card_title">Hisob va profil</string>
+    <string name="account_and_profile_card_title">Hisob</string>
     <string name="alexa_card">Alexa</string>
     <string name="amazon_account_signup_card">Amazon hisobiga kirish / roʻyxatdan oʻtish</string>
     <string name="amzn_rating_content_description">5 yulduzdan %1$.1f</string>

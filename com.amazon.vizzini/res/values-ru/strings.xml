@@ -81,7 +81,7 @@
     <string name="error_child_profile_multi_button_message">Детские профили не могут использовать ярлыки кнопок</string>
     <string name="error_child_profile_single_button">Детские профили не могут использовать ярлык кнопки %1$s</string>
     <string name="error_child_profile_title">Переключитесь на взрослый профиль</string>
-    <string name="error_deregistered_msg">Зарегистрированные пользователи могут использовать Alexa и более 7000 каналов, приложений и игр. Перейдите в «Настройки» > «Учетная запись», чтобы зарегистрировать телевизор в аккаунте Amazon.</string>
+    <string name="error_deregistered_msg">Зарегистрированные пользователи могут использовать Alexa и более 7000 каналов, приложений и игр. Перейдите в «Настройки» > «Учётная запись», чтобы зарегистрировать телевизор в аккаунте Amazon.</string>
     <string name="error_general_button">Повторить</string>
     <string name="error_general_description">"Что-то пошло не так. Попробуйте снова назначить этот ярлык.
 

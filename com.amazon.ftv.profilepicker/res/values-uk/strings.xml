@@ -117,7 +117,7 @@
     <string name="remove_profile_title">Видалити цей профіль з Fire TV?</string>
     <string name="remove_warning_text_multimodal">Неможливо видалити профіль власника облікового запису</string>
     <string name="remove_warning_text">"Неможливо видалити профіль власника облікового запису. 
-Якщо ви хочете зареєструвати цей Fire TV в іншому обліковому записі, перейдіть до «Налаштування» > «Обліковий запис і профіль»."</string>
+Якщо ви хочете зареєструвати цей Fire TV в іншому обліковому записі, перейдіть до «Налаштування» > «Обліковий запис»."</string>
     <string name="search_menu_title">Пошук</string>
     <string name="settings_vertical_list_usage_hint_remote_text">Використовуйте кнопки «Вгору» і «Вниз» для переміщення між елементами</string>
     <string name="transition_title_placeholder">Привіт</string>

@@ -9,7 +9,7 @@
 		<string name="accessibility_card">Специальные возможности</string>
 		<string name="accessibility_nc_orientation_text">Уведомления: содержит уведомления, например системные сообщения и доступные обновления приложений.</string>
 		<string name="accessibility_nc_usage_hint_text">Используйте клавиши «Влево» и «Вправо» для перемещения между элементами. Нажмите «Меню» дважды для параметров.</string>
-		<string name="account_and_profile_card_title">Учетная запись и профиль</string>
+		<string name="account_and_profile_card_title">Учётная запись</string>
 		<string name="alexa_card">Alexa</string>
 		<string name="amazon_account_signup_card">Вход/регистрация в аккаунте Amazon</string>
 		<string name="amzn_rating_content_description">%1$.1f из 5 звёзд</string>
@@ -101,7 +101,7 @@
     <string name="mini_detail_new_recording_number">(%1$s новых)</string>
     <string name="mini_detail_season_constant">Сезон %1$d</string>
     <string name="mini_detail_tv_season_episode_constant">Сезон %1$d, серия %2$d</string>
-    <string name="my_account_card">Учетная запись</string>
+    <string name="my_account_card">Учётная запись</string>
     <string name="name_seperator">", "</string>
     <string name="network_card">Сеть</string>
     <string name="no_apps">Нет установленных приложений</string>

@@ -117,7 +117,7 @@
     <string name="remove_profile_title">Выдаліць гэты профіль з Fire TV?</string>
     <string name="remove_warning_text_multimodal">Немагчыма выдаліць профіль уладальніка акаўнта</string>
     <string name="remove_warning_text">"Немагчыма выдаліць профіль уладальніка акаўнта. 
-Калі вы хочаце зарэгістраваць гэты Fire TV у іншым акаўнце, перайдзіце ў «Налады» > «Уліковы запіс і профіль»."</string>
+Калі вы хочаце зарэгістраваць гэты Fire TV у іншым акаўнце, перайдзіце ў «Налады» > «Уліковы запіс»."</string>
     <string name="search_menu_title">Пошук</string>
     <string name="settings_vertical_list_usage_hint_remote_text">Выкарыстоўвайце кнопкі «Уверх» і «Уніз» для перамяшчэння паміж элементамі</string>
     <string name="transition_title_placeholder">Прывітанне</string>

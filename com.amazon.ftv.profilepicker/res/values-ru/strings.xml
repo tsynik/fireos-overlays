@@ -105,7 +105,7 @@
     <string name="profile_picker_orientation_text">Профили позволяют каждому пользователю настраивать собственные приложения, библиотеку и настройки специальных возможностей. Удерживайте кнопку «Домой», чтобы получить доступ к профилям через быстрые настройки, или перейдите в левую часть главного меню.</string>
     <string name="profile_retrieve_error_subtitle">К сожалению, профили не могут быть отображены в настоящее время. Повторите попытку позже. Если проблема не устранена, обратитесь в службу поддержки Amazon.</string>
     <string name="profile_retrieve_error_title">Ошибка профиля</string>
-    <string name="profile_settings">Настройки профиля</string>
+    <string name="profile_settings">Настройки учётной записи</string>
     <string name="profile_unenroll_error_subtitle">К сожалению, мы не можем отменить регистрацию вашего профиля. Повторите попытку позже. Если проблема не устранена, обратитесь в службу поддержки Amazon.</string>
     <string name="profile_unenroll_error_title">Ошибка профиля</string>
     <string name="profile_update_error_subtitle">К сожалению, мы не можем обновить ваш профиль. Повторите попытку позже. Если проблема не устранена, обратитесь в службу поддержки Amazon.</string>
@@ -117,7 +117,7 @@
     <string name="remove_profile_title">Удалить этот профиль из Fire TV?</string>
     <string name="remove_warning_text_multimodal">Невозможно удалить профиль владельца аккаунта</string>
     <string name="remove_warning_text">"Невозможно удалить профиль владельца аккаунта. 
-Если вы хотите зарегистрировать этот Fire TV в другом аккаунте, перейдите в «Настройки» > «Учетная запись и профиль»."</string>
+Если вы хотите зарегистрировать этот Fire TV в другом аккаунте, перейдите в «Настройки» > «Учётная запись»."</string>
     <string name="search_menu_title">Поиск</string>
     <string name="settings_vertical_list_usage_hint_remote_text">Используйте кнопки «Вверх» и «Вниз» для перемещения между элементами</string>
     <string name="transition_title_placeholder">Привет</string>
